@@ -1,0 +1,1019 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Digital Goods Hub services, deliverables, benefits and project process. Get a custom quote for your digital project.">
+  <meta name="theme-color" content="#080d18">
+  <title>Service Details | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --surface-2: #0b1423;
+      --primary: #2874f0;
+      --purple: #8b5cf6;
+      --text: #f5f7ff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+      --gradient: linear-gradient(110deg,#2874f0,#8b5cf6);
+      --radius: 20px;
+      --container: 1160px;
+    }
+
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body {
+      font-family:'Plus Jakarta Sans',sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.7;
+      overflow-x:hidden;
+    }
+    a { text-decoration:none; color:inherit; }
+    button { font:inherit; }
+    img { max-width:100%; display:block; }
+    .container { width:min(var(--container),calc(100% - 40px)); margin:auto; }
+    .section { padding:90px 0; }
+    .section-heading { max-width:680px; margin-bottom:42px; }
+    .eyebrow {
+      display:inline-flex; align-items:center; gap:9px;
+      color:#8bb5ff; font-size:12px; font-weight:800;
+      letter-spacing:1.5px; text-transform:uppercase; margin-bottom:15px;
+    }
+    .eyebrow:before { content:""; width:25px; height:2px; background:var(--primary); }
+    h1,h2,h3,h4 { line-height:1.2; }
+    h1 { font-size:clamp(38px,5vw,62px); letter-spacing:-2px; }
+    h2 { font-size:clamp(29px,4vw,40px); letter-spacing:-1px; }
+    h3 { font-size:20px; }
+    p { color:var(--muted); }
+    .section-heading p { margin-top:14px; }
+    .gradient-text {
+      background:var(--gradient); -webkit-background-clip:text;
+      background-clip:text; color:transparent;
+    }
+
+    .btn {
+      display:inline-flex; justify-content:center; align-items:center; gap:10px;
+      padding:14px 21px; border-radius:11px; font-weight:800;
+      font-size:14px; border:1px solid transparent; cursor:pointer;
+      transition:.25s ease;
+    }
+    .btn-primary { background:var(--gradient); color:white; box-shadow:0 9px 28px rgba(40,116,240,.2); }
+    .btn-primary:hover { transform:translateY(-3px); box-shadow:0 13px 32px rgba(40,116,240,.3); }
+    .btn-outline { border-color:var(--border); background:rgba(255,255,255,.035); }
+    .btn-outline:hover { border-color:var(--primary); background:rgba(40,116,240,.1); }
+    .btn-small { padding:10px 15px; font-size:13px; }
+
+    /* Navbar */
+    .navbar {
+      height:78px; position:sticky; top:0; z-index:1000;
+      background:rgba(8,13,24,.88); backdrop-filter:blur(18px);
+      border-bottom:1px solid var(--border);
+    }
+    .nav-inner { height:100%; display:flex; align-items:center; justify-content:space-between; }
+    .logo { font-size:21px; font-weight:800; letter-spacing:-1px; }
+    .logo span { color:#5592ff; }
+    .nav-links { display:flex; align-items:center; gap:28px; }
+    .nav-links a { color:#c3cede; font-size:13px; font-weight:700; transition:.2s; }
+    .nav-links a:hover,.nav-links a.active { color:#75a7ff; }
+    .nav-actions { display:flex; align-items:center; gap:12px; }
+    .menu-toggle {
+      display:none; width:43px; height:43px; border:1px solid var(--border);
+      border-radius:10px; color:white; background:var(--surface); cursor:pointer;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb { padding:23px 0; color:var(--muted); font-size:12px; }
+    .breadcrumb a:hover { color:#8bb5ff; }
+    .breadcrumb i { font-size:10px; margin:0 9px; color:#64748b; }
+
+    /* Hero */
+    .hero { padding:48px 0 90px; position:relative; overflow:hidden; }
+    .hero:before {
+      content:""; position:absolute; width:450px; height:450px; border-radius:50%;
+      background:#2874f0; filter:blur(180px); opacity:.12; top:-200px; left:-180px;
+      pointer-events:none;
+    }
+    .hero-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:55px; align-items:center; }
+    .hero-copy { position:relative; z-index:1; }
+    .hero-copy h1 { margin-bottom:22px; }
+    .hero-copy > p { font-size:16px; max-width:570px; }
+    .hero-actions { display:flex; gap:13px; flex-wrap:wrap; margin-top:30px; }
+    .hero-meta { display:flex; gap:25px; flex-wrap:wrap; margin-top:35px; }
+    .meta-item { display:flex; align-items:center; gap:10px; font-size:12px; color:#c3cede; }
+    .meta-item i { color:#75a7ff; font-size:17px; }
+    .hero-visual { position:relative; }
+    .hero-image {
+      width:100%; height:430px; object-fit:cover; border-radius:25px;
+      border:1px solid var(--border); box-shadow:0 25px 70px rgba(0,0,0,.35);
+    }
+    .image-label {
+      position:absolute; bottom:22px; left:22px; right:22px;
+      background:rgba(8,13,24,.87); backdrop-filter:blur(15px);
+      border:1px solid var(--border); padding:16px 19px; border-radius:14px;
+      display:flex; align-items:center; justify-content:space-between; gap:15px;
+    }
+    .image-label strong { display:block; font-size:14px; }
+    .image-label span { color:var(--muted); font-size:11px; }
+    .image-label i { color:#7eafff; font-size:24px; }
+
+    /* Feature strip */
+    .feature-strip { border-block:1px solid var(--border); background:rgba(255,255,255,.018); }
+    .strip-grid { display:grid; grid-template-columns:repeat(4,1fr); }
+    .strip-item { padding:24px 15px; text-align:center; border-right:1px solid var(--border); }
+    .strip-item:last-child { border:0; }
+    .strip-item i { color:#75a7ff; font-size:20px; margin-bottom:9px; }
+    .strip-item strong { display:block; font-size:13px; }
+    .strip-item span { color:var(--muted); font-size:11px; }
+
+    /* Overview */
+    .overview-grid { display:grid; grid-template-columns:1fr 1fr; gap:55px; align-items:center; }
+    .overview-image-wrap { position:relative; }
+    .overview-image { width:100%; height:400px; object-fit:cover; border-radius:22px; border:1px solid var(--border); }
+    .floating-note {
+      position:absolute; bottom:20px; right:-15px; max-width:230px;
+      background:#111d31; padding:17px; border:1px solid var(--border); border-radius:15px;
+      box-shadow:0 15px 35px rgba(0,0,0,.3);
+    }
+    .floating-note i { color:#75a7ff; margin-bottom:8px; font-size:20px; }
+    .floating-note strong { display:block; font-size:13px; }
+    .floating-note span { color:var(--muted); font-size:11px; }
+    .overview-copy p { margin-top:17px; }
+    .check-list { list-style:none; margin-top:24px; display:grid; gap:14px; }
+    .check-list li { display:flex; align-items:flex-start; gap:12px; font-size:13px; color:#d3dbea; }
+    .check-list i { color:#65d6a2; margin-top:4px; }
+
+    /* Benefits */
+    .benefits-section { background:var(--surface-2); border-block:1px solid var(--border); }
+    .benefit-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .benefit-card {
+      background:var(--surface); border:1px solid var(--border);
+      padding:27px; border-radius:17px; transition:.25s;
+    }
+    .benefit-card:hover { transform:translateY(-5px); border-color:rgba(40,116,240,.5); }
+    .icon-box {
+      width:48px; height:48px; display:grid; place-items:center;
+      border-radius:13px; background:rgba(40,116,240,.13);
+      color:#80aeff; font-size:20px; margin-bottom:20px;
+    }
+    .benefit-card p { font-size:13px; margin-top:10px; }
+
+    /* Deliverables */
+    .deliverables-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+    .deliverable {
+      display:flex; gap:14px; align-items:flex-start; padding:19px;
+      background:var(--surface); border:1px solid var(--border); border-radius:14px;
+    }
+    .deliverable i { color:#70a4ff; font-size:18px; margin-top:3px; }
+    .deliverable strong { display:block; font-size:14px; }
+    .deliverable span { display:block; color:var(--muted); font-size:12px; margin-top:4px; }
+
+    /* Process */
+    .process-section { background:var(--surface-2); border-block:1px solid var(--border); }
+    .process-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:17px; }
+    .process-card { position:relative; padding:25px 21px; border:1px solid var(--border); background:var(--surface); border-radius:16px; }
+    .process-number { font-size:12px; font-weight:800; color:#7eafff; letter-spacing:1px; }
+    .process-card h3 { margin:18px 0 10px; font-size:17px; }
+    .process-card p { font-size:12px; }
+    .process-card .icon-box { margin-bottom:0; }
+
+    /* Showcase */
+    .showcase-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; }
+    .showcase-card { overflow:hidden; border-radius:18px; background:var(--surface); border:1px solid var(--border); }
+    .showcase-card img { width:100%; height:245px; object-fit:cover; transition:.4s; }
+    .showcase-card:hover img { transform:scale(1.035); }
+    .showcase-content { padding:21px; }
+    .showcase-content h3 { font-size:17px; }
+    .showcase-content p { font-size:12px; margin-top:8px; }
+
+    /* FAQ */
+    .faq-section { background:var(--surface-2); border-block:1px solid var(--border); }
+    .faq-list { max-width:850px; }
+    .faq-item { border-bottom:1px solid var(--border); }
+    .faq-question {
+      width:100%; background:none; border:0; color:var(--text); text-align:left;
+      display:flex; justify-content:space-between; align-items:center; gap:20px;
+      padding:22px 0; font-weight:700; font-size:14px; cursor:pointer;
+    }
+    .faq-question i { color:#80aeff; transition:.2s; }
+    .faq-answer { display:none; padding:0 30px 20px 0; font-size:13px; }
+    .faq-item.open .faq-answer { display:block; }
+    .faq-item.open .faq-question i { transform:rotate(45deg); }
+
+    /* CTA */
+    .cta-section { padding:80px 0; }
+    .cta-box {
+      position:relative; overflow:hidden; padding:55px;
+      border:1px solid rgba(120,160,255,.25); border-radius:24px;
+      background:linear-gradient(115deg,rgba(40,116,240,.2),rgba(139,92,246,.16)),#101a2b;
+      text-align:center;
+    }
+    .cta-box:before,.cta-box:after {
+      content:""; position:absolute; width:220px; height:220px; border-radius:50%;
+      background:#2874f0; filter:blur(100px); opacity:.18;
+    }
+    .cta-box:before { top:-130px; left:-80px; }
+    .cta-box:after { bottom:-150px; right:-80px; background:#8b5cf6; }
+    .cta-content { position:relative; z-index:1; max-width:650px; margin:auto; }
+    .cta-content p { margin:15px 0 25px; }
+
+    /* Related */
+    .related-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .related-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; overflow:hidden; }
+    .related-card img { height:170px; width:100%; object-fit:cover; }
+    .related-content { padding:19px; }
+    .related-content h3 { font-size:15px; }
+    .related-content p { font-size:12px; margin:8px 0 15px; }
+    .related-content a { color:#82adff; font-size:12px; font-weight:800; }
+
+    /* Footer */
+    footer { background:#060a13; border-top:1px solid var(--border); padding:65px 0 25px; }
+    .footer-grid { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; gap:35px; }
+    .footer-about p { font-size:12px; max-width:290px; margin-top:16px; }
+    .footer-col h4 { font-size:13px; margin-bottom:18px; }
+    .footer-col a { display:block; color:var(--muted); font-size:12px; margin:11px 0; }
+    .footer-col a:hover { color:#82adff; }
+    .social-links { display:flex; gap:10px; margin-top:20px; }
+    .social-links a {
+      width:35px; height:35px; border-radius:9px; display:grid; place-items:center;
+      background:var(--surface); border:1px solid var(--border); color:#a8c6ff;
+    }
+    .footer-bottom {
+      display:flex; justify-content:space-between; gap:15px; flex-wrap:wrap;
+      border-top:1px solid var(--border); margin-top:45px; padding-top:22px;
+      color:#7f8ca1; font-size:11px;
+    }
+    .back-top {
+      position:fixed; bottom:22px; right:22px; width:43px; height:43px;
+      border:0; border-radius:12px; background:var(--primary); color:white;
+      cursor:pointer; display:none; z-index:100;
+    }
+    .back-top.show { display:block; }
+
+    @media(max-width:950px) {
+      .nav-links { gap:16px; }
+      .hero-grid { gap:30px; }
+      .benefit-grid { grid-template-columns:repeat(2,1fr); }
+      .process-grid { grid-template-columns:repeat(2,1fr); }
+      .footer-grid { grid-template-columns:repeat(2,1fr); }
+    }
+    @media(max-width:760px) {
+      .navbar { height:70px; }
+      .menu-toggle { display:block; }
+      .nav-actions .btn { display:none; }
+      .nav-links {
+        position:absolute; top:70px; left:0; right:0; display:none;
+        background:#0b1423; padding:20px; border-bottom:1px solid var(--border);
+        flex-direction:column; align-items:stretch; gap:0;
+      }
+      .nav-links.open { display:flex; }
+      .nav-links a { padding:13px 5px; border-bottom:1px solid var(--border); }
+      .hero { padding:25px 0 65px; }
+      .hero-grid,.overview-grid { grid-template-columns:1fr; }
+      .hero-image { height:320px; }
+      .overview-image { height:320px; }
+      .floating-note { right:10px; }
+      .strip-grid { grid-template-columns:repeat(2,1fr); }
+      .strip-item:nth-child(2) { border-right:0; }
+      .strip-item:nth-child(-n+2) { border-bottom:1px solid var(--border); }
+      .showcase-grid { grid-template-columns:1fr; }
+      .related-grid { grid-template-columns:repeat(2,1fr); }
+      .cta-box { padding:40px 22px; }
+    }
+    @media(max-width:520px) {
+      .container { width:min(100% - 30px,var(--container)); }
+      .section { padding:65px 0; }
+      .hero-copy > p { font-size:14px; }
+      .hero-actions { flex-direction:column; }
+      .hero-actions .btn { width:100%; }
+      .hero-meta { gap:15px; }
+      .benefit-grid,.deliverables-grid,.process-grid,.related-grid { grid-template-columns:1fr; }
+      .footer-grid { grid-template-columns:1fr 1fr; gap:25px 18px; }
+      .footer-about { grid-column:1/-1; }
+      .image-label { left:12px; right:12px; bottom:12px; }
+      .image-label strong { font-size:12px; }
+      .image-label span { font-size:10px; }
+      .breadcrumb { font-size:11px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="custom-quote.html" class="btn btn-primary btn-small">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- BREADCRUMB -->
+  <div class="container breadcrumb">
+    <a href="index.html">Home</a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <a href="services.html">Services</a>
+    <i class="fa-solid fa-chevron-right"></i>
+    <span id="breadcrumbService">Service Details</span>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow" id="heroEyebrow">Our Services</span>
+        <h1 id="serviceTitle">Professional <span class="gradient-text">Digital Solutions</span> for Your Business</h1>
+        <p id="serviceDescription">
+          Build a stronger digital presence with thoughtful design, reliable development and solutions planned around your business goals.
+        </p>
+
+        <div class="hero-actions">
+          <a href="custom-quote.html" class="btn btn-primary" id="quoteButton">Request a Custom Quote <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#overview" class="btn btn-outline">Explore Service <i class="fa-solid fa-angle-down"></i></a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="meta-item"><i class="fa-solid fa-laptop-code"></i> Business-focused solutions</div>
+          <div class="meta-item"><i class="fa-solid fa-comments"></i> Clear communication</div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <img id="heroImage" class="hero-image" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Digital business project displayed on a computer screen">
+        <div class="image-label">
+          <div>
+            <strong id="imageLabelTitle">Digital Solutions That Work</strong>
+            <span>Planned around your project requirements</span>
+          </div>
+          <i class="fa-solid fa-layer-group"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE STRIP -->
+  <section class="feature-strip">
+    <div class="container strip-grid">
+      <div class="strip-item">
+        <i class="fa-solid fa-bullseye"></i>
+        <strong>Goal-focused</strong>
+        <span>Built around your needs</span>
+      </div>
+      <div class="strip-item">
+        <i class="fa-solid fa-mobile-screen"></i>
+        <strong>Responsive approach</strong>
+        <span>Designed for different screens</span>
+      </div>
+      <div class="strip-item">
+        <i class="fa-solid fa-comments"></i>
+        <strong>Clear communication</strong>
+        <span>Project updates and discussion</span>
+      </div>
+      <div class="strip-item">
+        <i class="fa-solid fa-screwdriver-wrench"></i>
+        <strong>Practical solutions</strong>
+        <span>Focused on usability</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="section" id="overview">
+    <div class="container overview-grid">
+      <div class="overview-image-wrap">
+        <img id="overviewImage" class="overview-image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Professional working on a digital project">
+        <div class="floating-note">
+          <i class="fa-solid fa-lightbulb"></i>
+          <strong>A solution shaped around your goals</strong>
+          <span>Every project starts with understanding your requirements.</span>
+        </div>
+      </div>
+
+      <div class="overview-copy">
+        <span class="eyebrow">Service Overview</span>
+        <h2>Let's turn your <span class="gradient-text">ideas into action.</span></h2>
+        <p id="overviewText">
+          We begin by understanding your business, audience and project requirements. Then we plan a practical solution with a clear scope and deliverables.
+        </p>
+        <p>
+          Whether you are starting a new business or improving an existing one, our aim is to make your digital project easier to understand, use and manage.
+        </p>
+
+        <ul class="check-list">
+          <li><i class="fa-solid fa-circle-check"></i> A project scope based on your requirements</li>
+          <li><i class="fa-solid fa-circle-check"></i> Clear deliverables and communication</li>
+          <li><i class="fa-solid fa-circle-check"></i> Design and functionality considerations</li>
+          <li><i class="fa-solid fa-circle-check"></i> A review process before final delivery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="section benefits-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Why This Service</span>
+        <h2>What makes a <span class="gradient-text">good solution?</span></h2>
+        <p>Our approach focuses on the things that matter to your project: usability, clarity, quality and a sensible development process.</p>
+      </div>
+
+      <div class="benefit-grid" id="benefitGrid">
+        <article class="benefit-card">
+          <div class="icon-box"><i class="fa-solid fa-user-check"></i></div>
+          <h3>Made for Your Audience</h3>
+          <p>Plan the experience around the people who will actually use your product or service.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-box"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+          <h3>Clean Presentation</h3>
+          <p>Give your business a professional and consistent digital appearance.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-box"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3>Responsive Experience</h3>
+          <p>Consider mobile, tablet and desktop users throughout the project.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-box"><i class="fa-solid fa-list-check"></i></div>
+          <h3>Clear Project Scope</h3>
+          <p>Understand what is included before the project work begins.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
+          <h3>Communication</h3>
+          <p>Discuss requirements, feedback and project changes clearly.</p>
+        </article>
+        <article class="benefit-card">
+          <div class="icon-box"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Practical Delivery</h3>
+          <p>Receive the agreed project deliverables in an organised way.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERABLES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">What You Receive</span>
+        <h2>Project <span class="gradient-text">deliverables</span></h2>
+        <p>Final deliverables depend on the selected service, project scope and agreed quotation.</p>
+      </div>
+
+      <div class="deliverables-grid" id="deliverablesGrid">
+        <div class="deliverable"><i class="fa-solid fa-file-lines"></i><div><strong>Requirement Summary</strong><span>A clear outline of your project requirements.</span></div></div>
+        <div class="deliverable"><i class="fa-solid fa-pen-ruler"></i><div><strong>Design Planning</strong><span>Visual direction and layout planning where applicable.</span></div></div>
+        <div class="deliverable"><i class="fa-solid fa-code"></i><div><strong>Agreed Project Work</strong><span>Work completed according to the approved scope.</span></div></div>
+        <div class="deliverable"><i class="fa-solid fa-folder-open"></i><div><strong>Final Deliverables</strong><span>Files or project handover items as agreed.</span></div></div>
+        <div class="deliverable"><i class="fa-solid fa-clipboard-check"></i><div><strong>Review and Checks</strong><span>Review of the agreed work before handover.</span></div></div>
+        <div class="deliverable"><i class="fa-solid fa-headset"></i><div><strong>Handover Guidance</strong><span>Relevant instructions for using the delivered work.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Our Work Process</span>
+        <h2>Simple steps. <span class="gradient-text">Clear direction.</span></h2>
+        <p>We keep the process organised so you know what happens at each stage of your project.</p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card">
+          <span class="process-number">STEP 01</span>
+          <div class="icon-box"><i class="fa-solid fa-comments"></i></div>
+          <h3>Discuss</h3>
+          <p>Tell us about your business, idea, requirements and expected outcome.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-number">STEP 02</span>
+          <div class="icon-box"><i class="fa-solid fa-clipboard-list"></i></div>
+          <h3>Plan</h3>
+          <p>We review the scope, deliverables, estimated cost and proposed timeline.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-number">STEP 03</span>
+          <div class="icon-box"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Create</h3>
+          <p>Work begins after the scope and project terms are approved.</p>
+        </article>
+        <article class="process-card">
+          <span class="process-number">STEP 04</span>
+          <div class="icon-box"><i class="fa-solid fa-circle-check"></i></div>
+          <h3>Review & Deliver</h3>
+          <p>Review the agreed work and receive the final deliverables.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISUAL SHOWCASE -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Explore Our Approach</span>
+        <h2>Ideas, design and <span class="gradient-text">digital experiences.</span></h2>
+        <p>Explore some of the areas we consider when planning digital projects. Images are illustrative and are not presented as completed client work.</p>
+      </div>
+
+      <div class="showcase-grid">
+        <article class="showcase-card">
+          <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Website design interface displayed on a screen" loading="lazy">
+          <div class="showcase-content">
+            <h3>Thoughtful Design</h3>
+            <p>Layouts and visual elements planned to make information easy to understand.</p>
+          </div>
+        </article>
+        <article class="showcase-card">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Business analytics dashboard on a computer" loading="lazy">
+          <div class="showcase-content">
+            <h3>Useful Functionality</h3>
+            <p>Features and workflows selected according to what your project actually needs.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq-section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Frequently Asked Questions</span>
+        <h2>Questions about this <span class="gradient-text">service?</span></h2>
+        <p>Here are some useful things to know before requesting a quotation.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question" aria-expanded="true">
+            How do I get started with this service?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            Submit a custom quote request with your requirements. We can then review the details and discuss the next steps.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How much does this service cost?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            Pricing depends on the project scope, features, complexity and delivery requirements. Request a quotation for an estimate based on your needs.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How long will my project take?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            The estimated timeline depends on the scope and complexity of the work. A proposed timeline can be shared after reviewing your requirements.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I request changes during the project?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            You can share feedback during the agreed review stages. Additional features or major scope changes may require a revised quotation and timeline.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Do you offer custom solutions?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. You can describe your requirements through the custom quote form. The project scope will be reviewed before confirming the work.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How can I contact Digital Goods Hub?
+            <i class="fa-solid fa-plus"></i>
+          </button>
+          <div class="faq-answer">
+            Visit our contact page or submit a custom quote request to share your project details.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RELATED SERVICES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Explore More</span>
+        <h2>Other services for <span class="gradient-text">your business</span></h2>
+        <p>Explore additional digital services that may support your business requirements.</p>
+      </div>
+
+      <div class="related-grid">
+        <article class="related-card">
+          <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Website development workspace" loading="lazy">
+          <div class="related-content">
+            <h3>Website Development</h3>
+            <p>Business websites and digital experiences planned around your goals.</p>
+            <a href="service-details.html?service=website-development">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="related-card">
+          <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Graphic design project" loading="lazy">
+          <div class="related-content">
+            <h3>Graphic Design</h3>
+            <p>Visual designs for branding, marketing and business communication.</p>
+            <a href="service-details.html?service=graphic-design">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <article class="related-card">
+          <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Digital marketing and analytics" loading="lazy">
+          <div class="related-content">
+            <h3>Digital Marketing</h3>
+            <p>Digital promotion planning and online visibility support.</p>
+            <a href="service-details.html?service=digital-marketing">Explore Service <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <div class="cta-content">
+          <span class="eyebrow">Let's Work Together</span>
+          <h2>Have a project in <span class="gradient-text">mind?</span></h2>
+          <p>Tell us what you want to build. Share your requirements and receive a quotation based on your project scope.</p>
+          <a href="custom-quote.html" class="btn btn-primary">Get Your Custom Quote <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="contact.html" class="btn btn-outline" style="margin-left:8px;">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+          <p>Digital services and practical online solutions for businesses, creators and growing brands.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Our Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Useful Pages</h4>
+          <a href="pricing.html">Pricing</a>
+          <a href="custom-quote.html">Custom Quote</a>
+          <a href="track-order.html">Track Order</a>
+          <a href="faq.html">FAQs</a>
+          
+        </div>
+
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="refund-policy.html">Refund Policy</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear"></span> Digital Goods Hub. All rights reserved.</span>
+        <span>Built with purpose. Designed for business.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script>
+    // SERVICE CONTENT
+    // Add or edit service information here.
+    const services = {
+      "website-development": {
+        name: "Website Development",
+        eyebrow: "Website Development Service",
+        title: 'Professional <span class="gradient-text">Website Development</span> for Your Business',
+        description: "Create a professional online presence with a website planned around your business, audience and goals.",
+        image: "https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=85",
+        label: "Websites Designed Around Your Goals",
+        overview: "Our website development service focuses on creating useful, well-structured websites. We discuss your requirements, plan the pages and features, and work towards an agreed website scope.",
+        benefits: [
+          ["fa-laptop-code","Custom Website Structure","Pages and sections planned around your business requirements."],
+          ["fa-mobile-screen-button","Responsive Layout","A layout designed with mobile, tablet and desktop screens in mind."],
+          ["fa-gauge-high","Performance Considerations","Attention to page structure, image optimisation and loading experience."],
+          ["fa-magnifying-glass","SEO-friendly Foundations","Logical page structure and basic on-page SEO considerations where agreed."],
+          ["fa-shield-halved","Security Awareness","Appropriate security considerations based on the project setup."],
+          ["fa-screwdriver-wrench","Practical Functionality","Forms, navigation and other features included in the agreed scope."]
+        ],
+        deliverables: [
+          ["fa-sitemap","Website Page Structure","A planned structure for the agreed website pages."],
+          ["fa-pen-ruler","Website Design","Visual layout and interface design as agreed."],
+          ["fa-code","Website Development","Implementation of the approved website features."],
+          ["fa-mobile-screen","Responsive Layout","Responsive behaviour for supported screen sizes."],
+          ["fa-magnifying-glass","Basic SEO Setup","Basic SEO elements where included in the quotation."],
+          ["fa-folder-open","Website Handover","Agreed website files and handover instructions."]
+        ]
+      },
+      "graphic-design": {
+        name: "Graphic Design",
+        eyebrow: "Graphic Design Service",
+        title: 'Creative <span class="gradient-text">Graphic Design</span> for Your Brand',
+        description: "Create clear, attractive visual communication for your business, marketing campaigns and digital platforms.",
+        image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1100&q=85",
+        label: "Visual Communication for Your Brand",
+        overview: "We plan graphic design work around your brand identity, intended audience and where the designs will be used. Each project begins with a discussion of style, size, format and deliverables.",
+        benefits: [
+          ["fa-eye","Strong Visual Presentation","Designs that help present your message clearly."],
+          ["fa-palette","Brand Consistency","A consistent visual direction across agreed design materials."],
+          ["fa-bullhorn","Marketing Support","Creative assets for selected promotional requirements."],
+          ["fa-mobile-screen","Digital-ready Designs","Designs planned for the platforms and formats you need."],
+          ["fa-comments","Feedback Process","An opportunity to review and discuss the agreed design."],
+          ["fa-file-image","Useful File Formats","Export formats selected according to the final use."]
+        ],
+        deliverables: [
+          ["fa-lightbulb","Creative Direction","A design direction based on your brief."],
+          ["fa-pen-nib","Design Concepts","Initial concepts according to the agreed scope."],
+          ["fa-image","Final Design Files","Final artwork in the agreed formats."],
+          ["fa-crop-simple","Required Dimensions","Design sizes based on the intended platform."],
+          ["fa-file-pdf","Exported Assets","Suitable export files for the agreed use."],
+          ["fa-folder-open","File Handover","Final deliverables organised for handover."]
+        ]
+      },
+      "digital-marketing": {
+        name: "Digital Marketing",
+        eyebrow: "Digital Marketing Service",
+        title: 'Smarter <span class="gradient-text">Digital Marketing</span> for Your Business',
+        description: "Plan your online promotion with a practical approach to audience research, content, campaigns and digital visibility.",
+        image: "https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1100&q=85",
+        label: "Plan Your Digital Presence",
+        overview: "Digital marketing requirements differ from one business to another. We discuss your audience, objectives, channels and available budget before outlining a suitable scope of work.",
+        benefits: [
+          ["fa-bullseye","Goal-oriented Planning","Define what your digital marketing activity should aim to achieve."],
+          ["fa-users","Audience Understanding","Consider the people your business wants to reach."],
+          ["fa-chart-line","Performance Awareness","Use relevant measurements to review campaign activity."],
+          ["fa-share-nodes","Platform Planning","Select digital channels according to your business needs."],
+          ["fa-calendar-days","Content Planning","Organise content ideas and publishing requirements."],
+          ["fa-comments","Campaign Communication","Discuss progress and agreed campaign activities."]
+        ],
+        deliverables: [
+          ["fa-clipboard-list","Marketing Brief","A summary of your objectives and requirements."],
+          ["fa-users","Audience Research","Audience considerations based on the agreed scope."],
+          ["fa-calendar-days","Content Plan","A planned content schedule where included."],
+          ["fa-bullhorn","Campaign Setup","Setup of agreed marketing campaign elements."],
+          ["fa-chart-simple","Performance Summary","Relevant campaign information where available."],
+          ["fa-file-lines","Recommendations","Practical next steps based on the agreed work."]
+        ]
+      },
+      "ui-ux-design": {
+        name: "UI/UX Design",
+        eyebrow: "UI/UX Design Service",
+        title: 'User-focused <span class="gradient-text">UI/UX Design</span> for Digital Products',
+        description: "Plan clear interfaces and user journeys that make websites and digital products easier to understand and use.",
+        image: "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=1100&q=85",
+        label: "Design With Users in Mind",
+        overview: "Our UI/UX design approach considers the users, tasks and goals behind your product. The scope may include page layouts, wireframes, visual design and prototype planning.",
+        benefits: [
+          ["fa-route","Clear User Journeys","Organise how users move through a digital product."],
+          ["fa-object-group","Consistent Interfaces","Use a coherent visual language across screens."],
+          ["fa-mobile-screen","Responsive Thinking","Consider layouts across different device sizes."],
+          ["fa-layer-group","Organised Components","Plan reusable interface elements where appropriate."],
+          ["fa-eye","Visual Clarity","Present information in a clear and understandable way."],
+          ["fa-comments","Design Reviews","Discuss design feedback at agreed review stages."]
+        ],
+        deliverables: [
+          ["fa-list-check","Design Requirements","A summary of the product and user needs."],
+          ["fa-sitemap","User Flow","A visual outline of key user journeys where included."],
+          ["fa-pencil-ruler","Wireframes","Layout planning for agreed screens."],
+          ["fa-palette","UI Design","Visual interface designs for selected screens."],
+          ["fa-computer-mouse","Prototype","Interactive prototype where included in scope."],
+          ["fa-folder-open","Design Handover","Agreed design files and supporting assets."]
+        ]
+      },
+      "ecommerce-solutions": {
+        name: "E-commerce Solutions",
+        eyebrow: "E-commerce Service",
+        title: 'Build Your <span class="gradient-text">Online Store</span> with Practical Solutions',
+        description: "Plan an online store experience with product pages, shopping features and customer-friendly navigation.",
+        image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1556740749-887f6717d7e4?auto=format&fit=crop&w=1100&q=85",
+        label: "Create a Better Shopping Experience",
+        overview: "An online store needs a clear product structure and a convenient shopping journey. We discuss your product catalogue, payment requirements, delivery needs and preferred platform before confirming the scope.",
+        benefits: [
+          ["fa-store","Store Structure","Organise products and categories for easier browsing."],
+          ["fa-box-open","Product Presentation","Plan product pages with useful information."],
+          ["fa-cart-shopping","Shopping Experience","Consider cart and checkout requirements."],
+          ["fa-credit-card","Payment Planning","Discuss supported payment gateway requirements."],
+          ["fa-mobile-screen","Responsive Shopping","Consider mobile shopping usability."],
+          ["fa-chart-line","Business Management","Plan relevant store management features."]
+        ],
+        deliverables: [
+          ["fa-store","Online Store Setup","Store structure according to the approved scope."],
+          ["fa-box","Product Categories","Category and product organisation."],
+          ["fa-cart-shopping","Cart and Checkout","Shopping flow features where agreed."],
+          ["fa-credit-card","Payment Integration","Supported gateway integration if included."],
+          ["fa-truck","Delivery Configuration","Shipping settings based on agreed requirements."],
+          ["fa-folder-open","Store Handover","Agreed access and handover information."]
+        ]
+      },
+      "seo-services": {
+        name: "SEO Services",
+        eyebrow: "Search Engine Optimisation",
+        title: 'Improve Your Website with <span class="gradient-text">SEO Foundations</span>',
+        description: "Make your website easier for search engines and visitors to understand through structured SEO work.",
+        image: "https://images.unsplash.com/photo-1571677246347-5040036b95cc?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85",
+        label: "Build a Stronger Search Presence",
+        overview: "SEO is an ongoing activity, not an instant ranking guarantee. We can review agreed website elements and work on suitable improvements based on your pages, keywords and business objectives.",
+        benefits: [
+          ["fa-magnifying-glass","Search-focused Structure","Organise pages to communicate their topics clearly."],
+          ["fa-key","Keyword Planning","Identify relevant search terms within the agreed scope."],
+          ["fa-file-lines","Content Organisation","Improve page content structure and clarity."],
+          ["fa-gauge-high","Technical Considerations","Review relevant technical SEO elements."],
+          ["fa-link","Internal Linking","Organise relevant connections between website pages."],
+          ["fa-chart-line","Progress Review","Review available SEO information over time."]
+        ],
+        deliverables: [
+          ["fa-clipboard-check","SEO Review","A review of selected website elements."],
+          ["fa-key","Keyword Research","Relevant keyword suggestions where included."],
+          ["fa-file-lines","On-page Improvements","Agreed page title, heading and content updates."],
+          ["fa-sitemap","Website Structure","Recommendations for page organisation."],
+          ["fa-link","Internal Link Review","Relevant internal linking suggestions."],
+          ["fa-chart-bar","SEO Summary","A summary of completed work where agreed."]
+        ]
+      },
+      "website-maintenance": {
+        name: "Website Maintenance",
+        eyebrow: "Website Maintenance Service",
+        title: 'Keep Your <span class="gradient-text">Website Organised</span> and Up to Date',
+        description: "Get help with agreed website updates, content changes, checks and maintenance tasks.",
+        image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=85",
+        overviewImage: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1100&q=85",
+        label: "Ongoing Website Care",
+        overview: "Websites may need regular updates as your business changes. We discuss your website setup and maintenance needs before agreeing on the tasks, frequency and support scope.",
+        benefits: [
+          ["fa-rotate","Content Updates","Make agreed text, image and page updates."],
+          ["fa-clipboard-check","Website Checks","Review selected website functions and pages."],
+          ["fa-shield-halved","Security Awareness","Consider relevant updates and security practices."],
+          ["fa-gauge-high","Performance Review","Check selected performance-related elements."],
+          ["fa-database","Backup Planning","Discuss backup arrangements where supported."],
+          ["fa-screwdriver-wrench","Technical Assistance","Help with agreed website maintenance tasks."]
+        ],
+        deliverables: [
+          ["fa-file-pen","Content Changes","Approved content and image updates."],
+          ["fa-clipboard-check","Website Review","Checks within the agreed maintenance scope."],
+          ["fa-rotate","Update Tasks","Applicable software or website updates."],
+          ["fa-gauge","Performance Checks","Selected performance-related checks."],
+          ["fa-database","Backup Assistance","Backup-related work where included."],
+          ["fa-file-lines","Activity Summary","A summary of completed maintenance tasks."]
+        ]
+      }
+    };
+
+    // Read service selection from the URL.
+    const params = new URLSearchParams(window.location.search);
+    const requestedService = (params.get("service") || "website-development").toLowerCase();
+    const service = services[requestedService] || services["website-development"];
+
+    // Update the page using selected service data.
+    document.title = service.name + " | Digital Goods Hub";
+    document.getElementById("breadcrumbService").textContent = service.name;
+    document.getElementById("heroEyebrow").textContent = service.eyebrow;
+    document.getElementById("serviceTitle").innerHTML = service.title;
+    document.getElementById("serviceDescription").textContent = service.description;
+    document.getElementById("heroImage").src = service.image;
+    document.getElementById("heroImage").alt = service.name + " illustration";
+    document.getElementById("overviewImage").src = service.overviewImage;
+    document.getElementById("overviewImage").alt = service.name + " project workspace";
+    document.getElementById("imageLabelTitle").textContent = service.label;
+    document.getElementById("overviewText").textContent = service.overview;
+
+    // Pass the selected service to the custom quote page.
+    document.getElementById("quoteButton").href =
+      "custom-quote.html?service=" + encodeURIComponent(requestedService);
+
+    // Render service benefits.
+    document.getElementById("benefitGrid").innerHTML = service.benefits.map(item => `
+      <article class="benefit-card">
+        <div class="icon-box"><i class="fa-solid ${item[0]}"></i></div>
+        <h3>${item[1]}</h3>
+        <p>${item[2]}</p>
+      </article>
+    `).join("");
+
+    // Render service deliverables.
+    document.getElementById("deliverablesGrid").innerHTML = service.deliverables.map(item => `
+      <div class="deliverable">
+        <i class="fa-solid ${item[0]}"></i>
+        <div><strong>${item[1]}</strong><span>${item[2]}</span></div>
+      </div>
+    `).join("");
+
+    // Mobile navigation.
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+      const icon = menuToggle.querySelector("i");
+      icon.classList.toggle("fa-bars");
+      icon.classList.toggle("fa-xmark");
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => navLinks.classList.remove("open"));
+    });
+
+    // FAQ accordion.
+    document.querySelectorAll(".faq-question").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.closest(".faq-item");
+        const isOpen = item.classList.contains("open");
+
+        document.querySelectorAll(".faq-item").forEach(faq => {
+          faq.classList.remove("open");
+          faq.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+        });
+
+        if (!isOpen) {
+          item.classList.add("open");
+          button.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    // Back to top button.
+    const backTop = document.getElementById("backTop");
+    window.addEventListener("scroll", () => {
+      backTop.classList.toggle("show", window.scrollY > 450);
+    });
+    backTop.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Dynamic copyright year.
+    document.getElementById("currentYear").textContent = new Date().getFullYear();
+  </script>
+  <script src="/assets/js/service-details-packages.js"></script>
+</body>
+</html>

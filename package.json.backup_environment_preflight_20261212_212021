@@ -1,0 +1,30 @@
+{
+    "dependencies":  {
+                         "argon2":  "^0.45.2",
+                         "csrf-sync":  "^4.2.1",
+                         "dotenv":  "^18.0.10",
+                         "express":  "^5.3.0",
+                         "express-mysql-session":  "^3.0.3",
+                         "express-rate-limit":  "^8.7.5",
+                         "express-session":  "^1.19.0",
+                         "helmet":  "^8.3.0",
+                         "multer":  "^2.5.0",
+                         "mysql2":  "^3.24.6",
+                         "nodemailer":  "^10.6.1",
+                         "pino":  "^10.4.0",
+                         "zod":  "^4.6.7"
+                     },
+    "devDependencies":  {
+                            "nodemon":  "^3.1.14"
+                        },
+    "allowScripts":  {
+                         "argon2@0.45.2":  true
+                     },
+    "scripts":  {
+                    "start":  "node server.js",
+                    "dev":  "nodemon server.js",
+                    "worker:email":  "node scripts/email-outbox-worker.js",
+                    "db:preflight":  "node scripts/migration-preflight.js",
+                    "db:schema-check":  "node scripts/schema-consistency.js"
+                }
+}

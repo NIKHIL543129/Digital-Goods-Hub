@@ -1,0 +1,1099 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover how Digital Goods Hub works. Choose a service, share your requirements, receive a quote, confirm your order and get your completed digital project.">
+  <meta name="theme-color" content="#080d18">
+  <title>How It Works | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --surface-2: #0b1423;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --white: #ffffff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+      --gradient: linear-gradient(135deg,#2874f0,#8b5cf6);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    button { font: inherit; }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .section { padding: 90px 0; }
+
+    .section-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 48px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: #8db7ff;
+      background: rgba(40,116,240,.12);
+      border: 1px solid rgba(40,116,240,.25);
+      padding: 7px 15px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3 { line-height: 1.25; }
+
+    .section-heading h2 {
+      font-size: clamp(29px,4vw,43px);
+      margin-bottom: 14px;
+      letter-spacing: -1.2px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 22px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 800;
+      transition: .25s;
+      border: 1px solid transparent;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      color: white;
+      background: var(--gradient);
+      box-shadow: 0 8px 25px rgba(40,116,240,.2);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(40,116,240,.32);
+    }
+
+    .btn-outline {
+      border-color: var(--border);
+      color: white;
+      background: rgba(255,255,255,.025);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--blue);
+      background: rgba(40,116,240,.1);
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,13,24,.91);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--blue); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #bdc8d9;
+      font-size: 12px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: white; }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .menu-toggle {
+      display: none;
+      background: transparent;
+      border: 0;
+      color: white;
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    /* HERO */
+    .hero {
+      padding: 95px 0 85px;
+      position: relative;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 15% 20%,rgba(40,116,240,.18),transparent 40%),
+        radial-gradient(ellipse at 90% 80%,rgba(139,92,246,.15),transparent 38%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .hero h1 {
+      font-size: clamp(38px,5vw,59px);
+      letter-spacing: -2px;
+      margin-bottom: 22px;
+    }
+
+    .hero-content > p {
+      color: var(--muted);
+      max-width: 560px;
+      font-size: 15px;
+      margin-bottom: 29px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 13px;
+    }
+
+    .hero-image {
+      position: relative;
+      min-height: 370px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 370px;
+      object-fit: cover;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 70px rgba(0,0,0,.35);
+    }
+
+    .floating-note {
+      position: absolute;
+      bottom: 22px;
+      left: -25px;
+      padding: 16px 19px;
+      border-radius: 13px;
+      background: #111d31;
+      border: 1px solid var(--border);
+      box-shadow: 0 15px 40px rgba(0,0,0,.3);
+      font-size: 12px;
+    }
+
+    .floating-note i {
+      color: #4ade80;
+      margin-right: 7px;
+    }
+
+    .floating-note strong {
+      display: block;
+      font-size: 14px;
+      margin-top: 3px;
+    }
+
+    /* QUICK OVERVIEW */
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 17px;
+    }
+
+    .overview-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 20px;
+      text-align: center;
+    }
+
+    .overview-card .number {
+      font-size: 29px;
+      font-weight: 800;
+      color: #8db7ff;
+      margin-bottom: 7px;
+    }
+
+    .overview-card h3 {
+      font-size: 14px;
+      margin-bottom: 7px;
+    }
+
+    .overview-card p {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* PROCESS */
+    .process-list {
+      max-width: 900px;
+      margin: auto;
+      position: relative;
+    }
+
+    .process-list::before {
+      content: "";
+      position: absolute;
+      left: 39px;
+      top: 35px;
+      bottom: 35px;
+      width: 2px;
+      background: linear-gradient(var(--blue),var(--purple),transparent);
+    }
+
+    .process-step {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 25px;
+      position: relative;
+      margin-bottom: 22px;
+    }
+
+    .step-number {
+      width: 78px;
+      height: 78px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      background: var(--gradient);
+      font-size: 24px;
+      font-weight: 800;
+      z-index: 1;
+      box-shadow: 0 10px 30px rgba(40,116,240,.2);
+    }
+
+    .step-content {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 25px 27px;
+    }
+
+    .step-content h3 {
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .step-content p {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 13px;
+    }
+
+    .step-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .step-tags span {
+      font-size: 10px;
+      color: #b8cced;
+      background: rgba(40,116,240,.1);
+      border: 1px solid rgba(40,116,240,.16);
+      border-radius: 20px;
+      padding: 5px 10px;
+    }
+
+    /* WORKFLOW IMAGE */
+    .workflow-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .workflow-image img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .workflow-content h2 {
+      font-size: clamp(29px,4vw,40px);
+      margin-bottom: 15px;
+      letter-spacing: -1px;
+    }
+
+    .workflow-content > p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    .feature-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin: 18px 0;
+    }
+
+    .feature-icon {
+      width: 39px;
+      height: 39px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: rgba(40,116,240,.13);
+      color: #80aaff;
+    }
+
+    .feature-line h3 {
+      font-size: 14px;
+      margin-bottom: 4px;
+    }
+
+    .feature-line p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* REQUIREMENTS */
+    .requirements-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+    }
+
+    .requirement-card {
+      padding: 25px;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      background: var(--surface);
+      transition: .25s;
+    }
+
+    .requirement-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(40,116,240,.45);
+    }
+
+    .requirement-card i {
+      font-size: 25px;
+      color: #80aaff;
+      margin-bottom: 17px;
+    }
+
+    .requirement-card h3 {
+      font-size: 15px;
+      margin-bottom: 8px;
+    }
+
+    .requirement-card p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: transparent;
+      border: 0;
+      padding: 19px 21px;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+      gap: 15px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .faq-question i {
+      color: #8db7ff;
+      transition: .2s;
+    }
+
+    .faq-answer {
+      display: none;
+      color: var(--muted);
+      padding: 0 21px 19px;
+      font-size: 12px;
+    }
+
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-question i { transform: rotate(180deg); }
+
+    /* CTA */
+    .cta-section { padding: 30px 0 95px; }
+
+    .cta-box {
+      padding: 65px 30px;
+      text-align: center;
+      border-radius: 22px;
+      border: 1px solid rgba(90,130,255,.22);
+      background:
+        radial-gradient(ellipse at top left,rgba(40,116,240,.22),transparent 50%),
+        radial-gradient(ellipse at bottom right,rgba(139,92,246,.22),transparent 50%),
+        #101a2b;
+    }
+
+    .cta-box h2 {
+      font-size: clamp(29px,4vw,42px);
+      margin-bottom: 14px;
+    }
+
+    .cta-box p {
+      max-width: 600px;
+      margin: 0 auto 25px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* FOOTER */
+    footer {
+      border-top: 1px solid var(--border);
+      background: #070b13;
+      padding: 65px 0 22px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 40px;
+    }
+
+    .footer-about p {
+      color: var(--muted);
+      font-size: 12px;
+      max-width: 280px;
+      margin: 15px 0;
+    }
+
+    .footer-col h3 {
+      font-size: 13px;
+      margin-bottom: 17px;
+    }
+
+    .footer-col a {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      margin: 10px 0;
+      transition: .2s;
+    }
+
+    .footer-col a:hover { color: white; }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-links a {
+      display: grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: white;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: #78869b;
+      font-size: 11px;
+    }
+
+    @media(max-width:950px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        padding: 20px 5%;
+        background: #0b1423;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+      }
+
+      .nav-links.show { display: flex; }
+      .menu-toggle { display: block; }
+      .nav-actions .btn { display: none; }
+      .hero-grid, .workflow-grid { grid-template-columns: 1fr; }
+      .hero-image { max-width: 650px; }
+      .workflow-image { order: 2; }
+      .overview-grid { grid-template-columns: repeat(2,1fr); }
+      .footer-grid { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media(max-width:600px) {
+      .section { padding: 65px 0; }
+      .hero { padding: 65px 0; }
+      .hero h1 { font-size: 39px; }
+      .hero-image img { height: 280px; }
+      .floating-note { left: 10px; bottom: 10px; }
+      .overview-grid { grid-template-columns: repeat(2,1fr); gap: 10px; }
+      .overview-card { padding: 18px 10px; }
+      .process-step { grid-template-columns: 52px 1fr; gap: 12px; }
+      .process-list::before { left: 24px; }
+      .step-number { width: 50px; height: 50px; border-radius: 13px; font-size: 17px; }
+      .step-content { padding: 19px 16px; }
+      .step-content h3 { font-size: 16px; }
+      .requirements-grid { grid-template-columns: 1fr; }
+      .workflow-image img { height: 280px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 18px; }
+      .footer-about { grid-column: 1/-1; }
+      .footer-bottom { flex-direction: column; }
+      .cta-box { padding: 45px 20px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="how-it-works.html" class="active">How It Works</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="custom-quote.html" class="btn btn-primary">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow"><i class="fa-solid fa-route"></i> Simple Process</span>
+        <h1>From Your Idea to <span class="gradient-text">Final Delivery.</span></h1>
+        <p>
+          Getting your digital project started should be simple. Explore our services,
+          tell us what you need, review your quotation and work with us through every stage
+          until your project is ready.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="services.html" class="btn btn-primary">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="custom-quote.html" class="btn btn-outline">Request a Quote</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Digital project planning and analytics workspace">
+        <div class="floating-note">
+          <i class="fa-solid fa-circle-check"></i> A clear project process
+          <strong>Plan. Create. Deliver.</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERVIEW -->
+  <section class="section" style="padding-top:30px;">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">At a Glance</span>
+        <h2>Four Main Stages, <span class="gradient-text">One Simple Journey</span></h2>
+        <p>Here is a quick overview of how we take your requirements and turn them into a finished digital solution.</p>
+      </div>
+
+      <div class="overview-grid">
+        <div class="overview-card">
+          <div class="number">01</div>
+          <h3>Tell Us Your Idea</h3>
+          <p>Choose a service and share your requirements.</p>
+        </div>
+        <div class="overview-card">
+          <div class="number">02</div>
+          <h3>Get Your Quote</h3>
+          <p>Review the proposed scope, price and timeline.</p>
+        </div>
+        <div class="overview-card">
+          <div class="number">03</div>
+          <h3>Project Creation</h3>
+          <p>We work on your project and share progress.</p>
+        </div>
+        <div class="overview-card">
+          <div class="number">04</div>
+          <h3>Final Delivery</h3>
+          <p>Review the completed work and receive your files.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAILED PROCESS -->
+  <section class="section" style="background:#0a1120;">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Step by Step</span>
+        <h2>How Your Project <span class="gradient-text">Moves Forward</span></h2>
+        <p>Each stage is designed to keep the project clear, organised and focused on your requirements.</p>
+      </div>
+
+      <div class="process-list">
+
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Choose Your Service</h3>
+            <p>Browse our services and select the solution that best matches your needs. You can request website development, graphic design, branding, UI/UX, e-commerce, digital marketing or another digital service.</p>
+            <div class="step-tags">
+              <span>Browse Services</span><span>Compare Options</span><span>Select a Service</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Share Your Project Requirements</h3>
+            <p>Tell us about your business, project goals, preferred design, required features, budget and expected timeline. You can also share reference links or files where applicable.</p>
+            <div class="step-tags">
+              <span>Project Details</span><span>References</span><span>Budget</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Receive a Custom Quotation</h3>
+            <p>We review your requirements and prepare a quotation based on the agreed project scope. The quotation should clearly explain the deliverables, price, estimated timeline and any important conditions.</p>
+            <div class="step-tags">
+              <span>Scope Review</span><span>Pricing</span><span>Timeline</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <h3>Confirm Your Order</h3>
+            <p>Once you approve the quotation, confirm the order and follow the agreed payment instructions. Work begins after the project details and required initial payment arrangements are confirmed.</p>
+            <div class="step-tags">
+              <span>Order Confirmation</span><span>Payment Instructions</span><span>Project Start</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">05</div>
+          <div class="step-content">
+            <h3>Design and Development</h3>
+            <p>We begin working on the approved requirements. Depending on your service, this may include designing, coding, creating graphics, setting up pages or preparing digital marketing materials.</p>
+            <div class="step-tags">
+              <span>Creation</span><span>Development</span><span>Progress Updates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">06</div>
+          <div class="step-content">
+            <h3>Review and Feedback</h3>
+            <p>You review the work and share feedback. Any revisions included in the approved quotation are handled according to the agreed scope and revision terms.</p>
+            <div class="step-tags">
+              <span>Review</span><span>Feedback</span><span>Included Revisions</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">07</div>
+          <div class="step-content">
+            <h3>Final Delivery</h3>
+            <p>After approval and completion of the agreed payment terms, we deliver the final files, website access or other agreed project materials through the confirmed delivery method.</p>
+            <div class="step-tags">
+              <span>Final Approval</span><span>Files</span><span>Handover</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section class="section">
+    <div class="container workflow-grid">
+      <div class="workflow-image">
+        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Team discussing and planning a digital project">
+      </div>
+
+      <div class="workflow-content">
+        <span class="eyebrow">A Clear Experience</span>
+        <h2>Stay Informed at <span class="gradient-text">Every Stage</span></h2>
+        <p>We believe a good project starts with clear communication. The project scope, expected delivery and important requirements should be discussed before work begins.</p>
+
+        <div class="feature-line">
+          <div class="feature-icon"><i class="fa-solid fa-clipboard-list"></i></div>
+          <div>
+            <h3>Clear Project Scope</h3>
+            <p>Know what is included in your project before confirming your order.</p>
+          </div>
+        </div>
+
+        <div class="feature-line">
+          <div class="feature-icon"><i class="fa-solid fa-comments"></i></div>
+          <div>
+            <h3>Communication</h3>
+            <p>Share information and feedback through the agreed communication channel.</p>
+          </div>
+        </div>
+
+        <div class="feature-line">
+          <div class="feature-icon"><i class="fa-solid fa-list-check"></i></div>
+          <div>
+            <h3>Review Before Delivery</h3>
+            <p>Check the completed work against the agreed project requirements.</p>
+          </div>
+        </div>
+
+        <a href="track-order.html" class="btn btn-primary">Track Your Order <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT TO PREPARE -->
+  <section class="section" style="background:#0a1120;">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Before You Start</span>
+        <h2>What Should You <span class="gradient-text">Prepare?</span></h2>
+        <p>Having a few details ready can help us understand your project more quickly.</p>
+      </div>
+
+      <div class="requirements-grid">
+        <div class="requirement-card">
+          <i class="fa-solid fa-bullseye"></i>
+          <h3>Your Project Goal</h3>
+          <p>Explain what you want to achieve and who your intended audience or customers are.</p>
+        </div>
+
+        <div class="requirement-card">
+          <i class="fa-solid fa-image"></i>
+          <h3>Reference Images</h3>
+          <p>Share examples, inspiration, design references or websites you like, if available.</p>
+        </div>
+
+        <div class="requirement-card">
+          <i class="fa-solid fa-file-lines"></i>
+          <h3>Content and Information</h3>
+          <p>Prepare your text, logo, product details, brand information or other relevant material.</p>
+        </div>
+
+        <div class="requirement-card">
+          <i class="fa-solid fa-wallet"></i>
+          <h3>Estimated Budget</h3>
+          <p>Share your approximate budget so the proposed solution can match your expectations.</p>
+        </div>
+
+        <div class="requirement-card">
+          <i class="fa-solid fa-calendar-days"></i>
+          <h3>Expected Timeline</h3>
+          <p>Tell us when you would ideally like the project to be completed.</p>
+        </div>
+
+        <div class="requirement-card">
+          <i class="fa-solid fa-list-check"></i>
+          <h3>Required Features</h3>
+          <p>List important pages, functions, design elements or other project requirements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Common Questions</span>
+        <h2>Questions About <span class="gradient-text">Our Process</span></h2>
+        <p>Some helpful answers before you start your project with Digital Goods Hub.</p>
+      </div>
+
+      <div class="faq-list">
+
+        <div class="faq-item open">
+          <button class="faq-question" aria-expanded="true">
+            How do I start a project?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Browse our services, choose the one you need and submit your requirements through the custom quote form or contact page.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I request a custom service?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Yes. You can describe your project through our custom quote form. We will review the requirements and determine whether we can provide the requested solution.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How is the project price decided?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Pricing depends on the service, project scope, required features, complexity and estimated work. A quotation should be approved before the project starts.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How long does a project take?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            The timeline depends on the type and size of the project. The estimated delivery schedule will be discussed and included in the approved quotation.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Can I request changes after seeing the work?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            You can share feedback during the review stage. The number and type of included revisions will depend on the terms agreed for your project.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How can I check my order status?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            You can use the Track Order page if you have been provided with a valid order ID. Order tracking will show live information only when connected to the website's backend and order database.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            When will I receive my final files?
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Final files or access details are provided after the agreed work is completed, approved and the applicable payment terms are fulfilled.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <span class="eyebrow">Let's Get Started</span>
+        <h2>Have a Project in <span class="gradient-text">Mind?</span></h2>
+        <p>Tell us what you need. Share your idea and project requirements, and take the first step towards your digital solution.</p>
+        <div class="hero-buttons" style="justify-content:center;">
+          <a href="custom-quote.html" class="btn btn-primary">Request a Custom Quote <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="contact.html" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-about">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+          <p>Digital services for businesses, creators and individuals. Explore practical digital solutions for your next project.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Our Services</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="how-it-works.html">How It Works</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="custom-quote.html">Get a Quote</a>
+          <a href="track-order.html">Track Order</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="faq.html">FAQs</a>
+        </div>
+
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="refund-policy.html">Refund Policy</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+        <span>Designed for your digital journey.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    // Close menu after selecting a page
+    document.querySelectorAll("#navLinks a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll(".faq-question").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.closest(".faq-item");
+        const isOpen = item.classList.contains("open");
+
+        document.querySelectorAll(".faq-item").forEach(faq => {
+          faq.classList.remove("open");
+          faq.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+        });
+
+        if (!isOpen) {
+          item.classList.add("open");
+          button.setAttribute("aria-expanded", "true");
+        }
+      });
+    });
+
+    // Dynamic footer year
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

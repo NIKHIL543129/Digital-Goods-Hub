@@ -1,0 +1,1774 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Goods Hub | Professional Digital Services Marketplace</title>
+
+    <meta name="description" content="Explore professional website development, graphic design, UI/UX, SEO, digital marketing and e-commerce solutions at Digital Goods Hub.">
+    <meta name="keywords" content="Website Development, Graphic Design, UI UX Design, SEO Services, Digital Marketing, E-commerce Solutions">
+    <meta name="author" content="Digital Goods Hub">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#080d18">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Digital Goods Hub | Digital Services Marketplace">
+    <meta property="og:description" content="Professional digital solutions for individuals, startups and businesses.">
+    <meta property="og:site_name" content="Digital Goods Hub">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #2874F0;
+            --primary-light: #6EA4FF;
+            --bg: #080D18;
+            --surface: #101A2B;
+            --surface-light: #14233B;
+            --text: #F8FAFC;
+            --muted: #9AAAC0;
+            --border: rgba(255,255,255,.09);
+            --radius: 18px;
+            --container: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button, input {
+            font: inherit;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        .container {
+            width: min(var(--container), 92%);
+            margin: auto;
+        }
+
+        .gradient-text {
+            color: var(--primary-light);
+            background: linear-gradient(110deg,#75AAFF,#2874F0,#A5C7FF);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .section {
+            padding: 95px 0;
+        }
+
+        .section-heading {
+            max-width: 720px;
+            text-align: center;
+            margin: 0 auto 48px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            padding: 7px 15px;
+            color: #8EB9FF;
+            background: rgba(40,116,240,.09);
+            border: 1px solid rgba(40,116,240,.3);
+            border-radius: 30px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(27px,4vw,43px);
+            line-height: 1.25;
+            letter-spacing: -1.3px;
+            margin-bottom: 15px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* BUTTONS */
+
+        .btn {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            padding: 13px 23px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1px solid transparent;
+            transition: .25s ease;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 8px 25px rgba(40,116,240,.22);
+        }
+
+        .btn-primary:hover {
+            background: #1D64D9;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(40,116,240,.35);
+        }
+
+        .btn-outline {
+            background: rgba(255,255,255,.025);
+            border-color: var(--border);
+            color: white;
+        }
+
+        .btn-outline:hover {
+            border-color: var(--primary);
+            background: rgba(40,116,240,.08);
+        }
+
+        /* NAVIGATION */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: rgba(8,13,24,.94);
+            backdrop-filter: blur(18px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-content {
+            min-height: 76px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 16px;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .logo-icon {
+            height: 40px;
+            width: 40px;
+            display: grid;
+            place-items: center;
+            background: var(--primary);
+            border-radius: 11px;
+            font-size: 19px;
+            box-shadow: 0 6px 20px rgba(40,116,240,.25);
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: #C5D0E0;
+            font-size: 12px;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .nav-links a:hover {
+            color: #82B1FF;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .nav-actions .btn {
+            padding: 10px 16px;
+        }
+
+        .menu-toggle {
+            display: none;
+            border: 0;
+            background: transparent;
+            color: white;
+            font-size: 23px;
+        }
+
+        /* HERO */
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            padding: 105px 0 100px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: var(--primary);
+            filter: blur(180px);
+            opacity: .15;
+            border-radius: 50%;
+            top: -250px;
+            left: -180px;
+            pointer-events: none;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr .9fr;
+            align-items: center;
+            gap: 65px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            padding: 8px 14px;
+            color: #9FC5FF;
+            background: rgba(40,116,240,.1);
+            border: 1px solid rgba(40,116,240,.28);
+            border-radius: 30px;
+            font-size: 10px;
+            font-weight: 800;
+            margin-bottom: 24px;
+        }
+
+        .live-dot {
+            height: 7px;
+            width: 7px;
+            background: #4ADE80;
+            border-radius: 50%;
+            box-shadow: 0 0 10px #4ADE80;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px,5.2vw,65px);
+            font-weight: 800;
+            line-height: 1.13;
+            letter-spacing: -2.5px;
+            margin-bottom: 23px;
+        }
+
+        .hero-description {
+            max-width: 540px;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.9;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+        }
+
+        .hero-trust {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-top: 32px;
+        }
+
+        .trust-icons {
+            display: flex;
+        }
+
+        .trust-icons span {
+            width: 35px;
+            height: 35px;
+            display: grid;
+            place-items: center;
+            background: #20395F;
+            border: 2px solid var(--bg);
+            border-radius: 50%;
+            margin-left: -8px;
+            font-size: 12px;
+        }
+
+        .trust-icons span:first-child {
+            margin-left: 0;
+        }
+
+        .trust-text {
+            color: var(--muted);
+            font-size: 10px;
+        }
+
+        .trust-text strong {
+            display: block;
+            color: white;
+            font-size: 12px;
+        }
+
+        /* HERO VISUAL */
+
+        .hero-visual {
+            min-height: 410px;
+            display: grid;
+            place-items: center;
+            position: relative;
+        }
+
+        .visual-main {
+            width: 100%;
+            max-width: 440px;
+            padding: 22px;
+            border: 1px solid var(--border);
+            border-radius: 23px;
+            background: linear-gradient(145deg,#172640,#0C1424);
+            box-shadow: 0 30px 80px rgba(0,0,0,.35);
+            transform: rotate(-1deg);
+        }
+
+        .visual-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 20px;
+            font-size: 12px;
+        }
+
+        .visual-header span {
+            color: #4ADE80;
+            font-size: 10px;
+        }
+
+        .visual-display {
+            height: 190px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            gap: 12px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            background: linear-gradient(135deg,#164A9B,#2874F0);
+        }
+
+        .visual-display img {
+            position: absolute;
+            inset: 0;
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            opacity: .35;
+        }
+
+        .visual-display i,
+        .visual-display strong {
+            position: relative;
+            z-index: 1;
+            text-shadow: 0 2px 12px rgba(0,0,0,.4);
+        }
+
+        .visual-display i {
+            font-size: 50px;
+        }
+
+        .visual-display strong {
+            font-size: 19px;
+        }
+
+        .visual-stats {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 10px;
+            margin-top: 17px;
+        }
+
+        .visual-stat {
+            padding: 12px 6px;
+            border-radius: 10px;
+            text-align: center;
+            background: rgba(255,255,255,.045);
+        }
+
+        .visual-stat i {
+            color: #82B1FF;
+        }
+
+        .visual-stat strong,
+        .visual-stat small {
+            display: block;
+        }
+
+        .visual-stat strong {
+            font-size: 11px;
+        }
+
+        .visual-stat small {
+            font-size: 9px;
+            color: var(--muted);
+        }
+
+        .floating-card {
+            position: absolute;
+            padding: 13px 17px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: #17243B;
+            box-shadow: 0 15px 40px rgba(0,0,0,.3);
+            font-size: 11px;
+        }
+
+        .floating-card i {
+            color: #60A5FA;
+            margin-right: 7px;
+        }
+
+        .float-one {
+            top: 35px;
+            right: -5px;
+        }
+
+        .float-two {
+            bottom: 30px;
+            left: -10px;
+        }
+
+        /* TRUST STRIP */
+
+        .stats {
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            background: rgba(255,255,255,.015);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+            text-align: center;
+        }
+
+        .stat i {
+            color: #82B1FF;
+            font-size: 21px;
+            margin-bottom: 7px;
+        }
+
+        .stat h3 {
+            font-size: 15px;
+        }
+
+        .stat p {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* SERVICES */
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 24px;
+        }
+
+        .services-loading {
+            color: var(--muted);
+            grid-column: 1/-1;
+            text-align: center;
+        }
+
+        .service-card {
+            overflow: hidden;
+            padding: 25px;
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: linear-gradient(145deg,#142239,#0D1728);
+            transition: transform .3s,border-color .3s,box-shadow .3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(40,116,240,.6);
+            box-shadow: 0 18px 45px rgba(0,0,0,.25);
+        }
+
+        .service-card-image {
+            width: calc(100% + 50px);
+            height: 175px;
+            object-fit: cover;
+            margin: -25px -25px 22px;
+        }
+
+        .service-icon {
+            height: 48px;
+            width: 48px;
+            display: grid;
+            place-items: center;
+            background: rgba(40,116,240,.13);
+            border-radius: 13px;
+            color: #82B1FF;
+            font-size: 20px;
+            margin-bottom: 17px;
+        }
+
+        .service-card h3 {
+            font-size: 17px;
+            margin-bottom: 9px;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 17px;
+        }
+
+        .service-card a {
+            color: #82B1FF;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        /* WHY US */
+
+        .why-section {
+            background: #0C1423;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .why-visual {
+            min-height: 370px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+            padding: 35px;
+            border: 1px solid var(--border);
+            border-radius: 22px;
+            background: linear-gradient(140deg,#173B70,#101A2B);
+        }
+
+        .why-visual i {
+            font-size: 65px;
+            color: #A5C7FF;
+            margin-bottom: 20px;
+        }
+
+        .why-visual h3 {
+            font-size: 24px;
+        }
+
+        .why-visual p {
+            max-width: 320px;
+            color: #C2D0E2;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+
+        .why-content h2 {
+            font-size: clamp(28px,3.5vw,39px);
+            line-height: 1.3;
+            margin-bottom: 17px;
+        }
+
+        .why-content > p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .why-list {
+            display: grid;
+            gap: 19px;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 14px;
+        }
+
+        .why-item > i {
+            color: #70A5FF;
+            font-size: 18px;
+            margin-top: 3px;
+        }
+
+        .why-item h4 {
+            font-size: 13px;
+            margin-bottom: 4px;
+        }
+
+        .why-item p {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* PROCESS */
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4,1fr);
+            gap: 20px;
+        }
+
+        .process-card {
+            padding: 25px 16px;
+            text-align: center;
+            border: 1px solid var(--border);
+            border-radius: 15px;
+            background: var(--surface);
+        }
+
+        .process-number {
+            width: 52px;
+            height: 52px;
+            display: grid;
+            place-items: center;
+            margin: 0 auto 16px;
+            border-radius: 15px;
+            background: rgba(40,116,240,.13);
+            color: #82B1FF;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .process-card h3 {
+            font-size: 14px;
+            margin-bottom: 7px;
+        }
+
+        .process-card p {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* PORTFOLIO */
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            gap: 22px;
+        }
+
+        .portfolio-card {
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            background: var(--surface);
+        }
+
+        .portfolio-image {
+            height: 210px;
+            overflow: hidden;
+        }
+
+        .portfolio-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform .4s;
+        }
+
+        .portfolio-card:hover img {
+            transform: scale(1.06);
+        }
+
+        .portfolio-info {
+            padding: 19px;
+        }
+
+        .portfolio-info small {
+            color: #82B1FF;
+            font-size: 10px;
+            font-weight: 800;
+        }
+
+        .portfolio-info h3 {
+            font-size: 15px;
+            margin: 6px 0;
+        }
+
+        .portfolio-info p {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        /* FAQ */
+
+        .faq-list {
+            max-width: 820px;
+            margin: auto;
+            display: grid;
+            gap: 12px;
+        }
+
+        .faq-item {
+            overflow: hidden;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: var(--surface);
+        }
+
+        .faq-question {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+            padding: 19px 20px;
+            border: 0;
+            background: transparent;
+            color: white;
+            text-align: left;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .faq-question i {
+            color: #82B1FF;
+            transition: transform .25s;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            display: none;
+            padding: 0 20px 20px;
+            color: var(--muted);
+            font-size: 12px;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* CTA */
+
+        .cta-section {
+            padding: 35px 0 95px;
+        }
+
+        .cta-box {
+            padding: 65px 25px;
+            border: 1px solid rgba(40,116,240,.3);
+            border-radius: 23px;
+            text-align: center;
+            background: linear-gradient(125deg,#153D79,#10213D);
+        }
+
+        .cta-box h2 {
+            font-size: clamp(27px,4vw,40px);
+            margin-bottom: 13px;
+        }
+
+        .cta-box p {
+            color: #D5E4FA;
+            font-size: 13px;
+            margin-bottom: 25px;
+        }
+
+        .cta-box .btn {
+            background: white;
+            color: #174A9B;
+        }
+
+        /* FOOTER */
+
+        footer {
+            padding: 65px 0 25px;
+            background: #060A12;
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 45px;
+        }
+
+        .footer-about p {
+            max-width: 280px;
+            color: var(--muted);
+            font-size: 11px;
+            margin-top: 17px;
+        }
+
+        .footer-column h4 {
+            font-size: 13px;
+            margin-bottom: 17px;
+        }
+
+        .footer-column ul {
+            list-style: none;
+            display: grid;
+            gap: 11px;
+        }
+
+        .footer-column a {
+            color: var(--muted);
+            font-size: 11px;
+        }
+
+        .footer-column a:hover {
+            color: #82B1FF;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 35px;
+            height: 35px;
+            display: grid;
+            place-items: center;
+            border: 1px solid var(--border);
+            border-radius: 9px;
+        }
+
+        .footer-bottom {
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 15px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 10px;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width:1000px) {
+            .nav-links {
+                gap: 13px;
+            }
+
+            .nav-links a {
+                font-size: 11px;
+            }
+
+            .hero-grid {
+                gap: 30px;
+            }
+
+            .services-grid,
+            .portfolio-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+
+        @media(max-width:800px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 76px;
+                left: 0;
+                width: 100%;
+                padding: 24px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 19px;
+                background: #0C1423;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .nav-actions .login-link {
+                display: none;
+            }
+
+            .hero {
+                padding: 75px 0;
+            }
+
+            .hero-grid,
+            .why-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-content {
+                text-align: center;
+            }
+
+            .hero-description {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons,
+            .hero-trust {
+                justify-content: center;
+            }
+
+            .why-content {
+                order: -1;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2,1fr);
+            }
+        }
+
+        @media(max-width:520px) {
+            .section {
+                padding: 65px 0;
+            }
+
+            .logo {
+                font-size: 12px;
+            }
+
+            .logo-icon {
+                height: 35px;
+                width: 35px;
+            }
+
+            .nav-actions .btn {
+                padding: 9px 11px;
+                font-size: 10px;
+            }
+
+            .hero h1 {
+                font-size: 39px;
+                letter-spacing: -1.5px;
+            }
+
+            .hero-description {
+                font-size: 13px;
+            }
+
+            .hero-visual {
+                min-height: 330px;
+            }
+
+            .visual-main {
+                padding: 15px;
+            }
+
+            .visual-display {
+                height: 145px;
+            }
+
+            .float-one {
+                top: 0;
+                right: 0;
+            }
+
+            .float-two {
+                bottom: 0;
+                left: 0;
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2,1fr);
+                row-gap: 24px;
+            }
+
+            .services-grid,
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                gap: 10px;
+            }
+
+            .why-content h2 {
+                font-size: 29px;
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2,1fr);
+                gap: 28px 15px;
+            }
+
+            .footer-about {
+                grid-column: 1/-1;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cta-box {
+                padding: 42px 20px;
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="/assets/css/upgrade.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="container nav-content">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">
+                <i class="fa-solid fa-cube"></i>
+            </span>
+            <span>DIGITAL GOODS <span class="gradient-text">HUB</span></span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="login.html" class="login-link btn btn-outline">Login</a>
+            <a href="register.html" class="btn btn-primary">Get Started</a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                type="button">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </div>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <span class="live-dot"></span>
+                YOUR COMPLETE DIGITAL SERVICES PARTNER
+            </div>
+
+            <h1>
+                Build Your Ideas Into
+                <span class="gradient-text">Digital Success.</span>
+            </h1>
+
+            <p class="hero-description">
+                From professional website development to creative graphic
+                design, digital marketing and business solutions, discover
+                the digital services your business needs in one place.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="services.html" class="btn btn-primary">
+                    Explore Services
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="custom-quote.html" class="btn btn-outline">
+                    Get a Custom Quote
+                </a>
+            </div>
+
+            <div class="hero-trust">
+                <div class="trust-icons">
+                    <span><i class="fa-solid fa-code"></i></span>
+                    <span><i class="fa-solid fa-pen-nib"></i></span>
+                    <span><i class="fa-solid fa-chart-line"></i></span>
+                </div>
+
+                <div class="trust-text">
+                    <strong>Multiple Digital Services</strong>
+                    One destination for your digital requirements
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+
+            <div class="visual-main">
+
+                <div class="visual-header">
+                    <strong>
+                        <i class="fa-solid fa-layer-group"></i>
+                        Digital Solutions
+                    </strong>
+                    <span>
+                        <i class="fa-solid fa-circle"></i>
+                        Project Services
+                    </span>
+                </div>
+
+                <div class="visual-display">
+                    <img
+                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=85"
+                        alt="Digital development workspace"
+                        fetchpriority="high">
+
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <strong>Build. Design. Grow.</strong>
+                </div>
+
+                <div class="visual-stats">
+
+                    <div class="visual-stat">
+                        <i class="fa-solid fa-code"></i>
+                        <strong>Web</strong>
+                        <small>Development</small>
+                    </div>
+
+                    <div class="visual-stat">
+                        <i class="fa-solid fa-pen-nib"></i>
+                        <strong>Creative</strong>
+                        <small>Design</small>
+                    </div>
+
+                    <div class="visual-stat">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <strong>Digital</strong>
+                        <small>Solutions</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="floating-card float-one">
+                <i class="fa-solid fa-circle-check"></i>
+                Professional Solutions
+            </div>
+
+            <div class="floating-card float-two">
+                <i class="fa-solid fa-headset"></i>
+                Customer Support
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SERVICE INFORMATION STRIP -->
+<section class="stats">
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Solutions</h3>
+            <p>Development and Design</p>
+        </div>
+
+        <div class="stat">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Creative Services</h3>
+            <p>Graphics and Branding</p>
+        </div>
+
+        <div class="stat">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Digital Growth</h3>
+            <p>Marketing and SEO</p>
+        </div>
+
+        <div class="stat">
+            <i class="fa-solid fa-headset"></i>
+            <h3>Customer Support</h3>
+            <p>Project Assistance</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- DYNAMIC SERVICES -->
+<section class="section" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">Our Services</span>
+
+            <h2>
+                Digital Services.
+                <span class="gradient-text">One Destination.</span>
+            </h2>
+
+            <p>
+                Explore our available services and find the right digital
+                solution for your personal or business requirements.
+            </p>
+        </div>
+
+        <!-- IMPORTANT: Existing home.js loads database services here -->
+        <div class="services-grid">
+            <p class="services-loading">Loading our services...</p>
+        </div>
+
+        <div style="text-align:center;margin-top:35px;">
+            <a href="services.html" class="btn btn-outline">
+                Explore All Services
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- WHY CHOOSE US -->
+<section class="section why-section">
+    <div class="container why-grid">
+
+        <div class="why-visual">
+            <i class="fa-solid fa-rocket"></i>
+
+            <h3>Ideas Into Reality</h3>
+
+            <p>
+                Creative thinking, practical digital solutions and
+                organized project management for your business.
+            </p>
+        </div>
+
+        <div class="why-content">
+
+            <span class="section-tag">Why Digital Goods Hub</span>
+
+            <h2>
+                Your Digital Projects Deserve
+                <span class="gradient-text">The Right Partner.</span>
+            </h2>
+
+            <p>
+                Find multiple digital services under one roof.
+                Explore packages, submit requirements and manage
+                your projects through a single platform.
+            </p>
+
+            <div class="why-list">
+
+                <div class="why-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <h4>Multiple Services in One Place</h4>
+                        <p>
+                            Website development, design, marketing,
+                            SEO and other digital services.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <h4>Clear Service Packages</h4>
+                        <p>
+                            Review available packages, deliverables
+                            and pricing before placing an order.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <h4>Order Management</h4>
+                        <p>
+                            Access your orders and follow project
+                            progress through your customer account.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="why-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div>
+                        <h4>Customer Assistance</h4>
+                        <p>
+                            Contact us for project requirements,
+                            quotations and support.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how-it-works">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">Simple Process</span>
+
+            <h2>
+                How It
+                <span class="gradient-text">Works.</span>
+            </h2>
+
+            <p>
+                A straightforward process to get started with
+                your digital project.
+            </p>
+        </div>
+
+        <div class="process-grid">
+
+            <div class="process-card">
+                <div class="process-number">01</div>
+                <h3>Explore Services</h3>
+                <p>
+                    Browse available services and find
+                    what your project requires.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">02</div>
+                <h3>Select a Package</h3>
+                <p>
+                    Review available packages or request
+                    a custom quotation.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">03</div>
+                <h3>Submit Requirements</h3>
+                <p>
+                    Share your project details and
+                    necessary information.
+                </p>
+            </div>
+
+            <div class="process-card">
+                <div class="process-number">04</div>
+                <h3>Manage Your Project</h3>
+                <p>
+                    Access your customer account
+                    for order updates and assistance.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+<section class="section" id="portfolio">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">Our Work</span>
+
+            <h2>
+                Creative Work.
+                <span class="gradient-text">Digital Solutions.</span>
+            </h2>
+
+            <p>
+                Discover the types of website, branding and
+                digital solutions available through our services.
+            </p>
+        </div>
+
+        <div class="portfolio-grid">
+
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85"
+                        loading="lazy"
+                        alt="Business website design concept">
+                </div>
+
+                <div class="portfolio-info">
+                    <small>WEB DEVELOPMENT</small>
+                    <h3>Business Website</h3>
+                    <p>Professional website design and development.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=900&q=85"
+                        loading="lazy"
+                        alt="Graphic design workspace">
+                </div>
+
+                <div class="portfolio-info">
+                    <small>GRAPHIC DESIGN</small>
+                    <h3>Creative Branding</h3>
+                    <p>Visual identity and creative design concepts.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-card">
+                <div class="portfolio-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85"
+                        loading="lazy"
+                        alt="Business analytics interface">
+                </div>
+
+                <div class="portfolio-info">
+                    <small>DIGITAL SOLUTIONS</small>
+                    <h3>Business Dashboard</h3>
+                    <p>Organized digital interfaces and solutions.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div style="text-align:center;margin-top:35px;">
+            <a href="portfolio.html" class="btn btn-outline">
+                View Portfolio
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="section" id="faq">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">Frequently Asked Questions</span>
+
+            <h2>
+                Have Questions?
+                <span class="gradient-text">We Can Help.</span>
+            </h2>
+
+            <p>
+                Find answers to common questions about
+                our digital services and ordering process.
+            </p>
+        </div>
+
+        <div class="faq-list">
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    What services does Digital Goods Hub provide?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="faq-answer">
+                    We offer website development, website design,
+                    graphic design, logo design, UI/UX design,
+                    digital marketing, SEO, e-commerce solutions
+                    and other digital services.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    How can I place an order?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Explore our services, select an available package,
+                    provide your project requirements and follow
+                    the ordering process.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    Can I request a custom project?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Yes. You can submit a custom quotation request
+                    with your project details and requirements.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    Can I track my project?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Registered customers can access their account
+                    to view available order and project information.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    Do you provide international services?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Our services can be discussed with customers
+                    from different locations. Available payment
+                    methods depend on supported payment options.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" type="button">
+                    How can I contact support?
+                    <i class="fa-solid fa-chevron-down"></i>
+                </button>
+
+                <div class="faq-answer">
+                    Visit our contact page to submit your
+                    questions and project-related enquiries.
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CALL TO ACTION -->
+<section class="cta-section">
+
+    <div class="container">
+
+        <div class="cta-box">
+
+            <h2>Ready to Start Your Next Project?</h2>
+
+            <p>
+                Tell us what you need. Explore our services
+                and find the right digital solution.
+            </p>
+
+            <a href="custom-quote.html" class="btn">
+                Start Your Project
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-cube"></i>
+                    </span>
+
+                    <span>
+                        DIGITAL GOODS
+                        <span class="gradient-text">HUB</span>
+                    </span>
+                </a>
+
+                <p>
+                    Your complete digital services partner.
+                    Explore website development, creative design,
+                    marketing and professional digital solutions.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Quick Links</h4>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Our Services</h4>
+
+                <ul>
+                    <li><a href="services.html">Website Development</a></li>
+                    <li><a href="services.html">Graphic Design</a></li>
+                    <li><a href="services.html">UI/UX Design</a></li>
+                    <li><a href="services.html">Digital Marketing</a></li>
+                    <li><a href="services.html">SEO Services</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>Customer Support</h4>
+
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="faq.html">FAQs</a></li>
+                    <li><a href="track-order.html">Track Order</a></li>
+                    <li><a href="login.html">My Account</a></li>
+                    <li><a href="custom-quote.html">Get a Quote</a></li>
+                </ul>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="year"></span>
+                Digital Goods Hub. All Rights Reserved.
+            </p>
+
+            <p>
+                <a href="privacy-policy.html">Privacy Policy</a>
+                &nbsp; | &nbsp;
+                <a href="terms.html">Terms & Conditions</a>
+                &nbsp; | &nbsp;
+                <a href="refund-policy.html">Refund Policy</a>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- EXISTING HOMEPAGE JAVASCRIPT -->
+<script src="/js/home.js" defer></script>
+
+</body>
+</html>

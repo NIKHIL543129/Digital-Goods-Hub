@@ -1,0 +1,773 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Track your Digital Goods Hub order. Check order status, project progress and delivery updates.">
+<title>Track Your Order | Digital Goods Hub</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root{
+  --bg:#080d18;
+  --surface:#101a2b;
+  --surface2:#0b1423;
+  --blue:#2874f0;
+  --purple:#8b5cf6;
+  --white:#f7f9ff;
+  --muted:#a3afc2;
+  --border:rgba(255,255,255,.09);
+  --gradient:linear-gradient(120deg,#2874f0,#8b5cf6);
+  --green:#39d69b;
+  --orange:#ffb65e;
+  --red:#ff747f;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{
+  font-family:'Plus Jakarta Sans',sans-serif;
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+
+/* NAVBAR */
+.navbar{
+  position:sticky;top:0;z-index:1000;
+  background:rgba(8,13,24,.9);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--border);
+}
+.nav-inner{
+  min-height:76px;display:flex;
+  align-items:center;justify-content:space-between;gap:20px;
+}
+.logo{font-size:22px;font-weight:800;letter-spacing:-.8px}
+.logo span{color:#4388ff}
+.nav-links{display:flex;align-items:center;gap:25px}
+.nav-links a{color:var(--muted);font-size:12px;font-weight:600;transition:.2s}
+.nav-links a:hover,.nav-links a.active{color:white}
+.nav-cta{padding:11px 18px;border-radius:9px;background:var(--gradient);color:white!important}
+.menu-toggle{
+  display:none;background:var(--surface);color:white;
+  border:1px solid var(--border);padding:9px 12px;
+  border-radius:8px;cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  position:relative;padding:75px 0 105px;overflow:hidden;
+  background:
+  radial-gradient(ellipse at 12% 20%,rgba(40,116,240,.2),transparent 43%),
+  radial-gradient(ellipse at 90% 70%,rgba(139,92,246,.16),transparent 40%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;
+  gap:55px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:rgba(40,116,240,.12);
+  border:1px solid rgba(40,116,240,.25);
+  color:#a9c9ff;padding:8px 14px;
+  border-radius:50px;font-size:11px;font-weight:700;margin-bottom:21px;
+}
+.hero h1{
+  font-size:clamp(38px,5vw,57px);
+  line-height:1.14;letter-spacing:-2px;margin-bottom:20px;
+}
+.gradient-text{
+  background:linear-gradient(90deg,#58a0ff,#ad82ff);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{font-size:14px;color:var(--muted);max-width:520px}
+.hero-points{display:flex;flex-wrap:wrap;gap:18px;margin-top:25px}
+.hero-points span{font-size:11px;color:#c1cee2;display:flex;gap:8px;align-items:center}
+.hero-points i{color:var(--green)}
+.hero-image{position:relative}
+.hero-image img{
+  width:100%;height:350px;object-fit:cover;
+  border-radius:23px;border:1px solid var(--border);
+  box-shadow:0 25px 70px rgba(0,0,0,.35);
+}
+.image-float{
+  position:absolute;bottom:-25px;left:-20px;
+  display:flex;align-items:center;gap:12px;
+  background:#121e32;border:1px solid var(--border);
+  border-radius:14px;padding:15px 18px;
+  box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+.image-float-icon{
+  width:42px;height:42px;display:grid;place-items:center;
+  background:rgba(57,214,155,.13);color:var(--green);
+  border-radius:12px;font-size:18px;
+}
+.image-float strong{display:block;font-size:12px}
+.image-float small{display:block;color:var(--muted);font-size:10px}
+
+/* TRACKING AREA */
+.tracking-wrap{position:relative;margin-top:-53px;z-index:2}
+.tracking-card{
+  background:linear-gradient(145deg,#14223a,#0d1728);
+  border:1px solid rgba(116,155,255,.22);
+  border-radius:20px;padding:35px;
+  box-shadow:0 25px 65px rgba(0,0,0,.3);
+}
+.tracking-heading{text-align:center;margin-bottom:25px}
+.tracking-heading h2{font-size:24px;margin-bottom:7px}
+.tracking-heading p{font-size:12px;color:var(--muted)}
+.search-form{
+  display:flex;gap:12px;max-width:720px;margin:auto;
+}
+.input-wrap{
+  flex:1;display:flex;align-items:center;gap:12px;
+  background:#080f1d;border:1px solid rgba(255,255,255,.12);
+  padding:0 16px;border-radius:10px;min-width:0;
+}
+.input-wrap i{color:#77aaff}
+.input-wrap input{
+  width:100%;height:52px;background:transparent;
+  border:0;outline:0;color:white;font-size:13px;
+}
+.input-wrap input::placeholder{color:#68778e}
+.track-btn{
+  border:0;border-radius:10px;background:var(--gradient);
+  color:white;padding:0 25px;font-weight:700;
+  font-size:12px;cursor:pointer;white-space:nowrap;
+  transition:.25s;
+}
+.track-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(40,116,240,.25)}
+.search-help{text-align:center;color:#7f91ad;font-size:10px;margin-top:14px}
+.search-help button{
+  color:#86b6ff;background:none;border:0;
+  cursor:pointer;text-decoration:underline;
+}
+
+/* RESULT AREA */
+.result-area{display:none;margin-top:30px}
+.result-area.show{display:block}
+.result-top{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:15px;flex-wrap:wrap;margin-bottom:18px;
+}
+.result-top h3{font-size:17px}
+.order-number{color:#94baff;font-size:11px;font-weight:700}
+.status-pill{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:7px 12px;border-radius:30px;
+  background:rgba(57,214,155,.12);
+  border:1px solid rgba(57,214,155,.22);
+  color:var(--green);font-size:10px;font-weight:800;
+}
+.status-pill.progress{background:rgba(40,116,240,.13);color:#8ab8ff;border-color:rgba(40,116,240,.25)}
+.status-pill.pending{background:rgba(255,182,94,.12);color:var(--orange);border-color:rgba(255,182,94,.22)}
+.status-pill.cancelled{background:rgba(255,116,127,.12);color:var(--red);border-color:rgba(255,116,127,.22)}
+
+.order-summary{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  background:#0a1424;border:1px solid var(--border);
+  border-radius:13px;overflow:hidden;margin-bottom:25px;
+}
+.summary-item{padding:18px;border-right:1px solid var(--border)}
+.summary-item:last-child{border:0}
+.summary-item small{display:block;color:#8494ac;font-size:10px;margin-bottom:6px}
+.summary-item strong{font-size:12px;display:block;overflow-wrap:anywhere}
+
+/* TIMELINE */
+.tracking-content{
+  display:grid;grid-template-columns:1.2fr .8fr;
+  gap:20px;align-items:start;
+}
+.panel{
+  background:#0a1424;border:1px solid var(--border);
+  border-radius:14px;padding:24px;
+}
+.panel h3{font-size:14px;margin-bottom:22px}
+.timeline{position:relative;padding-left:4px}
+.timeline:before{
+  content:"";position:absolute;left:14px;top:14px;bottom:15px;
+  width:2px;background:#26364e;
+}
+.timeline-step{
+  position:relative;display:flex;gap:15px;
+  padding-bottom:24px;z-index:1;
+}
+.timeline-step:last-child{padding-bottom:0}
+.step-icon{
+  width:29px;height:29px;flex-shrink:0;
+  display:grid;place-items:center;border-radius:50%;
+  background:#17263c;border:2px solid #344965;
+  color:#71849f;font-size:10px;
+}
+.timeline-step.done .step-icon{
+  background:rgba(57,214,155,.16);
+  border-color:var(--green);color:var(--green);
+}
+.timeline-step.current .step-icon{
+  background:rgba(40,116,240,.18);
+  border-color:#4388ff;color:#8ab8ff;
+  box-shadow:0 0 0 5px rgba(40,116,240,.08);
+}
+.step-details strong{display:block;font-size:11px;margin:2px 0 4px}
+.step-details p{font-size:10px;color:var(--muted)}
+.step-date{display:block;font-size:9px;color:#7c90aa;margin-top:5px}
+
+/* ORDER DETAILS */
+.detail-row{
+  display:flex;justify-content:space-between;gap:12px;
+  padding:12px 0;border-bottom:1px solid var(--border);
+  font-size:10px;
+}
+.detail-row:last-child{border:0}
+.detail-row span{color:var(--muted)}
+.detail-row strong{text-align:right;font-weight:600}
+.order-help{
+  margin-top:18px;padding:15px;border-radius:10px;
+  background:rgba(40,116,240,.09);
+  border:1px solid rgba(40,116,240,.18);
+}
+.order-help p{font-size:10px;color:#c1d3ef;margin-bottom:10px}
+.small-btn{
+  display:inline-flex;align-items:center;gap:7px;
+  font-size:10px;font-weight:700;color:#8bb8ff;
+}
+
+/* EMPTY / ERROR */
+.message-box{
+  display:none;padding:17px;border-radius:10px;
+  margin-top:18px;font-size:11px;
+}
+.message-box.show{display:block}
+.message-box.error{
+  color:#ff9da5;background:rgba(255,116,127,.08);
+  border:1px solid rgba(255,116,127,.2);
+}
+.message-box.info{
+  color:#a8caff;background:rgba(40,116,240,.08);
+  border:1px solid rgba(40,116,240,.2);
+}
+.demo-note{
+  padding:12px 15px;margin-top:20px;border-radius:10px;
+  background:rgba(255,182,94,.07);
+  border:1px solid rgba(255,182,94,.18);
+  color:#d6c2a5;font-size:10px;
+}
+.demo-note i{color:var(--orange);margin-right:7px}
+
+/* HOW IT WORKS */
+.section{padding:75px 0}
+.section-heading{text-align:center;max-width:650px;margin:0 auto 38px}
+.section-heading span{font-size:11px;color:#80adff;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.section-heading h2{font-size:clamp(26px,4vw,36px);line-height:1.25;margin:10px 0}
+.section-heading p{font-size:12px;color:var(--muted)}
+.info-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.info-card{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:16px;padding:25px;transition:.25s;
+}
+.info-card:hover{transform:translateY(-5px);border-color:rgba(40,116,240,.4)}
+.info-icon{
+  width:48px;height:48px;display:grid;place-items:center;
+  background:rgba(40,116,240,.14);color:#80b1ff;
+  border-radius:13px;font-size:19px;margin-bottom:17px;
+}
+.info-card h3{font-size:14px;margin-bottom:8px}
+.info-card p{font-size:11px;color:var(--muted)}
+
+/* FAQ */
+.faq-list{max-width:820px;margin:auto;display:grid;gap:12px}
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.faq-question{
+  width:100%;padding:18px 20px;background:none;border:0;
+  color:white;display:flex;justify-content:space-between;
+  gap:15px;text-align:left;font-size:11px;font-weight:700;cursor:pointer;
+}
+.faq-question i{color:#83afff;transition:.2s}
+.faq-answer{display:none;padding:0 20px 18px;color:var(--muted);font-size:11px}
+.faq-item.open .faq-answer{display:block}
+.faq-item.open .faq-question i{transform:rotate(180deg)}
+
+/* CTA */
+.contact-banner{
+  padding:38px;border-radius:19px;
+  border:1px solid rgba(111,145,255,.2);
+  background:linear-gradient(110deg,rgba(40,116,240,.2),rgba(139,92,246,.16)),#111b2d;
+  display:flex;justify-content:space-between;align-items:center;
+  gap:20px;
+}
+.contact-banner h2{font-size:22px;margin-bottom:8px}
+.contact-banner p{font-size:11px;color:var(--muted);max-width:560px}
+.contact-btn{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:13px 20px;border-radius:9px;
+  background:var(--gradient);color:white;
+  font-size:11px;font-weight:700;white-space:nowrap;
+}
+
+/* FOOTER */
+footer{background:#060a12;border-top:1px solid var(--border);padding:60px 0 22px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding-bottom:38px}
+.footer-about p{color:var(--muted);font-size:11px;max-width:270px;margin:14px 0}
+.footer-col h4{font-size:12px;margin-bottom:16px}
+.footer-col a{display:block;color:var(--muted);font-size:10px;margin-bottom:11px}
+.footer-col a:hover{color:white}
+.socials{display:flex;gap:9px}
+.socials a{
+  width:33px;height:33px;display:grid;place-items:center;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:8px;color:#b6c6e0;
+}
+.footer-bottom{
+  border-top:1px solid var(--border);padding-top:19px;
+  display:flex;justify-content:space-between;gap:15px;
+  color:#7f8ca2;font-size:10px;
+}
+.footer-bottom a{margin-left:13px}
+.whatsapp{
+  position:fixed;right:22px;bottom:22px;z-index:999;
+  width:52px;height:52px;border-radius:50%;
+  display:grid;place-items:center;background:#20c66b;
+  color:white;font-size:25px;box-shadow:0 8px 25px rgba(0,0,0,.35);
+}
+
+@media(max-width:900px){
+  .nav-links{
+    display:none;position:absolute;top:76px;left:0;width:100%;
+    padding:22px 5%;background:#0b1423;
+    border-bottom:1px solid var(--border);
+    flex-direction:column;align-items:stretch;gap:17px;
+  }
+  .nav-links.open{display:flex}
+  .menu-toggle{display:block}
+  .hero-grid{gap:30px}
+  .tracking-content{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:650px){
+  .hero{padding:55px 0 85px}
+  .hero-grid{grid-template-columns:1fr}
+  .hero h1{font-size:39px}
+  .hero-image img{height:260px}
+  .image-float{left:8px}
+  .tracking-card{padding:22px 16px}
+  .search-form{flex-direction:column}
+  .track-btn{height:49px}
+  .order-summary{grid-template-columns:repeat(2,1fr)}
+  .summary-item:nth-child(2){border-right:0}
+  .summary-item:nth-child(-n+2){border-bottom:1px solid var(--border)}
+  .info-grid{grid-template-columns:1fr}
+  .section{padding:55px 0}
+  .contact-banner{padding:27px;align-items:flex-start;flex-direction:column}
+  .footer-grid{gap:25px 14px}
+  .footer-bottom{flex-direction:column}
+  .footer-bottom a{margin:0 12px 0 0}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="services.html" class="nav-cta">Explore Services <i class="fas fa-arrow-right"></i></a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i class="fas fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow"><i class="fas fa-location-dot"></i> ORDER TRACKING PORTAL</span>
+      <h1>Your Project, <span class="gradient-text">Every Step.</span></h1>
+      <p>
+        Waiting for your digital service? Check your order status, see project
+        progress and stay updated from order confirmation to final delivery.
+        Everything in one place.
+      </p>
+      <div class="hero-points">
+        <span><i class="fas fa-check-circle"></i> Easy order tracking</span>
+        <span><i class="fas fa-check-circle"></i> Progress updates</span>
+        <span><i class="fas fa-check-circle"></i> Support access</span>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Digital project team reviewing work progress">
+      <div class="image-float">
+        <div class="image-float-icon"><i class="fas fa-chart-line"></i></div>
+        <div>
+          <strong>Stay updated on your project</strong>
+          <small>Track your order progress online</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACK ORDER -->
+<section class="tracking-wrap" id="track">
+  <div class="container">
+    <div class="tracking-card">
+      <div class="tracking-heading">
+        <h2><i class="fas fa-box-open" style="color:#80b1ff"></i> Track Your Order</h2>
+        <p>Enter your Order ID below to view your latest order information.</p>
+      </div>
+
+      <form class="search-form" id="trackForm">
+        <div class="input-wrap">
+          <i class="fas fa-hashtag"></i>
+          <input type="text" id="orderInput" placeholder="Enter your Order ID" autocomplete="off" required>
+        </div>
+        <button class="track-btn" type="submit" id="trackButton">
+          <i class="fas fa-magnifying-glass"></i> Track Order
+        </button>
+      </form>
+
+      <div class="search-help">Your Order ID is available in your order confirmation. Secure order tracking will be enabled after the backend and customer verification are connected.</div>
+
+      <div class="message-box error" id="errorMessage" role="alert"></div>
+      <div class="message-box info" id="infoMessage" role="status"></div>
+
+      <!-- ORDER RESULT -->
+      <div class="result-area" id="resultArea" aria-live="polite">
+
+        <div class="result-top">
+          <div>
+            <h3>Order Overview</h3>
+            <span class="order-number" id="displayOrderId"></span>
+          </div>
+          <span class="status-pill" id="statusPill">
+            <i class="fas fa-circle"></i> Processing
+          </span>
+        </div>
+
+        <div class="order-summary">
+          <div class="summary-item">
+            <small>Customer</small>
+            <strong id="customerName">Customer</strong>
+          </div>
+          <div class="summary-item">
+            <small>Order Date</small>
+            <strong id="orderDate">-</strong>
+          </div>
+          <div class="summary-item">
+            <small>Service</small>
+            <strong id="serviceName">-</strong>
+          </div>
+          <div class="summary-item">
+            <small>Expected Delivery</small>
+            <strong id="deliveryDate">-</strong>
+          </div>
+        </div>
+
+        <div class="tracking-content">
+          <div class="panel">
+            <h3><i class="fas fa-route" style="color:#82b2ff;margin-right:8px"></i> Project Progress</h3>
+            <div class="timeline" id="timeline"></div>
+          </div>
+
+          <div class="panel">
+            <h3><i class="fas fa-receipt" style="color:#82b2ff;margin-right:8px"></i> Order Details</h3>
+            <div class="detail-row">
+              <span>Order ID</span>
+              <strong id="detailOrderId">-</strong>
+            </div>
+            <div class="detail-row">
+              <span>Service</span>
+              <strong id="detailService">-</strong>
+            </div>
+            <div class="detail-row">
+              <span>Amount</span>
+              <strong id="detailAmount">-</strong>
+            </div>
+            <div class="detail-row">
+              <span>Payment Status</span>
+              <strong id="detailPayment">-</strong>
+            </div>
+            <div class="detail-row">
+              <span>Order Status</span>
+              <strong id="detailStatus">-</strong>
+            </div>
+
+            <div class="order-help">
+              <p>Need help with this order? Our support team can assist you.</p>
+              <a href="contact.html" class="small-btn">
+                Contact Support <i class="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section">
+  <div class="container">
+    <div class="section-heading">
+      <span>Easy for every customer</span>
+      <h2>How Order Tracking Works</h2>
+      <p>Follow these three simple steps to check the progress of your digital service.</p>
+    </div>
+
+    <div class="info-grid">
+      <div class="info-card">
+        <div class="info-icon"><i class="fas fa-envelope"></i></div>
+        <h3>01. Get Your Order ID</h3>
+        <p>After placing an order, use the Order ID provided in your confirmation message or customer account.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon"><i class="fas fa-keyboard"></i></div>
+        <h3>02. Enter Your Details</h3>
+        <p>Enter your Order ID in the tracking box and submit it to find the matching order.</p>
+      </div>
+      <div class="info-card">
+        <div class="info-icon"><i class="fas fa-chart-line"></i></div>
+        <h3>03. View Your Progress</h3>
+        <p>Check the current project status, order details and available delivery information.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" style="padding-top:20px">
+  <div class="container">
+    <div class="section-heading">
+      <span>Need assistance?</span>
+      <h2>Order Tracking FAQs</h2>
+      <p>Quick answers to questions about tracking your order.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-question" aria-expanded="true">
+          Where can I find my Order ID?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          Your Order ID should be provided in your order confirmation or customer dashboard after an order is successfully created.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          My Order ID is not working. What should I do?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          Check that you entered the correct Order ID without extra spaces. If it still does not work, contact our support team with your order confirmation.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          How often will my order status change?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          Your order status will change when a new project milestone is recorded by the team. The actual update frequency depends on the service and project.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          What does "In Progress" mean?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          It means work on your order has started. The team may be preparing, designing, developing or completing the service you requested.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Can I request a change to my order?
+          <i class="fas fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          Yes. Contact our team with your Order ID and explain the change you need. Additional work may require a separate quotation.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORT CTA -->
+<section class="section" style="padding-top:15px">
+  <div class="container">
+    <div class="contact-banner">
+      <div>
+        <h2>Can't find your order?</h2>
+        <p>Don't worry. Contact our support team and share your Order ID or payment reference so we can help you.</p>
+      </div>
+      <a href="contact.html" class="contact-btn">Get Order Support <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+        <p>Creative digital solutions to help businesses build, grow and improve their online presence.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Our Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <a href="services.html">Website Development</a>
+        <a href="services.html">Graphic Design</a>
+        <a href="services.html">Digital Marketing</a>
+        <a href="services.html">SEO Services</a>
+        <a href="services.html">E-commerce Solutions</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Information</h4>
+        <a href="faq.html">FAQs</a>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="refund-policy.html">Refund Policy</a>
+        <a href="contact.html">Help & Support</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+      <span>
+        <a href="terms.html">Terms</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="refund-policy.html">Refunds</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<script>
+const trackForm = document.getElementById('trackForm');
+const orderInput = document.getElementById('orderInput');
+const resultArea = document.getElementById('resultArea');
+const errorMessage = document.getElementById('errorMessage');
+const infoMessage = document.getElementById('infoMessage');
+
+function hideMessages(){
+  errorMessage.classList.remove('show');
+  infoMessage.classList.remove('show');
+  errorMessage.textContent = '';
+  infoMessage.textContent = '';
+}
+
+function showInfo(message){
+  resultArea.classList.remove('show');
+  infoMessage.textContent = message;
+  infoMessage.classList.add('show');
+}
+
+trackForm.addEventListener('submit', function(event){
+  event.preventDefault();
+  hideMessages();
+
+  const orderId = orderInput.value.trim().toUpperCase();
+  if(!orderId){
+    errorMessage.textContent = 'Please enter your Order ID.';
+    errorMessage.classList.add('show');
+    return;
+  }
+
+  // Tracking is intentionally not simulated. A secure backend and customer
+  // verification flow must exist before real order information is displayed.
+  showInfo('Order tracking is not active yet. It will be available after the secure order-tracking backend and customer verification are implemented.');
+});
+
+// FAQ accordion
+document.querySelectorAll('.faq-question').forEach(button=>{
+  button.addEventListener('click',()=>{
+    const item = button.closest('.faq-item');
+    const willOpen = !item.classList.contains('open');
+
+    document.querySelectorAll('.faq-item').forEach(faq=>{
+      faq.classList.remove('open');
+      faq.querySelector('.faq-question').setAttribute('aria-expanded','false');
+    });
+
+    if(willOpen){
+      item.classList.add('open');
+      button.setAttribute('aria-expanded','true');
+    }
+  });
+});
+
+// Mobile navigation
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+
+if(menuToggle && navLinks){
+  menuToggle.addEventListener('click',()=>{
+    const isOpen = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',isOpen);
+    menuToggle.innerHTML = isOpen
+      ? '<i class="fas fa-times"></i>'
+      : '<i class="fas fa-bars"></i>';
+  });
+
+  navLinks.querySelectorAll('a').forEach(link=>{
+    link.addEventListener('click',()=>{
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+    });
+  });
+}
+
+const yearElement = document.getElementById('year');
+if(yearElement) yearElement.textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>

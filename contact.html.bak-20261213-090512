@@ -1,0 +1,797 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Digital Goods Hub for website development, graphic design, e-commerce, SEO and digital marketing services.">
+  <title>Contact Us | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --surface2: #131f33;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --white: #ffffff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a { text-decoration: none; color: inherit; }
+    button, input, select, textarea { font: inherit; }
+
+    .container {
+      width: min(1160px, 90%);
+      margin: auto;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,13,24,.92);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.8px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--blue); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      transition: .25s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active { color: white; }
+
+    .nav-cta, .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      border: 0;
+      border-radius: 9px;
+      padding: 13px 20px;
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      background: linear-gradient(110deg, var(--blue), var(--purple));
+      transition: .25s;
+    }
+
+    .btn:hover, .nav-cta:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(40,116,240,.25);
+    }
+
+    .menu-btn {
+      display: none;
+      color: white;
+      background: transparent;
+      border: 0;
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    .hero {
+      position: relative;
+      padding: 95px 0 85px;
+      overflow: hidden;
+      background:
+        radial-gradient(ellipse at 15% 20%, rgba(40,116,240,.19), transparent 40%),
+        radial-gradient(ellipse at 90% 70%, rgba(139,92,246,.16), transparent 40%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr .9fr;
+      align-items: center;
+      gap: 60px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #83b2ff;
+      background: rgba(40,116,240,.12);
+      border: 1px solid rgba(40,116,240,.24);
+      border-radius: 30px;
+      padding: 7px 13px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 61px);
+      line-height: 1.12;
+      letter-spacing: -2.5px;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      background: linear-gradient(100deg, #58a0ff, #a78bfa);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      max-width: 550px;
+      font-size: 15px;
+      margin-bottom: 28px;
+    }
+
+    .hero-image {
+      position: relative;
+      min-height: 365px;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 25px 70px rgba(0,0,0,.3);
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      min-height: 365px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .image-caption {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      padding: 16px 18px;
+      background: rgba(8,13,24,.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .image-caption strong { display: block; font-size: 14px; }
+    .image-caption span { color: var(--muted); font-size: 12px; }
+
+    .contact-section { padding: 75px 0 100px; }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(27px, 4vw, 39px);
+      line-height: 1.2;
+      letter-spacing: -1.2px;
+      margin-bottom: 13px;
+    }
+
+    .section-heading p { color: var(--muted); font-size: 14px; }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: .82fr 1.18fr;
+      gap: 25px;
+      align-items: stretch;
+    }
+
+    .contact-info, .contact-form {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+    }
+
+    .contact-info h3, .contact-form h3 {
+      font-size: 21px;
+      margin-bottom: 10px;
+    }
+
+    .contact-info > p, .form-intro {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 28px;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      padding: 17px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .info-icon {
+      width: 43px;
+      height: 43px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      color: #8bb8ff;
+      background: rgba(40,116,240,.13);
+      border-radius: 11px;
+    }
+
+    .info-item h4 { font-size: 13px; margin-bottom: 3px; }
+    .info-item p, .info-item a { color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+
+    .socials {
+      display: flex;
+      gap: 10px;
+      margin-top: 25px;
+    }
+
+    .socials a {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      color: var(--muted);
+      transition: .2s;
+    }
+
+    .socials a:hover { color: white; background: var(--blue); }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .form-group { margin-bottom: 18px; }
+
+    .form-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      background: #0b1423;
+      color: white;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 13px 14px;
+      outline: none;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(40,116,240,.1);
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: #66758c; }
+
+    .form-group select option { background: #101a2b; }
+
+    .form-group textarea {
+      min-height: 125px;
+      resize: vertical;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 12px;
+    }
+
+    .submit-btn { width: 100%; padding: 15px; }
+
+    .whatsapp-card {
+      margin-top: 24px;
+      padding: 19px;
+      border-radius: 13px;
+      background: rgba(37,211,102,.07);
+      border: 1px solid rgba(37,211,102,.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+    }
+
+    .whatsapp-card h4 { font-size: 13px; }
+    .whatsapp-card p { color: var(--muted); font-size: 11px; }
+    .whatsapp-card a { color: #4ade80; font-size: 22px; }
+
+    .process-section {
+      padding: 75px 0;
+      background: #0b1423;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .process-card {
+      padding: 25px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    .process-card .number {
+      color: #80adff;
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 17px;
+    }
+
+    .process-card h3 { font-size: 16px; margin-bottom: 9px; }
+    .process-card p { color: var(--muted); font-size: 12px; }
+
+    .footer {
+      padding: 55px 0 25px;
+      background: #060a12;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 40px;
+    }
+
+    .footer-about p {
+      color: var(--muted);
+      font-size: 12px;
+      max-width: 290px;
+      margin-top: 15px;
+    }
+
+    .footer h4 { font-size: 13px; margin-bottom: 16px; }
+    .footer-links { display: grid; gap: 10px; }
+    .footer-links a { color: var(--muted); font-size: 12px; }
+    .footer-links a:hover { color: white; }
+
+    .copyright {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: #7d899c;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #25d366;
+      color: white;
+      font-size: 27px;
+      box-shadow: 0 8px 25px rgba(37,211,102,.3);
+      z-index: 999;
+    }
+
+    @media(max-width: 900px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: #0b1423;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 19px;
+      }
+
+      .nav-links.show { display: flex; }
+      .menu-btn { display: block; }
+      .nav-cta { display: none; }
+      .hero-grid { grid-template-columns: 1fr; gap: 35px; }
+      .hero-image { max-width: 650px; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media(max-width: 600px) {
+      .hero { padding: 65px 0; }
+      .hero-image, .hero-image img { min-height: 260px; }
+      .contact-section { padding: 55px 0; }
+      .contact-info, .contact-form { padding: 23px 19px; }
+      .form-row { grid-template-columns: 1fr; gap: 0; }
+      .process-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 15px; }
+      .footer-about { grid-column: 1 / -1; }
+      .whatsapp-card { align-items: flex-start; }
+      h1 { letter-spacing: -1.5px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <a href="#contactForm" class="nav-cta">Get a Quote <i class="fa-solid fa-arrow-right"></i></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i class="fa-solid fa-comments"></i> Let's Talk</span>
+          <h1>Have a Project in Mind? <span>Let's Connect.</span></h1>
+          <p>
+            Tell us what you want to build. Whether you need a website, a creative design,
+            an online store or digital marketing support, we're ready to hear your ideas.
+          </p>
+          <a href="#contactForm" class="btn">Send an Enquiry <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Creative team discussing a digital project">
+          <div class="image-caption">
+            <strong>Let's Build Something Great</strong>
+            <span>Your ideas deserve the right digital support.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Contact Digital Goods Hub</span>
+          <h2>We'd Love to Hear From You</h2>
+          <p>Share your requirements and we'll get back to you with the next steps.</p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info">
+            <h3>Contact Information</h3>
+            <p>Use the details below to get in touch with our team.</p>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-regular fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:goodsupplyhubofficial@gmail.com">goodsupplyhubofficial@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <h4>WhatsApp</h4>
+                <a href="https://wa.me/919354513537" target="_blank" rel="noopener">Chat with us on WhatsApp</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-regular fa-clock"></i></div>
+              <div>
+                <h4>Working Hours</h4>
+                <p>Monday to Saturday<br>Working hours to be confirmed</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <h4>Location</h4>
+                <p>India</p>
+              </div>
+            </div>
+
+            <div class="socials">
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+
+            <div class="whatsapp-card">
+              <div>
+                <h4>Prefer WhatsApp?</h4>
+                <p>Send us a direct message.</p>
+              </div>
+              <a href="https://wa.me/919354513537" target="_blank" rel="noopener" aria-label="WhatsApp">
+                <i class="fa-brands fa-whatsapp"></i>
+              </a>
+            </div>
+          </aside>
+
+          <div class="contact-form" id="contactForm">
+            <h3>Send Us a Message</h3>
+            <p class="form-intro">Fill out the form with your project details. Fields marked * are required.</p>
+
+            <form id="enquiryForm">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name *</label>
+                  <input type="text" id="name" name="name" placeholder="Enter your name" required maxlength="100">
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address *</label>
+                  <input type="email" id="email" name="email" placeholder="you@example.com" required maxlength="150">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone / WhatsApp</label>
+                  <input type="tel" id="phone" name="phone" placeholder="Your contact number" maxlength="20">
+                </div>
+
+                <div class="form-group">
+                  <label for="service">Interested Service *</label>
+                  <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option>Website Development</option>
+                    <option>Website Design</option>
+                    <option>E-commerce Development</option>
+                    <option>Graphic Design</option>
+                    <option>Logo & Branding</option>
+                    <option>UI/UX Design</option>
+                    <option>SEO Services</option>
+                    <option>Digital Marketing</option>
+                    <option>Website Maintenance</option>
+                    <option>Other / Custom Requirement</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="budget">Estimated Budget</label>
+                <select id="budget" name="budget">
+                  <option value="">Select your budget (optional)</option>
+                  <option>Below ₹5,000</option>
+                  <option>₹5,000 - ₹10,000</option>
+                  <option>₹10,000 - ₹25,000</option>
+                  <option>₹25,000 - ₹50,000</option>
+                  <option>Above ₹50,000</option>
+                  <option>Not decided yet</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Tell Us About Your Project *</label>
+                <textarea id="message" name="message" placeholder="Describe your requirements, goals and any important details..." required maxlength="3000"></textarea>
+              </div>
+
+              <button type="submit" class="btn submit-btn">
+                Send Enquiry <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+              <p class="form-note">
+                This demo form opens WhatsApp with your enquiry. Your message is not stored on this website.
+                Connect a secure backend before accepting real customer enquiries.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Simple Process</span>
+          <h2>What Happens Next?</h2>
+          <p>Getting started with your digital project is simple.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card">
+            <div class="number">STEP 01</div>
+            <h3>Share Your Requirements</h3>
+            <p>Tell us about your project, goals, preferred services and budget.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="number">STEP 02</div>
+            <h3>Discuss the Plan</h3>
+            <p>We'll review your enquiry and discuss the suitable approach, scope and pricing.</p>
+          </div>
+
+          <div class="process-card">
+            <div class="number">STEP 03</div>
+            <h3>Start Your Project</h3>
+            <p>Once the details are agreed upon, we can begin working on your project.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+          <p>Digital services to help businesses build, improve and grow their online presence.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="portfolio.html">Portfolio</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Our Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Graphic Design</a>
+            <a href="services.html">E-commerce</a>
+            <a href="services.html">Digital Marketing</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Information</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="faq.html">FAQs</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+        <span>Built for your digital growth.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/919354513537" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+
+      const data = new FormData(form);
+
+      const message = [
+        "Hello Digital Goods Hub!",
+        "",
+        "I would like to enquire about your services.",
+        "",
+        "Name: " + data.get("name"),
+        "Email: " + data.get("email"),
+        "Phone: " + (data.get("phone") || "Not provided"),
+        "Service: " + data.get("service"),
+        "Budget: " + (data.get("budget") || "Not specified"),
+        "",
+        "Project Details:",
+        data.get("message")
+      ].join("\n");
+
+      // Replace this placeholder with your actual WhatsApp number.
+      const whatsappNumber = "919354513537";
+
+      if (!/^\d{10,15}$/.test(whatsappNumber)) {
+        alert("Please configure your WhatsApp number in the website code before using this form.");
+        return;
+      }
+
+      const whatsappURL = "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+      window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    });
+  </script>
+
+</body>
+</html>

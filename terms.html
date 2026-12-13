@@ -1,0 +1,697 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read the Terms and Conditions for using Digital Goods Hub and purchasing digital services.">
+  <title>Terms & Conditions | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --white: #fff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.8;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    .container { width: min(1160px, 90%); margin: auto; }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,13,24,.94);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 78px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.8px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--blue); }
+
+    .nav-links { display: flex; align-items: center; gap: 25px; }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      transition: .2s;
+    }
+
+    .nav-links a:hover, .nav-links a.active { color: white; }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 20px;
+      border: 0;
+      border-radius: 9px;
+      background: linear-gradient(110deg, var(--blue), var(--purple));
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .btn:hover { transform: translateY(-3px); }
+
+    .menu-btn {
+      display: none;
+      color: white;
+      background: transparent;
+      border: 0;
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 85px 0 70px;
+      background:
+        radial-gradient(ellipse at 15% 20%, rgba(40,116,240,.19), transparent 40%),
+        radial-gradient(ellipse at 90% 70%, rgba(139,92,246,.16), transparent 40%);
+    }
+
+    .hero-content { max-width: 780px; }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #83b2ff;
+      background: rgba(40,116,240,.12);
+      border: 1px solid rgba(40,116,240,.24);
+      border-radius: 30px;
+      padding: 7px 13px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 57px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+      margin-bottom: 18px;
+    }
+
+    h1 span {
+      background: linear-gradient(100deg, #58a0ff, #a78bfa);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p { color: var(--muted); font-size: 14px; max-width: 670px; }
+
+    .document-section { padding: 70px 0 95px; }
+
+    .document-layout {
+      display: grid;
+      grid-template-columns: 250px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .toc {
+      position: sticky;
+      top: 105px;
+      padding: 22px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .toc h3 { font-size: 15px; margin-bottom: 15px; }
+
+    .toc-links { display: grid; gap: 10px; }
+
+    .toc-links a {
+      color: var(--muted);
+      font-size: 11px;
+      transition: .2s;
+    }
+
+    .toc-links a:hover { color: #80adff; }
+
+    .document {
+      padding: 38px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+    }
+
+    .document-intro {
+      padding: 18px 20px;
+      background: rgba(40,116,240,.08);
+      border: 1px solid rgba(40,116,240,.18);
+      border-radius: 11px;
+      color: #c4d6f5;
+      font-size: 12px;
+      margin-bottom: 32px;
+    }
+
+    .document section {
+      padding: 25px 0;
+      border-bottom: 1px solid var(--border);
+      scroll-margin-top: 105px;
+    }
+
+    .document section:first-of-type { padding-top: 0; }
+    .document section:last-child { border-bottom: 0; }
+
+    .document h2 {
+      font-size: 18px;
+      margin-bottom: 12px;
+      letter-spacing: -.4px;
+    }
+
+    .document p {
+      color: var(--muted);
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .document ul {
+      padding-left: 20px;
+      color: var(--muted);
+      font-size: 12px;
+      margin: 12px 0;
+    }
+
+    .document li { padding: 4px 0; }
+
+    .document strong { color: #e5edfa; }
+
+    .last-updated {
+      display: inline-block;
+      color: #80adff;
+      font-size: 11px;
+      margin-bottom: 15px;
+    }
+
+    .contact-banner {
+      margin-top: 25px;
+      padding: 28px;
+      border-radius: 15px;
+      background: linear-gradient(110deg, rgba(40,116,240,.16), rgba(139,92,246,.13));
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .contact-banner h3 { font-size: 17px; margin-bottom: 5px; }
+    .contact-banner p { color: var(--muted); font-size: 11px; }
+
+    .footer { padding: 55px 0 25px; background: #060a12; }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 40px;
+    }
+
+    .footer-about p { color: var(--muted); font-size: 12px; max-width: 290px; margin-top: 15px; }
+    .footer h4 { font-size: 13px; margin-bottom: 16px; }
+    .footer-links { display: grid; gap: 10px; }
+    .footer-links a { color: var(--muted); font-size: 12px; }
+    .footer-links a:hover { color: white; }
+
+    .copyright {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: #7d899c;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #25d366;
+      color: white;
+      font-size: 27px;
+      z-index: 999;
+    }
+
+    @media(max-width: 900px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: #0b1423;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 19px;
+      }
+
+      .nav-links.show { display: flex; }
+      .menu-btn { display: block; }
+      .nav-cta { display: none; }
+      .document-layout { grid-template-columns: 1fr; }
+      .toc { position: static; }
+      .toc-links { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media(max-width: 600px) {
+      .hero { padding: 60px 0; }
+      .document-section { padding: 45px 0 65px; }
+      .document { padding: 22px 18px; }
+      .toc-links { grid-template-columns: 1fr; }
+      .contact-banner { flex-direction: column; align-items: flex-start; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 15px; }
+      .footer-about { grid-column: 1 / -1; }
+    }
+
+    @media print {
+      body { background: white; color: black; }
+      .navbar, .toc, .footer, .floating-whatsapp, .contact-banner { display: none !important; }
+      .hero { background: white; padding: 20px 0; }
+      .hero p, .document p, .document li { color: #333; }
+      .document { background: white; border: 0; padding: 0; }
+      .document h2, .document strong { color: black; }
+      .document section { break-inside: avoid; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn nav-cta">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow"><i class="fa-solid fa-file-contract"></i> Legal Information</span>
+          <h1>Terms & <span>Conditions.</span></h1>
+          <p>
+            Please read these terms carefully before using Digital Goods Hub
+            or requesting any of our digital services.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="document-section">
+      <div class="container document-layout">
+
+        <aside class="toc">
+          <h3>On This Page</h3>
+          <nav class="toc-links">
+            <a href="#acceptance">1. Acceptance</a>
+            <a href="#services">2. Our Services</a>
+            <a href="#orders">3. Orders</a>
+            <a href="#pricing">4. Pricing & Payments</a>
+            <a href="#delivery">5. Delivery</a>
+            <a href="#revisions">6. Revisions</a>
+            <a href="#cancellations">7. Cancellation</a>
+            <a href="#responsibilities">8. Responsibilities</a>
+            <a href="#ownership">9. Ownership</a>
+            <a href="#third-party">10. Third Parties</a>
+            <a href="#liability">11. Liability</a>
+            <a href="#changes">12. Changes</a>
+            <a href="#law">13. Governing Law</a>
+            <a href="#contact">14. Contact</a>
+          </nav>
+        </aside>
+
+        <article class="document">
+          <span class="last-updated">Last updated: November 2026</span>
+
+          <div class="document-intro">
+            These Terms & Conditions are a draft for Digital Goods Hub.
+            Review and customize them for your actual business operations before publishing.
+          </div>
+
+          <section id="acceptance">
+            <h2>1. Acceptance of Terms</h2>
+            <p>
+              By accessing or using the Digital Goods Hub website, submitting an enquiry,
+              or requesting our services, you agree to these Terms & Conditions.
+            </p>
+            <p>
+              If you do not agree with these terms, please do not use the website
+              or request services through it.
+            </p>
+          </section>
+
+          <section id="services">
+            <h2>2. Our Services</h2>
+            <p>
+              Digital Goods Hub offers digital and creative services, which may include:
+            </p>
+            <ul>
+              <li>Website development and website design.</li>
+              <li>E-commerce website solutions.</li>
+              <li>Graphic design, logo design and branding.</li>
+              <li>UI/UX design.</li>
+              <li>Search engine optimization (SEO).</li>
+              <li>Digital marketing services.</li>
+              <li>Website maintenance and other digital services.</li>
+            </ul>
+            <p>
+              The exact service, features, deliverables and scope will be confirmed
+              separately before an order is accepted.
+            </p>
+          </section>
+
+          <section id="orders">
+            <h2>3. Orders and Project Confirmation</h2>
+            <p>
+              An enquiry or quotation request does not automatically create a confirmed order.
+              An order will be considered accepted only after the project scope, price,
+              timeline and payment terms have been agreed upon.
+            </p>
+            <p>
+              We may request additional information or materials before confirming a project.
+            </p>
+            <ul>
+              <li>Customers should provide accurate contact and project information.</li>
+              <li>Any special requirements should be communicated before confirmation.</li>
+              <li>Changes to an agreed project scope may affect cost and delivery time.</li>
+            </ul>
+          </section>
+
+          <section id="pricing">
+            <h2>4. Pricing and Payments</h2>
+            <p>
+              Prices displayed on the website are indicative unless explicitly stated
+              as final. A custom quotation may be required depending on the project.
+            </p>
+            <p>
+              Payment amounts, payment methods, advance requirements and milestones
+              will be communicated before work begins.
+            </p>
+            <ul>
+              <li>Customers should verify payment details before transferring funds.</li>
+              <li>Keep transaction receipts and payment references.</li>
+              <li>Work may be paused if an agreed payment is overdue.</li>
+              <li>Additional work outside the agreed scope may involve extra charges.</li>
+            </ul>
+            <p>
+              Applicable taxes, if any, will be communicated in the quotation or invoice.
+            </p>
+          </section>
+
+          <section id="delivery">
+            <h2>5. Project Delivery</h2>
+            <p>
+              Delivery timelines are estimates based on the project scope, complexity,
+              availability of required materials and customer feedback.
+            </p>
+            <p>
+              Delays may occur if required content, approvals, access details or payments
+              are not provided on time.
+            </p>
+            <p>
+              The agreed deliverables and delivery method will be specified during
+              project confirmation.
+            </p>
+          </section>
+
+          <section id="revisions">
+            <h2>6. Revisions and Additional Work</h2>
+            <p>
+              Revision limits, included changes and approval stages will depend on the
+              selected service or package and will be confirmed before the project starts.
+            </p>
+            <p>
+              Requests that significantly change the original requirements, add new features
+              or require extra work may need a revised quotation.
+            </p>
+          </section>
+
+          <section id="cancellations">
+            <h2>7. Cancellation and Refunds</h2>
+            <p>
+              Cancellation requests should be submitted in writing through our official
+              contact channels.
+            </p>
+            <p>
+              Any refund, where applicable, will depend on the agreed project terms,
+              work already completed, expenses incurred and applicable law.
+            </p>
+            <p>
+              The applicable cancellation and refund conditions should be communicated
+              to the customer before payment. Please review our Refund Policy once published.
+            </p>
+            <p>
+              Nothing in these terms is intended to remove any consumer rights that
+              cannot legally be excluded.
+            </p>
+          </section>
+
+          <section id="responsibilities">
+            <h2>8. Customer Responsibilities</h2>
+            <p>Customers agree to:</p>
+            <ul>
+              <li>Provide accurate information and genuine project materials.</li>
+              <li>Ensure they have permission to use supplied images, logos, text and other content.</li>
+              <li>Respond to questions and approval requests within a reasonable time.</li>
+              <li>Make agreed payments according to the confirmed schedule.</li>
+              <li>Not request unlawful, fraudulent or infringing work.</li>
+            </ul>
+          </section>
+
+          <section id="ownership">
+            <h2>9. Intellectual Property and Ownership</h2>
+            <p>
+              Ownership and usage rights for final deliverables will depend on the
+              agreed service terms and payment completion.
+            </p>
+            <p>
+              Customers are responsible for ensuring that materials they provide
+              do not violate another person's intellectual property rights.
+            </p>
+            <p>
+              Third-party fonts, stock images, plugins, software and other licensed
+              materials may remain subject to their respective licence conditions.
+            </p>
+          </section>
+
+          <section id="third-party">
+            <h2>10. Third-Party Services</h2>
+            <p>
+              Some projects may require third-party services such as domain registrars,
+              hosting providers, payment gateways, plugins or external software.
+            </p>
+            <p>
+              These providers may have separate fees, terms, availability and privacy policies.
+              Customers should review those conditions before purchasing or using them.
+            </p>
+          </section>
+
+          <section id="liability">
+            <h2>11. Limitation of Liability</h2>
+            <p>
+              We will take reasonable care when providing agreed services. However,
+              we do not guarantee uninterrupted access to third-party platforms,
+              hosting providers or external services.
+            </p>
+            <p>
+              To the extent permitted by applicable law, Digital Goods Hub will not
+              be responsible for indirect losses caused by events outside its reasonable
+              control.
+            </p>
+            <p>
+              These terms do not exclude liability where exclusion is prohibited by law.
+            </p>
+          </section>
+
+          <section id="changes">
+            <h2>12. Changes to These Terms</h2>
+            <p>
+              We may update these Terms & Conditions when our services, business processes
+              or legal requirements change.
+            </p>
+            <p>
+              Updated terms will be published on this page with a revised update date.
+              Continued use of the website after an update is subject to applicable law.
+            </p>
+          </section>
+
+          <section id="law">
+            <h2>13. Governing Law</h2>
+            <p>
+              These terms are intended to be governed by the applicable laws of India.
+              Any dispute will be handled by the competent courts or authorities
+              as determined under applicable law.
+            </p>
+          </section>
+
+          <section id="contact">
+            <h2>14. Contact Information</h2>
+            <p>
+              If you have questions about these Terms & Conditions, contact Digital Goods Hub:
+            </p>
+            <ul>
+              <li><strong>Business:</strong> Digital Goods Hub</li>
+              <li><strong>Country:</strong> India</li>
+              <li><strong>Email:</strong> goodsupplyhubofficial@gmail.com</li>
+              <li><strong>WhatsApp:</strong> +91 93545 13537</li>
+            </ul>
+          </section>
+
+          <div class="contact-banner">
+            <div>
+              <h3>Have a question about our terms?</h3>
+              <p>Contact us before placing your order if you need clarification.</p>
+            </div>
+            <a href="contact.html" class="btn">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+          <p>Digital services to help businesses build, improve and grow their online presence.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="portfolio.html">Portfolio</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Our Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Graphic Design</a>
+            <a href="services.html">E-commerce</a>
+            <a href="services.html">Digital Marketing</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Information</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="faq.html">FAQs</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+        <span>Built for your digital growth.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/919354513537" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+# Private pages provide X-Robots-Tag noindex headers.
+# They remain crawlable so search engines can see those headers.

@@ -1,0 +1,1708 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261213170433
+Username: LALIT-PC\lalit
+RunAs User: LALIT-PC\lalit
+Configuration Name: 
+Machine: LALIT-PC (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\lalit\Downloads\Microsoft VS Code\c1c08d4bc3\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+Process ID: 4252
+PSVersion: 5.1.26100.10248
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.10248
+BuildVersion: 10.0.26100.10248
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+========================================
+ DIGITAL GOODS HUB - MASTER AUDIT
+========================================
+
+===== 1. PROJECT AND GIT STATUS =====
+Root: C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub
+Date: 12/13/2026 17:04:33
+Git repository not detected.
+
+===== 2. PACKAGE SCRIPTS =====
+
+
+===== 3. PROJECT FILE INVENTORY =====
+
+--- .\src\routes ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-20261127-152845
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-20261128-140102
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-20261128-140207
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-20261128-140357
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-admin-files-20261209-213221
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-admin-message-download-20261211-174902
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-invoice-routes-20261211-192246
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-message-uploads-20261211-173519
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-orders-20261209-211122
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-packages-20261127-183455
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-payment-routes-20261211-192015
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-quotation-routes-20261211-183822
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-refund-confirm-20261211-194232
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-refund-confirmation-20261211-194043
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup-support-20261211-164639
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.backup_admin_settings_20261212_200246
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\admin.routes.js.before-order-status-route-20261209-215900.bak
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\auth.routes.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\auth.routes.js.backup-login-limit-20261210-190144
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\auth.routes.js.backup-password-reset-20261210-192131
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup-customer-message-download-20261211-174522
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup-customer-refund-request-20261211-200453
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup-mark-all-notifications-20261212-090026
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup-message-uploads-20261211-173519
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup-notification-read-20261212-085819
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup-quotation-acceptance-20261211-185117
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup_account_deactivation_20261212_165630
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup_email_change_20261212_165329
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup_upi_backend_20261212_181908
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.backup_upi_customer_review_20261212_190118
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\customer.routes.js.before-upload-route-20261209-200856
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\routes\public.routes.js
+
+--- .\src\controllers ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-auth.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-customers.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-dashboard.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-dashboard.controller.js.backup-orders-20261209-211122
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-dashboard.controller.js.backup_email_config_fix_20261212_191859
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-files.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-invoices.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-invoices.controller.js.backup-invoice-email-20261211-192908
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-invoices.controller.js.backup-notification-preferences-20261212-133349
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup-email-outbox-20261210-173739
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup-email-outbox-20261210-173749
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup-notification-preferences-order-20261212-132757
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup-notification-preferences-order-dedupe-20261212-133111
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup-notification-preferences-order-fix-20261212-132845
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup-notification-preferences-order-fix-20261212-132926
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.backup_package_snapshot_20261212_175217
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.bak-20261213-094504
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.before-create-20261209-211559
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.before-status-update-20261209-215601.bak
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-orders.controller.js.before-status-update-20261209-215819.bak
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-packages.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-packages.controller.js.backup-active-category-20261211-160441
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup-notification-preferences-refund-20261212-133224
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup-payment-reconciliation-20261211-193418
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup-refund-confirm-20261211-194232
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup-refund-confirmation-20261211-194043
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup-refund-customer-inapp-20261211-204849
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup-refund-customer-note-20261211-205754
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup_admin_refund_notifications_20261212_211533
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup_refund_email_guard_20261212_211948
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup_refund_reason_limit_20261212_212059
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-payments.controller.js.backup_upi_customer_review_20261212_190118
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-quotations.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-quotations.controller.js.backup-notification-preferences-20261212-133349
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-quotations.controller.js.backup_quotation_lock_20261212_170212
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-quotations.controller.js.backup_quotation_lock_20261212_170627
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-2026-11-28T08-17-55-578Z
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-2026-11-28T08-20-47-461Z
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-2026-11-28T08-25-55-278Z
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-20261128-140102
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-20261128-140207
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-20261128-140357
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-services.controller.js.backup-error-handling-20261127-153501
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-settings.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-settings.controller.js.backup_db_env_docs_20261212_202258
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-settings.controller.js.backup_maintenance_mode_20261212_201644
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-admin-message-download-20261211-174902
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-controller-recovery-20261211-171725
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-message-attachments-20261211-174137
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-message-pagination-20261211-171127
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-notification-preferences-20261212-133349
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-pagination-refinement-20261211-171338
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-support-latest-messages-20261211-170112
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\admin-support.controller.js.backup-visible-read-pointer-20261211-171422
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\auth.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-20261127-194353
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-admin-support-notifications-20261211-165057
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-customer-message-download-20261211-174522
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-customer-message-pagination-20261211-172816
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-customer-payment-history-20261211-163355
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-customer-refund-request-20261211-200453
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-customer-refunds-20261211-194856
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-description-fix-20261211-143510
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-email-automation-20261210-183919
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-mark-all-notifications-20261212-090026
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-message-attachments-20261211-174100
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-message-read-tracking-20261211-163617
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-notification-preferences-20261212-090759
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-notification-preferences-customer-20261212-132307
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-notification-read-20261212-085819
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-order-response-amount-20261211-162850
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-package-pricing-20261211-145332
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-package-service-consistency-20261211-162814
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-payment-reconciliation-20261211-193418
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-quotation-acceptance-20261211-185117
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-quotation-integration-20261211-183104
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-quote-check-20261211-145440
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-refund-admin-email-20261211-204609
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-refund-admin-inapp-20261211-204741
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-refund-request-email-20261211-204435
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup-support-latest-messages-20261211-170112
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_20261212_133749
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_20261212_133922
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_account_deactivation_20261212_165630
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_admin_notifications_20261212_201545
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_email_change_20261212_165329
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_package_snapshot_20261212_175217
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_quotation_acceptance_visibility_20261212_171032
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_quotation_discount_display_20261212_170936
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.backup_upi_backend_20261212_181908
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.bak-20261213-094133
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.before-attachment-integration-20261209-200740
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.before-file-helpers-20261209-200608
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\customer.controller.js.before-recovery-20261209-200517
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\login.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\password-reset.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\password-reset.controller.js.backup-security-20261210-193850
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\password-reset.controller.js.backup-security-final-20261210-194031
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js.backup-2026-11-28T08-17-55-578Z
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js.backup-2026-11-28T08-20-47-461Z
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js.backup-2026-11-28T08-25-55-278Z
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js.backup-active-filter-20261211-160600
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js.backup-package-integration-20261211-152514
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\controllers\public-services.controller.js.backup-package-status-20261127-183455
+
+--- .\src\middleware ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\admin-api.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\admin-file-upload.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\auth.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\auth.middleware.js.backup-assets-fix-20261210-200327
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\auth.middleware.js.backup_customer_page_security_20261212_165801
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\auth.middleware.js.backup_security_review_20261212_192604
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\customer-api.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\customer-file-upload.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\maintenance-mode.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\maintenance-mode.middleware.js.backup_maintenance_message_20261212_201709
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\message-file-upload.middleware.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\middleware\service-image-upload.middleware.js
+
+--- .\src\config ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\config\csrf.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\config\database.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\src\config\session.js
+
+--- .\public ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\about.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\about.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\contact.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\contact.html.bak-20261213-090512
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\custom-quote.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\custom-quote.html.bak-20261213-095519
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\faq.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\faq.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\forgot-password.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\how-it-works.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\index.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\login.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\portfolio.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\portfolio.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\pricing.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\pricing.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\privacy-policy.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\project-details.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\refund-policy.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\refund-policy.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\register.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\robots.txt
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\service-details.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\services.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\terms.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\terms.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\terms.html.bak-20261213-090301
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\track-order.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\track-order.html.bak-20261213-084552
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-customers.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-dashboard.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-files.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-invoices.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-orders.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-packages.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-payments.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-portfolio.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-quotations.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-quotations.html.bak-20261213-093143
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-quotations.html.csp-backup-20261213-163805
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-reports.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-security-log.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-services.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-settings.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-settings.html.backup-20261213-164739
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-settings.html.backup-css-20261213-165015
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-settings.html.backup-webhook-label-20261213-170151
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\admin-support.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\login.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\css\admin-settings.css
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-customers.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-customers.js.bak-20261213-093622
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-dashboard.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-files.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-invoices.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-orders.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-orders.js.bak-20261213-093448
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-orders.js.bak-20261213-093622
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-packages.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-quotations.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-services.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-settings.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\admin\js\admin-support.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\css\services-catalogue.css
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\css\upgrade.css
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\admin-login.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\customer-api.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\dashboard.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\forgot-password.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\invoices.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\login.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\messages.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\my-files.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\my-orders.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\my-projects.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\order-details.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\payments.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\place-order.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\profile.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\register.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\assets\js\service-details-packages.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\dashboard.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\invoices.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\messages.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\my-files.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\my-orders.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\my-profile.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\my-projects.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\order-details.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\payments.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\place-order.html
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\customer\js\place-order.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\js\home.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\public\js\services-catalogue.js
+
+--- .\database\migrations ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\001_initial_schema.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\002_payments_and_delivery.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\003_auth_sessions.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\004_customer_preferences.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\005_service_package_management.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\006_service_benefits.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\007_admin_file_management.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\008_email_outbox.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\008_email_outbox.sql.backup-20261210-204408
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\009_customer_message_read_tracking.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\010_order_message_files.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\011_quotation_management.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\012_payment_admin_reviews.sql
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\database\migrations\013_admin_application_settings.sql
+
+--- .\tests ---
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\tests\project-integrity.test.js
+C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\tests\security-middleware.test.js
+
+===== 4. ORDER ROUTE AND UPLOAD MIDDLEWARE =====
+
+--- .\src\routes\customer.routes.js ---
+const express = require("express");
+const c = require("../controllers/customer.controller");
+const { requireCustomerApi } = require("../middleware/customer-api.middleware");
+const { uploadCustomerFiles } = require("../middleware/customer-file-upload.middleware");
+const { uploadMessageFiles } = require("../middleware/message-file-upload.middleware");
+
+const router = express.Router();
+router.use(requireCustomerApi);
+
+router.get("/summary", c.dashboardSummary);
+router.get("/notifications", c.notifications);
+router.patch("/notifications/:notificationId/read", c.markNotificationRead);
+router.patch("/notifications/read-all", c.markAllNotificationsRead);
+router.get("/profile", c.profile);
+router.patch("/profile", c.updateProfile);
+router.post("/profile/password", c.updatePassword);
+router.post("/profile/deactivate", c.deactivateAccount);
+router.post("/profile/email-change/request", c.requestEmailChange);
+router.post("/profile/email-change/verify", c.verifyEmailChange);
+router.patch("/profile/preferences", c.updatePreferences);
+router.get("/sessions", c.listSessions);
+router.post("/sessions/revoke-others", c.revokeOtherSessions);
+
+router.get("/orders", c.orders);
+router.post("/orders", uploadCustomerFiles, c.createOrder);
+router.get("/orders/:orderId", c.orderDetails);
+router.post("/orders/:orderId/quotation/accept", c.acceptQuotation);
+router.get("/projects", c.projects);
+router.get("/invoices", c.invoices);
+router.get("/invoices/:id/download", c.downloadInvoice);
+router.get("/orders/:orderId/upi-instructions", c.upiInstructions);
+router.post("/orders/:orderId/upi-payments", c.submitUpiPayment);
+router.get("/payments", c.payments);
+router.post("/payments/:paymentId/refunds", c.requestRefund);
+router.get("/payments/pending", c.pendingPayments);
+router.get("/files", c.files);
+router.get("/files/:id/download", c.downloadFile);
+
+router.get("/message-files/:id/download", c.downloadMessageFile);
+router.get("/conversations", c.conversations);
+router.post("/conversations", c.createConversation);
+router.get("/conversations/:id/messages", c.messages);
+router.post("/conversations/:id/messages", uploadMessageFiles, c.sendMessage);
+
+module.exports = router;
+
+
+
+--- .\src\middleware\customer-file-upload.middleware.js ---
+
+"use strict";
+
+const multer = require("multer");
+const path = require("path");
+
+const MAX_FILES = 5;
+const MAX_FILE_SIZE = 10 * 1024 * 1024;
+
+const allowedTypes = {
+  ".jpg": ["image/jpeg"],
+  ".jpeg": ["image/jpeg"],
+  ".png": ["image/png"],
+  ".webp": ["image/webp"],
+  ".pdf": ["application/pdf"],
+  ".doc": ["application/msword"],
+  ".docx": [
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+  ],
+  ".zip": ["application/zip", "application/x-zip-compressed"]
+};
+
+const storage = multer.memoryStorage();
+
+function fileFilter(req, file, callback) {
+  const extension = path.extname(file.originalname).toLowerCase();
+  const allowedMimes = allowedTypes[extension];
+
+  if (!allowedMimes || !allowedMimes.includes(file.mimetype)) {
+    return callback(
+      new Error("Unsupported file type. Upload JPG, PNG, WEBP, PDF, DOC, DOCX or ZIP files.")
+    );
+  }
+
+  callback(null, true);
+}
+
+const upload = multer({
+  storage,
+  fileFilter,
+  limits: {
+    files: MAX_FILES,
+    fileSize: MAX_FILE_SIZE,
+    fields: 25,
+    parts: 35
+  }
+});
+
+function uploadCustomerFiles(req, res, next) {
+  upload.array("attachments", MAX_FILES)(req, res, error => {
+    if (!error) {
+      return next();
+    }
+
+    if (error instanceof multer.MulterError) {
+      if (error.code === "LIMIT_FILE_SIZE") {
+        return res.status(400).json({
+          success: false,
+          message: "Each file must be 10 MB or smaller."
+        });
+      }
+
+      if (error.code === "LIMIT_FILE_COUNT") {
+        return res.status(400).json({
+          success: false,
+          message: "You can upload a maximum of 5 files."
+        });
+      }
+
+      return res.status(400).json({
+        success: false,
+        message: "File upload limit exceeded. Please check your attachments."
+      });
+    }
+
+    return res.status(400).json({
+      success: false,
+      message: error.message || "The selected file could not be uploaded."
+    });
+  });
+}
+
+module.exports = {
+  uploadCustomerFiles
+};
+
+===== 5. ORDER CONTROLLER =====
+
+  src\controllers\customer.controller.js:767:    const search =
+String(req.query.search || "").trim().slice(0,100);
+  src\controllers\customer.controller.js:768:    const status =
+String(req.query.status || "").trim().slice(0,40);
+  src\controllers\customer.controller.js:769:    const days =
+Number(req.query.dateRange || 0);
+  src\controllers\customer.controller.js:770:    const where =
+["o.user_id = ?"];
+  src\controllers\customer.controller.js:771:    const params =
+[customerId(req)];
+> src\controllers\customer.controller.js:772:    if (search) {
+where.push("(o.order_number LIKE ? OR o.project_title LIKE ? OR
+o.service_name_snapshot LIKE ? OR o.package_name_snapshot LIKE
+?)"); params.push(`%${search}%`,`%${search}%`,`%${search}%`,`%${
+search}%`); }
+  src\controllers\customer.controller.js:773:    const
+statusMap = { pending: ["pending_payment","pending_review"],
+confirmed:["confirmed"], "in-progress":["in_progress"],
+review:["pending_review"], completed:["completed"],
+cancelled:["cancelled"] };
+  src\controllers\customer.controller.js:774:    if
+(statusMap[status]) { where.push(`o.status IN
+(${statusMap[status].map(()=>"?").join(",")})`);
+params.push(...statusMap[status]); }
+  src\controllers\customer.controller.js:775:    if
+(Number.isInteger(days) && days > 0 && days <= 3650) {
+where.push("o.created_at >= DATE_SUB(NOW(), INTERVAL ? DAY)");
+params.push(days); }
+  src\controllers\customer.controller.js:776:    const [rows] =
+await db.execute(
+> src\controllers\customer.controller.js:777:      `SELECT
+o.id, o.order_number, o.project_title, o.service_name_snapshot,
+o.package_name_snapshot, o.status,
+> src\controllers\customer.controller.js:778:
+o.payment_status, o.total_amount, o.currency, o.created_at,
+o.deadline
+  src\controllers\customer.controller.js:779:       FROM orders
+o WHERE ${where.join(" AND ")} ORDER BY o.created_at DESC LIMIT
+200`, params
+  src\controllers\customer.controller.js:780:    );
+  src\controllers\customer.controller.js:781:    res.json({
+orders: rows.map(o => ({
+  src\controllers\customer.controller.js:782:      id:o.id,
+reference:o.order_number, title:o.project_title,
+service:o.service_name_snapshot,
+> src\controllers\customer.controller.js:783:
+packageName:o.package_name_snapshot || null,
+> src\controllers\customer.controller.js:784:
+status:o.status, paymentStatus:o.payment_status,
+amount:o.total_amount, currency:o.currency,
+  src\controllers\customer.controller.js:785:
+createdAt:o.created_at, deadline:o.deadline
+  src\controllers\customer.controller.js:786:    })) });
+  src\controllers\customer.controller.js:787:  } catch (e) {
+next(e); }
+  src\controllers\customer.controller.js:788:}
+  src\controllers\customer.controller.js:789:
+  src\controllers\customer.controller.js:790:async function
+orderDetails(req, res, next) {
+  src\controllers\customer.controller.js:791:  const id =
+idSchema.safeParse(req.params.orderId);
+  src\controllers\customer.controller.js:792:  if (!id.success)
+return sendError(res,404,"Order not found.");
+  src\controllers\customer.controller.js:793:  try {
+  src\controllers\customer.controller.js:908:    }
+  src\controllers\customer.controller.js:909:
+  src\controllers\customer.controller.js:910:
+res.json({order:{
+  src\controllers\customer.controller.js:911:      id:o.id,refer
+ence:o.order_number,title:o.project_title,description:o.descript
+ion,
+  src\controllers\customer.controller.js:912:      status:o.stat
+us,paymentStatus:o.payment_status,service:o.service_name_snapsho
+t,
+> src\controllers\customer.controller.js:913:
+packageName:o.package_name_snapshot ||
+null,createdAt:o.created_at,
+  src\controllers\customer.controller.js:914:      project:{titl
+e:o.project_title,type:o.project_type,businessName:o.business_na
+me,timeline:o.preferred_timeline,description:projectDescription
+|| "Not available",deliverables:""},
+  src\controllers\customer.controller.js:915:      timeline,file
+s:files.map(f=>({name:f.original_filename,type:f.mime_type,downl
+oadUrl:`/api/customer/files/${f.id}/download`})),
+> src\controllers\customer.controller.js:916:      payment:{agre
+edAmount:Number(o.total_amount),amountPaid:paid,amountDue:Math.m
+ax(0,Number(o.total_amount)-paid)},
+  src\controllers\customer.controller.js:917:      quotation
+  src\controllers\customer.controller.js:918:    }});
+  src\controllers\customer.controller.js:919:  }
+catch(e){next(e);}
+  src\controllers\customer.controller.js:920:}
+  src\controllers\customer.controller.js:921:
+  src\controllers\customer.controller.js:922:async function
+acceptQuotation(req, res, next) {
+  src\controllers\customer.controller.js:923:  const parsedId =
+idSchema.safeParse(req.params.orderId);
+  src\controllers\customer.controller.js:924:
+  src\controllers\customer.controller.js:925:  if
+(!parsedId.success) {
+  src\controllers\customer.controller.js:938:
+o.order_number,
+  src\controllers\customer.controller.js:939:
+o.project_title,
+  src\controllers\customer.controller.js:940:         o.status
+AS order_status,
+  src\controllers\customer.controller.js:941:
+o.payment_status,
+  src\controllers\customer.controller.js:942:
+o.discount_amount,
+> src\controllers\customer.controller.js:943:
+o.total_amount AS old_total,
+  src\controllers\customer.controller.js:944:         q.id AS
+quotation_id,
+  src\controllers\customer.controller.js:945:
+q.quotation_number,
+  src\controllers\customer.controller.js:946:         q.status
+AS quotation_status,
+  src\controllers\customer.controller.js:947:
+q.quoted_amount,
+  src\controllers\customer.controller.js:948:
+q.tax_amount,
+  src\controllers\customer.controller.js:949:
+q.currency,
+  src\controllers\customer.controller.js:950:
+q.valid_until,
+  src\controllers\customer.controller.js:951:         q.sent_at,
+  src\controllers\customer.controller.js:952:
+u.full_name AS customer_name,
+  src\controllers\customer.controller.js:1055:
+[item.quotation_id]
+  src\controllers\customer.controller.js:1056:    );
+  src\controllers\customer.controller.js:1057:
+  src\controllers\customer.controller.js:1058:    await
+connection.execute(
+  src\controllers\customer.controller.js:1059:      `UPDATE
+orders
+> src\controllers\customer.controller.js:1060:       SET
+subtotal = ?,
+  src\controllers\customer.controller.js:1061:
+tax_amount = ?,
+> src\controllers\customer.controller.js:1062:
+total_amount = ?,
+  src\controllers\customer.controller.js:1063:
+currency = ?,
+  src\controllers\customer.controller.js:1064:           status
+= 'pending_payment'
+  src\controllers\customer.controller.js:1065:       WHERE id =
+? AND user_id = ?`,
+  src\controllers\customer.controller.js:1066:      [
+  src\controllers\customer.controller.js:1067:
+quotedAmount,
+  src\controllers\customer.controller.js:1068:        taxAmount,
+  src\controllers\customer.controller.js:1069:
+totalAmount,
+  src\controllers\customer.controller.js:1070:
+item.currency || "INR",
+  src\controllers\customer.controller.js:1071:
+item.order_id,
+  src\controllers\customer.controller.js:1265:}
+  src\controllers\customer.controller.js:1266:
+  src\controllers\customer.controller.js:1267:async function
+invoices(req,res,next){
+  src\controllers\customer.controller.js:1268:  try{
+  src\controllers\customer.controller.js:1269:    const
+[rows]=await db.execute(
+> src\controllers\customer.controller.js:1270:      `SELECT i.id
+,i.invoice_number,i.order_id,i.subtotal,i.discount_amount,i.tax_
+amount,i.total_amount,i.currency,i.status,i.issued_at,i.due_at,i
+.invoice_file_key,o.order_number,o.project_title
+  src\controllers\customer.controller.js:1271:       FROM
+invoices i JOIN orders o ON o.id=i.order_id
+  src\controllers\customer.controller.js:1272:       WHERE
+i.user_id=? AND o.user_id=? AND i.status <> 'cancelled'
+  src\controllers\customer.controller.js:1273:       ORDER BY
+i.created_at DESC`,[customerId(req),customerId(req)]);
+  src\controllers\customer.controller.js:1274:
+res.json({invoices:rows.map(i=>({
+  src\controllers\customer.controller.js:1275:      id:i.id,invo
+iceNumber:i.invoice_number,orderReference:i.order_number,
+> src\controllers\customer.controller.js:1276:      description:
+i.project_title,amount:Number(i.total_amount),currency:i.currenc
+y,status:i.status,
+  src\controllers\customer.controller.js:1277:      issuedAt:i.i
+ssued_at,dueAt:i.due_at,downloadUrl:i.invoice_file_key?`/api/cus
+tomer/invoices/${i.id}/download`:null
+  src\controllers\customer.controller.js:1278:    }))});
+  src\controllers\customer.controller.js:1279:
+}catch(e){next(e);}
+  src\controllers\customer.controller.js:1280:}
+  src\controllers\customer.controller.js:1281:
+  src\controllers\customer.controller.js:1282:async function
+upiInstructions(req, res, next) {
+  src\controllers\customer.controller.js:1283:  try {
+  src\controllers\customer.controller.js:1284:    const
+parsedId = idSchema.safeParse(req.params.orderId);
+  src\controllers\customer.controller.js:1285:    if
+(!parsedId.success) {
+  src\controllers\customer.controller.js:1294:    }
+  src\controllers\customer.controller.js:1295:
+  src\controllers\customer.controller.js:1296:    const userId
+= customerId(req);
+  src\controllers\customer.controller.js:1297:
+  src\controllers\customer.controller.js:1298:    const
+[orders] = await db.execute(
+> src\controllers\customer.controller.js:1299:      `SELECT id,
+order_number, total_amount, currency, status
+  src\controllers\customer.controller.js:1300:       FROM orders
+  src\controllers\customer.controller.js:1301:       WHERE id =
+? AND user_id = ?
+  src\controllers\customer.controller.js:1302:       LIMIT 1`,
+  src\controllers\customer.controller.js:1303:
+[parsedId.data, userId]
+  src\controllers\customer.controller.js:1304:    );
+  src\controllers\customer.controller.js:1305:
+  src\controllers\customer.controller.js:1306:    if
+(!orders.length) {
+  src\controllers\customer.controller.js:1307:      return
+sendError(res, 404, "Order not found.");
+  src\controllers\customer.controller.js:1308:    }
+  src\controllers\customer.controller.js:1341:       FROM
+payments p
+  src\controllers\customer.controller.js:1342:       WHERE
+p.order_id = ? AND p.user_id = ?`,
+  src\controllers\customer.controller.js:1343:      [order.id,
+userId]
+  src\controllers\customer.controller.js:1344:    );
+  src\controllers\customer.controller.js:1345:
+> src\controllers\customer.controller.js:1346:    const
+totalCents = Math.round(Number(order.total_amount) * 100);
+  src\controllers\customer.controller.js:1347:    const
+paidCents = Math.round(Number(totals[0].paid_amount || 0) *
+100);
+  src\controllers\customer.controller.js:1348:    const
+pendingCents = Math.round(Number(totals[0].pending_amount || 0)
+* 100);
+  src\controllers\customer.controller.js:1349:
+  src\controllers\customer.controller.js:1350:    const
+dueCents = Math.max(0, totalCents - paidCents);
+  src\controllers\customer.controller.js:1351:    const
+payableCents = Math.max(0, dueCents - pendingCents);
+  src\controllers\customer.controller.js:1352:
+  src\controllers\customer.controller.js:1353:    const upiUri
+= payableCents > 0
+  src\controllers\customer.controller.js:1354:      ?
+"upi://pay?" + new URLSearchParams({
+  src\controllers\customer.controller.js:1355:          pa: vpa,
+  src\controllers\customer.controller.js:1412:    await
+connection.beginTransaction();
+  src\controllers\customer.controller.js:1413:
+  src\controllers\customer.controller.js:1414:    const userId
+= customerId(req);
+  src\controllers\customer.controller.js:1415:
+  src\controllers\customer.controller.js:1416:    const
+[orders] = await connection.execute(
+> src\controllers\customer.controller.js:1417:      `SELECT id,
+order_number, total_amount, currency, status
+  src\controllers\customer.controller.js:1418:       FROM orders
+  src\controllers\customer.controller.js:1419:       WHERE id =
+? AND user_id = ?
+  src\controllers\customer.controller.js:1420:       FOR
+UPDATE`,
+  src\controllers\customer.controller.js:1421:
+[parsedId.data, userId]
+  src\controllers\customer.controller.js:1422:    );
+  src\controllers\customer.controller.js:1423:
+  src\controllers\customer.controller.js:1424:    if
+(!orders.length) {
+  src\controllers\customer.controller.js:1425:      await
+connection.rollback();
+  src\controllers\customer.controller.js:1426:      return
+sendError(res, 404, "Order not found.");
+  src\controllers\customer.controller.js:1475:       FROM
+payments p
+  src\controllers\customer.controller.js:1476:       WHERE
+p.order_id = ? AND p.user_id = ?`,
+  src\controllers\customer.controller.js:1477:      [order.id,
+userId]
+  src\controllers\customer.controller.js:1478:    );
+  src\controllers\customer.controller.js:1479:
+> src\controllers\customer.controller.js:1480:    const
+totalCents = Math.round(Number(order.total_amount) * 100);
+  src\controllers\customer.controller.js:1481:    const
+paidCents = Math.round(Number(totals[0].paid_amount || 0) *
+100);
+  src\controllers\customer.controller.js:1482:    const
+pendingCents = Math.round(Number(totals[0].pending_amount || 0)
+* 100);
+  src\controllers\customer.controller.js:1483:
+  src\controllers\customer.controller.js:1484:    const
+availableCents = Math.max(
+  src\controllers\customer.controller.js:1485:      0,
+  src\controllers\customer.controller.js:1486:      totalCents
+- paidCents - pendingCents
+  src\controllers\customer.controller.js:1487:    );
+  src\controllers\customer.controller.js:1488:
+  src\controllers\customer.controller.js:1489:    if
+(amountCents > availableCents) {
+  src\controllers\customer.controller.js:1973:
+  src\controllers\customer.controller.js:1974:    const [rows]
+= await db.execute(
+  src\controllers\customer.controller.js:1975:      `SELECT
+  src\controllers\customer.controller.js:1976:         i.id,
+  src\controllers\customer.controller.js:1977:
+i.invoice_number,
+> src\controllers\customer.controller.js:1978:
+i.total_amount,
+  src\controllers\customer.controller.js:1979:
+i.currency,
+  src\controllers\customer.controller.js:1980:         i.status,
+  src\controllers\customer.controller.js:1981:
+o.order_number,
+  src\controllers\customer.controller.js:1982:
+o.project_title,
+  src\controllers\customer.controller.js:1983:         COALESCE(
+  src\controllers\customer.controller.js:1984:           (
+  src\controllers\customer.controller.js:1985:
+SELECT SUM(
+  src\controllers\customer.controller.js:1986:
+CASE
+  src\controllers\customer.controller.js:1987:
+WHEN p.status IN ('captured','partially_refunded','refunded')
+  src\controllers\customer.controller.js:2013:      [userId]
+  src\controllers\customer.controller.js:2014:    );
+  src\controllers\customer.controller.js:2015:
+  src\controllers\customer.controller.js:2016:    const
+invoicesDue = rows
+  src\controllers\customer.controller.js:2017:
+.map((invoice) => {
+> src\controllers\customer.controller.js:2018:        const
+totalAmount = Number(invoice.total_amount);
+  src\controllers\customer.controller.js:2019:        const
+amountPaid = Number(invoice.paid || 0);
+  src\controllers\customer.controller.js:2020:
+  src\controllers\customer.controller.js:2021:        return {
+  src\controllers\customer.controller.js:2022:          id:
+invoice.id,
+  src\controllers\customer.controller.js:2023:          title:
+invoice.project_title,
+  src\controllers\customer.controller.js:2024:
+invoiceNumber: invoice.invoice_number,
+  src\controllers\customer.controller.js:2025:
+orderReference: invoice.order_number,
+  src\controllers\customer.controller.js:2026:
+totalAmount,
+  src\controllers\customer.controller.js:2027:
+amountPaid,
+  src\controllers\customer.controller.js:2742:  } catch (error)
+{
+  src\controllers\customer.controller.js:2743:    next(error);
+  src\controllers\customer.controller.js:2744:  }
+  src\controllers\customer.controller.js:2745:}
+  src\controllers\customer.controller.js:2746:
+> src\controllers\customer.controller.js:2747:async function
+createOrder(req, res, next) {
+  src\controllers\customer.controller.js:2748:  const schema =
+z.object({
+> src\controllers\customer.controller.js:2749:    packageId: z.c
+oerce.number().int().positive().max(Number.MAX_SAFE_INTEGER).opt
+ional(),
+  src\controllers\customer.controller.js:2750:    service:
+z.string().trim().min(2).max(150),
+  src\controllers\customer.controller.js:2751:    serviceType:
+z.string().trim().max(150).optional().default(""),
+  src\controllers\customer.controller.js:2752:    projectTitle:
+z.string().trim().min(3).max(120),
+  src\controllers\customer.controller.js:2753:    description:
+z.string().trim().min(20).max(5000),
+  src\controllers\customer.controller.js:2754:    projectType:
+z.string().trim().max(120).optional().default(""),
+  src\controllers\customer.controller.js:2755:    businessName:
+z.string().trim().max(120).optional().default(""),
+  src\controllers\customer.controller.js:2756:    budget:
+z.string().trim().max(100).optional().default(""),
+  src\controllers\customer.controller.js:2757:    timeline:
+z.string().trim().max(100).optional().default(""),
+  src\controllers\customer.controller.js:2758:    deadline:
+z.string().regex(/^\d{4}-\d{2}-\d{2}$/).nullable().optional(),
+  src\controllers\customer.controller.js:2818:    const
+notificationPreferences = await
+getNotificationPreferences(connection, user.id);
+  src\controllers\customer.controller.js:2819:
+  src\controllers\customer.controller.js:2820:    let
+selectedPackage = null;
+  src\controllers\customer.controller.js:2821:    let
+customQuoteRequested = false;
+  src\controllers\customer.controller.js:2822:    let
+orderServiceId = null;
+> src\controllers\customer.controller.js:2823:    let
+orderPackageId = null;
+  src\controllers\customer.controller.js:2824:    let
+serviceNameSnapshot = p.service;
+  src\controllers\customer.controller.js:2825:    let
+packageNameSnapshot = null;
+  src\controllers\customer.controller.js:2826:    let
+orderCurrency = "INR";
+> src\controllers\customer.controller.js:2827:    let
+orderSubtotal = "0.00";
+  src\controllers\customer.controller.js:2828:    let
+orderTotal = "0.00";
+  src\controllers\customer.controller.js:2829:
+> src\controllers\customer.controller.js:2830:    if
+(p.packageId !== undefined) {
+  src\controllers\customer.controller.js:2831:      const
+[packageRows] = await connection.execute(
+  src\controllers\customer.controller.js:2832:        `SELECT
+  src\controllers\customer.controller.js:2833:           p.id,
+  src\controllers\customer.controller.js:2834:
+p.service_id,
+  src\controllers\customer.controller.js:2835:           p.name
+AS package_name,
+  src\controllers\customer.controller.js:2836:
+p.price,
+  src\controllers\customer.controller.js:2837:
+p.currency,
+  src\controllers\customer.controller.js:2838:
+p.allow_custom_quote,
+  src\controllers\customer.controller.js:2839:           s.name
+AS service_name
+  src\controllers\customer.controller.js:2845:           AND
+p.is_active = 1
+  src\controllers\customer.controller.js:2846:           AND
+s.status = 'published'
+  src\controllers\customer.controller.js:2847:           AND
+c.status = 'active'
+  src\controllers\customer.controller.js:2848:         LIMIT 1
+  src\controllers\customer.controller.js:2849:         FOR
+UPDATE`,
+> src\controllers\customer.controller.js:2850:
+[p.packageId]
+  src\controllers\customer.controller.js:2851:      );
+  src\controllers\customer.controller.js:2852:
+  src\controllers\customer.controller.js:2853:      if
+(!packageRows.length) {
+  src\controllers\customer.controller.js:2854:        await
+connection.rollback();
+  src\controllers\customer.controller.js:2855:        return
+sendError(
+  src\controllers\customer.controller.js:2856:          res,
+  src\controllers\customer.controller.js:2857:          400,
+  src\controllers\customer.controller.js:2858:          "The
+selected package is unavailable. Please choose an available
+package."
+  src\controllers\customer.controller.js:2859:        );
+  src\controllers\customer.controller.js:2870:          "The
+selected package cannot currently be ordered online."
+  src\controllers\customer.controller.js:2871:        );
+  src\controllers\customer.controller.js:2872:      }
+  src\controllers\customer.controller.js:2873:
+  src\controllers\customer.controller.js:2874:
+orderServiceId = selectedPackage.service_id;
+> src\controllers\customer.controller.js:2875:
+orderPackageId = selectedPackage.id;
+  src\controllers\customer.controller.js:2876:
+serviceNameSnapshot = selectedPackage.service_name;
+  src\controllers\customer.controller.js:2877:
+packageNameSnapshot = selectedPackage.package_name;
+  src\controllers\customer.controller.js:2878:
+orderCurrency = selectedPackage.currency;
+  src\controllers\customer.controller.js:2879:
+  src\controllers\customer.controller.js:2880:      if
+(Number(selectedPackage.allow_custom_quote) !== 1) {
+> src\controllers\customer.controller.js:2881:
+orderSubtotal = selectedPackage.price;
+  src\controllers\customer.controller.js:2882:
+orderTotal = selectedPackage.price;
+  src\controllers\customer.controller.js:2883:      }
+  src\controllers\customer.controller.js:2884:    }
+  src\controllers\customer.controller.js:2885:
+  src\controllers\customer.controller.js:2886:    const
+orderNumber =
+  src\controllers\customer.controller.js:2887:      "DGH-" +
+  src\controllers\customer.controller.js:2888:      new
+Date().toISOString().slice(0, 10).replaceAll("-", "") +
+  src\controllers\customer.controller.js:2889:      "-" +
+  src\controllers\customer.controller.js:2890:
+require("crypto").randomBytes(4).toString("hex").toUpperCase();
+  src\controllers\customer.controller.js:2891:
+  src\controllers\customer.controller.js:2892:    const
+[orderResult] = await connection.execute(
+> src\controllers\customer.controller.js:2893:      `INSERT
+INTO orders (
+  src\controllers\customer.controller.js:2894:
+order_number, user_id, service_id, package_id,
+> src\controllers\customer.controller.js:2895:
+service_name_snapshot, package_name_snapshot,
+  src\controllers\customer.controller.js:2896:
+project_title, description, currency,
+> src\controllers\customer.controller.js:2897:        subtotal,
+discount_amount, tax_amount, total_amount,
+  src\controllers\customer.controller.js:2898:        status,
+payment_status, deadline
+  src\controllers\customer.controller.js:2899:      ) VALUES
+(?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 0.00, 0.00, ?,
+  src\controllers\customer.controller.js:2900:
+'pending_review', 'pending', ?)`,
+  src\controllers\customer.controller.js:2901:      [
+  src\controllers\customer.controller.js:2902:
+orderNumber,
+  src\controllers\customer.controller.js:2903:        user.id,
+  src\controllers\customer.controller.js:2904:
+orderServiceId,
+> src\controllers\customer.controller.js:2905:
+orderPackageId,
+  src\controllers\customer.controller.js:2906:
+serviceNameSnapshot,
+  src\controllers\customer.controller.js:2907:
+packageNameSnapshot,
+  src\controllers\customer.controller.js:2908:
+p.projectTitle,
+  src\controllers\customer.controller.js:2909:
+p.description,
+  src\controllers\customer.controller.js:2910:
+orderCurrency,
+> src\controllers\customer.controller.js:2911:
+orderSubtotal,
+  src\controllers\customer.controller.js:2912:
+orderTotal,
+  src\controllers\customer.controller.js:2913:
+p.deadline || null
+  src\controllers\customer.controller.js:2914:      ]
+  src\controllers\customer.controller.js:2915:    );
+  src\controllers\customer.controller.js:2916:
+  src\controllers\customer.controller.js:2917:    const orderId
+= orderResult.insertId;
+  src\controllers\customer.controller.js:2918:
+  src\controllers\customer.controller.js:2919:    let
+quotationId = null;
+  src\controllers\customer.controller.js:2920:    let
+quotationNumber = null;
+
+===== 6. ORDER FRONTEND =====
+  public\customer\js\place-order.js:118:/*
+=========================================================
+  public\customer\js\place-order.js:119:   API HELPERS
+  public\customer\js\place-order.js:120:
+========================================================= */
+  public\customer\js\place-order.js:121:
+> public\customer\js\place-order.js:122:async function
+requestJson(url, options = {}) {
+  public\customer\js\place-order.js:123:    const response =
+await fetch(url, {
+  public\customer\js\place-order.js:124:        credentials:
+"same-origin",
+  public\customer\js\place-order.js:125:        ...options,
+  public\customer\js\place-order.js:126:        headers: {
+  public\customer\js\place-order.js:127:            Accept:
+"application/json",
+  public\customer\js\place-order.js:128:
+...(options.headers || {})
+  public\customer\js\place-order.js:129:        }
+  public\customer\js\place-order.js:130:    });
+  public\customer\js\place-order.js:157:
+  public\customer\js\place-order.js:158:    if (!fullName ||
+!email) return;
+  public\customer\js\place-order.js:159:
+  public\customer\js\place-order.js:160:    try {
+> public\customer\js\place-order.js:161:        const result =
+await requestJson("/api/customer/profile", {
+  public\customer\js\place-order.js:162:            method:
+"GET"
+  public\customer\js\place-order.js:163:        });
+  public\customer\js\place-order.js:164:
+  public\customer\js\place-order.js:165:        const profile =
+result.profile || {};
+  public\customer\js\place-order.js:166:
+  public\customer\js\place-order.js:167:        if
+(profile.fullName) {
+  public\customer\js\place-order.js:168:
+fullName.value = profile.fullName;
+  public\customer\js\place-order.js:169:
+fullName.readOnly = true;
+  public\customer\js\place-order.js:297:/*
+=========================================================
+  public\customer\js\place-order.js:298:   PACKAGE SELECTION
+  public\customer\js\place-order.js:299:
+========================================================= */
+  public\customer\js\place-order.js:300:
+> public\customer\js\place-order.js:301:let requestedPackageId
+= null;
+  public\customer\js\place-order.js:302:let
+packageSelectionReady = true;
+  public\customer\js\place-order.js:303:
+  public\customer\js\place-order.js:304:function
+initializePackageSelection() {
+  public\customer\js\place-order.js:305:    const query = new
+URLSearchParams(window.location.search);
+  public\customer\js\place-order.js:306:
+  public\customer\js\place-order.js:307:    const serviceSlug =
+(query.get("service") || "").trim().toLowerCase();
+  public\customer\js\place-order.js:308:    const serviceLabels
+= {
+  public\customer\js\place-order.js:309:
+"website-development": "Website Development",
+  public\customer\js\place-order.js:378:
+  public\customer\js\place-order.js:379:        return;
+  public\customer\js\place-order.js:380:    }
+  public\customer\js\place-order.js:381:
+> public\customer\js\place-order.js:382:    requestedPackageId
+= packageNumber;
+  public\customer\js\place-order.js:383:
+packageSelectionReady = false;
+  public\customer\js\place-order.js:384:
+> public\customer\js\place-order.js:385:
+loadRequestedPackage();
+  public\customer\js\place-order.js:386:}
+  public\customer\js\place-order.js:387:
+> public\customer\js\place-order.js:388:async function
+loadRequestedPackage() {
+  public\customer\js\place-order.js:389:    try {
+> public\customer\js\place-order.js:390:        const result =
+await requestJson("/api/public/services", {
+  public\customer\js\place-order.js:391:            method:
+"GET",
+  public\customer\js\place-order.js:392:            cache:
+"no-store"
+  public\customer\js\place-order.js:393:        });
+  public\customer\js\place-order.js:394:
+  public\customer\js\place-order.js:395:        if
+(!result.success || !Array.isArray(result.items)) {
+  public\customer\js\place-order.js:396:            throw new
+Error("The service catalogue response is invalid.");
+  public\customer\js\place-order.js:397:        }
+  public\customer\js\place-order.js:398:
+  public\customer\js\place-order.js:404:                ?
+service.packages
+  public\customer\js\place-order.js:405:                : [];
+  public\customer\js\place-order.js:406:
+  public\customer\js\place-order.js:407:            const match
+= packages.find(item => {
+> public\customer\js\place-order.js:408:                return
+Number(item.id) === requestedPackageId;
+  public\customer\js\place-order.js:409:            });
+  public\customer\js\place-order.js:410:
+  public\customer\js\place-order.js:411:            if (match) {
+  public\customer\js\place-order.js:412:
+selectedService = service;
+  public\customer\js\place-order.js:413:
+selectedPackage = match;
+  public\customer\js\place-order.js:414:                break;
+  public\customer\js\place-order.js:415:            }
+  public\customer\js\place-order.js:416:        }
+  public\customer\js\place-order.js:430:                "This
+package currently cannot be requested online."
+  public\customer\js\place-order.js:431:            );
+  public\customer\js\place-order.js:432:        }
+  public\customer\js\place-order.js:433:
+> public\customer\js\place-order.js:434:
+displaySelectedPackage(selectedService, selectedPackage);
+  public\customer\js\place-order.js:435:
+  public\customer\js\place-order.js:436:
+packageSelectionReady = true;
+  public\customer\js\place-order.js:437:
+  public\customer\js\place-order.js:438:    } catch (error) {
+  public\customer\js\place-order.js:439:
+packageSelectionReady = false;
+  public\customer\js\place-order.js:440:
+  public\customer\js\place-order.js:441:        showNotice(
+  public\customer\js\place-order.js:442:
+error.message || "Unable to load the selected package.",
+  public\customer\js\place-order.js:448:/*
+=========================================================
+  public\customer\js\place-order.js:449:   DISPLAY SELECTED
+PACKAGE
+  public\customer\js\place-order.js:450:
+========================================================= */
+  public\customer\js\place-order.js:451:
+> public\customer\js\place-order.js:452:function
+displaySelectedPackage(service, selectedPackage) {
+  public\customer\js\place-order.js:453:    const serviceSelect
+= document.getElementById("service");
+  public\customer\js\place-order.js:454:
+  public\customer\js\place-order.js:455:    if (!serviceSelect)
+return;
+  public\customer\js\place-order.js:456:
+  public\customer\js\place-order.js:457:    const
+serviceCategory = String(service.category || "").trim();
+  public\customer\js\place-order.js:458:
+  public\customer\js\place-order.js:459:    if
+(serviceCategory) {
+  public\customer\js\place-order.js:460:        let
+matchingOption = Array.from(serviceSelect.options).find(option
+=> {
+  public\customer\js\place-order.js:558:    if (!form) return;
+  public\customer\js\place-order.js:559:
+  public\customer\js\place-order.js:560:
+initializeFileSelection();
+  public\customer\js\place-order.js:561:
+> public\customer\js\place-order.js:562:
+form.addEventListener("submit", submitOrderRequest);
+  public\customer\js\place-order.js:563:}
+  public\customer\js\place-order.js:564:
+  public\customer\js\place-order.js:565:/*
+=========================================================
+  public\customer\js\place-order.js:566:   FORM VALIDATION
+  public\customer\js\place-order.js:567:
+========================================================= */
+  public\customer\js\place-order.js:568:
+  public\customer\js\place-order.js:569:function
+validateOrderForm(form) {
+  public\customer\js\place-order.js:570:    if
+(!form.reportValidity()) {
+  public\customer\js\place-order.js:638:/*
+=========================================================
+  public\customer\js\place-order.js:639:   BUILD ORDER REQUEST
+  public\customer\js\place-order.js:640:
+========================================================= */
+  public\customer\js\place-order.js:641:
+> public\customer\js\place-order.js:642:function
+buildOrderPayload() {
+  public\customer\js\place-order.js:643:    const getValue = id
+=> {
+  public\customer\js\place-order.js:644:        return
+document.getElementById(id)?.value.trim() || "";
+  public\customer\js\place-order.js:645:    };
+  public\customer\js\place-order.js:646:
+  public\customer\js\place-order.js:647:    return {
+> public\customer\js\place-order.js:648:
+...(requestedPackageId
+> public\customer\js\place-order.js:649:            ? {
+packageId: requestedPackageId }
+  public\customer\js\place-order.js:650:            : {}),
+  public\customer\js\place-order.js:651:
+  public\customer\js\place-order.js:652:        service:
+getValue("service"),
+  public\customer\js\place-order.js:653:
+  public\customer\js\place-order.js:654:        serviceType:
+getValue("serviceType"),
+  public\customer\js\place-order.js:655:
+  public\customer\js\place-order.js:656:        projectTitle:
+getValue("projectTitle"),
+  public\customer\js\place-order.js:657:
+  public\customer\js\place-order.js:676:/*
+=========================================================
+  public\customer\js\place-order.js:677:   SUBMIT ORDER REQUEST
+  public\customer\js\place-order.js:678:
+========================================================= */
+  public\customer\js\place-order.js:679:
+> public\customer\js\place-order.js:680:async function
+submitOrderRequest(event) {
+  public\customer\js\place-order.js:681:
+event.preventDefault();
+  public\customer\js\place-order.js:682:
+  public\customer\js\place-order.js:683:    const form =
+event.currentTarget;
+  public\customer\js\place-order.js:684:
+  public\customer\js\place-order.js:685:    const submitButton
+= document.getElementById("submitBtn");
+  public\customer\js\place-order.js:686:
+  public\customer\js\place-order.js:687:    if
+(!packageSelectionReady) {
+  public\customer\js\place-order.js:688:        showNotice(
+  public\customer\js\place-order.js:696:    if
+(!validateOrderForm(form)) {
+  public\customer\js\place-order.js:697:        return;
+  public\customer\js\place-order.js:698:    }
+  public\customer\js\place-order.js:699:
+> public\customer\js\place-order.js:700:    const payload =
+buildOrderPayload();
+  public\customer\js\place-order.js:701:
+> public\customer\js\place-order.js:702:    const formData =
+new FormData();
+  public\customer\js\place-order.js:703:
+  public\customer\js\place-order.js:704:
+Object.entries(payload).forEach(([key, value]) => {
+  public\customer\js\place-order.js:705:        if (value ===
+null || value === undefined) {
+  public\customer\js\place-order.js:706:            return;
+  public\customer\js\place-order.js:707:        }
+  public\customer\js\place-order.js:708:
+> public\customer\js\place-order.js:709:
+formData.append(key, String(value));
+  public\customer\js\place-order.js:710:    });
+  public\customer\js\place-order.js:711:
+  public\customer\js\place-order.js:712:
+selectedFiles.forEach(file => {
+> public\customer\js\place-order.js:713:
+formData.append("attachments", file, file.name);
+  public\customer\js\place-order.js:714:    });
+  public\customer\js\place-order.js:715:
+  public\customer\js\place-order.js:716:    const
+originalButtonContent = submitButton
+  public\customer\js\place-order.js:717:        ?
+submitButton.innerHTML
+  public\customer\js\place-order.js:718:        : "";
+  public\customer\js\place-order.js:719:
+  public\customer\js\place-order.js:720:    if (submitButton) {
+  public\customer\js\place-order.js:721:
+submitButton.disabled = true;
+  public\customer\js\place-order.js:726:
+  public\customer\js\place-order.js:727:    hideNotice();
+  public\customer\js\place-order.js:728:
+  public\customer\js\place-order.js:729:    try {
+> public\customer\js\place-order.js:730:        const result =
+await requestJson("/api/customer/orders", {
+  public\customer\js\place-order.js:731:            method:
+"POST",
+> public\customer\js\place-order.js:732:            body:
+formData
+  public\customer\js\place-order.js:733:        });
+  public\customer\js\place-order.js:734:
+  public\customer\js\place-order.js:735:        if
+(!result.success || !result.order) {
+  public\customer\js\place-order.js:736:            throw new
+Error(
+  public\customer\js\place-order.js:737:
+result.message || "Your request could not be submitted."
+  public\customer\js\place-order.js:738:            );
+  public\customer\js\place-order.js:739:        }
+  public\customer\js\place-order.js:740:
+  public\customer\js\place-order.js:799:    if (packageSummary)
+{
+  public\customer\js\place-order.js:800:
+packageSummary.remove();
+  public\customer\js\place-order.js:801:    }
+  public\customer\js\place-order.js:802:
+> public\customer\js\place-order.js:803:    if
+(requestedPackageId) {
+  public\customer\js\place-order.js:804:
+packageSelectionReady = false;
+> public\customer\js\place-order.js:805:
+loadRequestedPackage();
+  public\customer\js\place-order.js:806:    }
+  public\customer\js\place-order.js:807:
+  public\customer\js\place-order.js:808:
+loadOrderCustomerProfile();
+  public\customer\js\place-order.js:809:}
+  public\customer\js\place-order.js:810:
+  public\customer\js\place-order.js:811:
+  public\customer\js\place-order.js:812:
+
+===== 7. ORDER PAGE FIELDS =====
+  public\customer\place-order.html:327:
+> public\customer\place-order.html:328:    <form
+class="form-panel" id="orderForm" novalidate>
+  public\customer\place-order.html:329:
+  public\customer\place-order.html:330:      <!-- SECTION 1 -->
+  public\customer\place-order.html:341:          <label
+for="service">Service Category <span
+class="required">*</span></label>
+> public\customer\place-order.html:342:          <select
+id="service" name="service" required>
+  public\customer\place-order.html:343:            <option
+value="">Select a service category</option>
+  public\customer\place-order.html:344:            <option
+value="Website Development">Website Development</option>
+  public\customer\place-order.html:376:            <label
+for="projectTitle">Project Title <span
+class="required">*</span></label>
+> public\customer\place-order.html:377:            <input
+id="projectTitle" name="projectTitle" type="text"
+maxlength="120" placeholder="Enter a short title for your
+project" required>
+  public\customer\place-order.html:378:          </div>
+  public\customer\place-order.html:379:
+  public\customer\place-order.html:381:            <label
+for="description">Project Description <span
+class="required">*</span></label>
+> public\customer\place-order.html:382:            <textarea
+id="description" name="description" minlength="20"
+maxlength="5000" required placeholder="Explain your
+requirements, preferred design, features, purpose and any
+important details..."></textarea>
+  public\customer\place-order.html:383:            <p
+class="field-help">Please provide at least 20 characters. Clear
+requirements help avoid misunderstandings.</p>
+  public\customer\place-order.html:384:          </div>
+  public\customer\place-order.html:387:            <label
+for="projectType">Project Type</label>
+> public\customer\place-order.html:388:            <select
+id="projectType" name="projectType">
+  public\customer\place-order.html:389:              <option
+value="">Select project type</option>
+  public\customer\place-order.html:390:              <option
+value="New Project">New Project</option>
+  public\customer\place-order.html:399:            <label
+for="businessName">Business / Brand Name <span
+class="optional">(Optional)</span></label>
+> public\customer\place-order.html:400:            <input
+id="businessName" name="businessName" type="text"
+maxlength="120" placeholder="Your business or brand name">
+  public\customer\place-order.html:401:          </div>
+  public\customer\place-order.html:402:        </div>
+  public\customer\place-order.html:417:            <label
+for="budget">Estimated Budget <span
+class="optional">(Optional)</span></label>
+> public\customer\place-order.html:418:            <select
+id="budget" name="budget">
+  public\customer\place-order.html:419:              <option
+value="">Select your budget range</option>
+  public\customer\place-order.html:420:              <option
+value="Below ₹5,000">Below ₹5,000</option>
+  public\customer\place-order.html:432:            <label
+for="timeline">Preferred Timeline <span
+class="optional">(Optional)</span></label>
+> public\customer\place-order.html:433:            <select
+id="timeline" name="timeline">
+  public\customer\place-order.html:434:              <option
+value="">Select preferred timeline</option>
+  public\customer\place-order.html:435:              <option
+value="Flexible">Flexible</option>
+  public\customer\place-order.html:597:
+> public\customer\place-order.html:598:<script
+src="/assets/js/customer-api.js"></script>
+> public\customer\place-order.html:599:<script
+src="/customer/js/place-order.js" defer></script>
+  public\customer\place-order.html:600:</body>
+  public\customer\place-order.html:601:</html>
+
+===== 8. SECURITY AND SERVER MIDDLEWARE =====
+  server.js:15:const {
+  server.js:16:    generateToken,
+> server.js:17:    csrfSynchronisedProtection
+  server.js:18:} = require('./src/config/csrf');
+  server.js:19:
+  server.js:20:// API routes
+  server.js:21:const authRoutes =
+require('./src/routes/auth.routes');
+> server.js:22:const customerRoutes =
+require('./src/routes/customer.routes');
+> server.js:23:const adminRoutes =
+require('./src/routes/admin.routes');
+  server.js:24:const publicRoutes =
+require('./src/routes/public.routes');
+  server.js:25:
+  server.js:26:const {
+  server.js:29:} = require('./src/middleware/auth.middleware');
+  server.js:30:
+> server.js:31:const { maintenanceMode } =
+require('./src/middleware/maintenance-mode.middleware');
+  server.js:32:
+  server.js:33:const app = express();
+  server.js:34:
+  server.js:46:
+  server.js:47:// Request body parsing
+> server.js:48:app.use(express.json({ limit: '1mb' }));
+  server.js:49:
+> server.js:50:app.use(express.urlencoded({
+  server.js:51:    extended: false,
+  server.js:52:    limit: '1mb'
+  server.js:53:}));
+  server.js:110:
+  server.js:111:// Protect API mutations
+> server.js:112:app.use('/api', csrfSynchronisedProtection);
+  server.js:113:
+  server.js:114:// Enforce administrator-configured maintenance
+mode.
+> server.js:115:app.use(maintenanceMode);
+  server.js:116:
+  server.js:117:// Public read-only APIs
+  server.js:118:app.use('/api/public', publicRoutes);
+  server.js:122:
+  server.js:123:// Customer API routes
+> server.js:124:app.use('/api/customer', customerRoutes);
+  server.js:125:
+  server.js:126:// Administrator API routes
+> server.js:127:app.use('/api/admin', adminRoutes);
+  server.js:128:
+  server.js:129:
+  server.js:130:// Prevent search engines from indexing private
+account areas.
+
+===== 9. DATABASE MIGRATIONS =====
+
+Name          : 001_initial_schema.sql
+Length        : 11800
+LastWriteTime : 11/28/2026 7:55:32 PM
+
+
+Name          : 002_payments_and_delivery.sql
+Length        : 11473
+LastWriteTime : 11/28/2026 7:55:32 PM
+
+
+Name          : 003_auth_sessions.sql
+Length        : 342
+LastWriteTime : 11/28/2026 7:55:32 PM
+
+
+Name          : 004_customer_preferences.sql
+Length        : 627
+LastWriteTime : 11/28/2026 7:55:32 PM
+
+
+Name          : 005_service_package_management.sql
+Length        : 1841
+LastWriteTime : 11/28/2026 7:55:32 PM
+
+
+Name          : 006_service_benefits.sql
+Length        : 270
+LastWriteTime : 11/28/2026 7:55:32 PM
+
+
+Name          : 007_admin_file_management.sql
+Length        : 2032
+LastWriteTime : 12/9/2026 9:25:52 PM
+
+
+Name          : 008_email_outbox.sql
+Length        : 1310
+LastWriteTime : 12/10/2026 8:44:08 PM
+
+
+Name          : 008_email_outbox.sql.backup-20261210-204408
+Length        : 1231
+LastWriteTime : 12/10/2026 5:35:57 PM
+
+
+Name          : 009_customer_message_read_tracking.sql
+Length        : 861
+LastWriteTime : 12/11/2026 4:36:17 PM
+
+
+Name          : 010_order_message_files.sql
+Length        : 1112
+LastWriteTime : 12/11/2026 5:33:28 PM
+
+
+Name          : 011_quotation_management.sql
+Length        : 677
+LastWriteTime : 12/11/2026 6:31:04 PM
+
+
+Name          : 012_payment_admin_reviews.sql
+Length        : 932
+LastWriteTime : 12/11/2026 7:19:51 PM
+
+
+Name          : 013_admin_application_settings.sql
+Length        : 1853
+LastWriteTime : 12/12/2026 8:00:37 PM
+
+
+===== 10. EXISTING TEST FILES =====
+
+FullName : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-G
+           oods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\tests\
+           project-integrity.test.js
+Length   : 2835
+
+
+FullName : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-G
+           oods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\tests\
+           security-middleware.test.js
+Length   : 3124
+
+
+===== 11. RECENT PROJECT FILES =====
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-settings.html
+LastWriteTime : 12/13/2026 5:01:51 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\css\admin-settings.css
+LastWriteTime : 12/13/2026 4:51:03 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-settings.html.backup-webh
+                ook-label-20261213-170151
+LastWriteTime : 12/13/2026 4:51:03 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-settings.html.backup-css-
+                20261213-165015
+LastWriteTime : 12/13/2026 4:47:39 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\js\admin-settings.js
+LastWriteTime : 12/13/2026 4:47:39 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-quotations.html
+LastWriteTime : 12/13/2026 4:38:05 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\js\admin-quotations.js
+LastWriteTime : 12/13/2026 4:38:05 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\js\services-catalogue.js
+LastWriteTime : 12/13/2026 1:55:59 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\assets\css\services-catalogue.css
+LastWriteTime : 12/13/2026 1:55:59 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\services.html
+LastWriteTime : 12/13/2026 1:55:59 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-security-log.html
+LastWriteTime : 12/13/2026 1:03:17 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\src\routes\admin.routes.js
+LastWriteTime : 12/13/2026 1:03:17 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\src\controllers\admin-settings.controller.js
+LastWriteTime : 12/13/2026 1:03:17 PM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\customer\js\place-order.js
+LastWriteTime : 12/13/2026 10:53:15 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\service-details.html
+LastWriteTime : 12/13/2026 10:46:38 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\project-details.html
+LastWriteTime : 12/13/2026 10:46:38 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\terms.html
+LastWriteTime : 12/13/2026 10:00:51 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\custom-quote.html
+LastWriteTime : 12/13/2026 9:55:19 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\src\controllers\admin-orders.controller.js
+LastWriteTime : 12/13/2026 9:45:04 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\src\controllers\customer.controller.js
+LastWriteTime : 12/13/2026 9:41:33 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\js\admin-customers.js
+LastWriteTime : 12/13/2026 9:36:22 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\js\admin-orders.js
+LastWriteTime : 12/13/2026 9:36:22 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\js\admin-orders.js.bak-20261213
+                -093622
+LastWriteTime : 12/13/2026 9:34:48 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-quotations.html.csp-backu
+                p-20261213-163805
+LastWriteTime : 12/13/2026 9:31:43 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\admin\admin-quotations.html.bak-20261
+                213-093143
+LastWriteTime : 12/13/2026 9:31:43 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\contact.html
+LastWriteTime : 12/13/2026 9:05:12 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\terms.html.bak-20261213-090301
+LastWriteTime : 12/13/2026 9:01:56 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\refund-policy.html
+LastWriteTime : 12/13/2026 8:45:53 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\about.html
+LastWriteTime : 12/13/2026 8:45:53 AM
+
+
+FullName      : C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digi
+                tal-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-
+                Hub\public\portfolio.html
+LastWriteTime : 12/13/2026 8:45:53 AM
+
+
+===== 12. CURRENT LOCAL SERVER =====
+{
+    "success":  true,
+    "message":  "Digital Goods Hub backend is running.",
+    "database":  "connected",
+    "session":  "configured",
+    "csrf":  "configured",
+    "environment":  "development"
+}
+
+===== AUDIT FINISHED =====
+Report saved at: C:\Users\lalit\Downloads\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub_\Digital-Goods-Hub\FAST_COMPLETION_AUDIT.txt
+**********************
+Windows PowerShell transcript end
+End time: 20261213170437
+**********************

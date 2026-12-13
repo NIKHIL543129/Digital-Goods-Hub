@@ -1,0 +1,891 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find answers about Digital Goods Hub services, pricing, orders, payments, delivery and customer support.">
+  <title>FAQs | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --white: #fff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+
+    .container { width: min(1160px, 90%); margin: auto; }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,13,24,.93);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.8px;
+      white-space: nowrap;
+    }
+
+    .logo span { color: var(--blue); }
+
+    .nav-links { display: flex; align-items: center; gap: 25px; }
+
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      transition: .2s;
+    }
+
+    .nav-links a:hover, .nav-links a.active { color: white; }
+
+    .btn {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+      padding: 13px 20px;
+      border: 0;
+      border-radius: 9px;
+      background: linear-gradient(110deg, var(--blue), var(--purple));
+      color: white;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .btn:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(40,116,240,.25); }
+
+    .menu-btn {
+      display: none;
+      background: transparent;
+      border: 0;
+      color: white;
+      font-size: 23px;
+      cursor: pointer;
+    }
+
+    .hero {
+      padding: 90px 0 75px;
+      background:
+        radial-gradient(ellipse at 15% 20%, rgba(40,116,240,.19), transparent 40%),
+        radial-gradient(ellipse at 90% 70%, rgba(139,92,246,.16), transparent 40%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr .85fr;
+      align-items: center;
+      gap: 55px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #83b2ff;
+      background: rgba(40,116,240,.12);
+      border: 1px solid rgba(40,116,240,.24);
+      border-radius: 30px;
+      padding: 7px 13px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 5vw, 60px);
+      line-height: 1.13;
+      letter-spacing: -2.5px;
+      margin-bottom: 20px;
+    }
+
+    h1 span {
+      background: linear-gradient(100deg, #58a0ff, #a78bfa);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero p { color: var(--muted); font-size: 15px; max-width: 530px; margin-bottom: 25px; }
+
+    .hero-image {
+      position: relative;
+      min-height: 340px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: 0 25px 70px rgba(0,0,0,.3);
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 340px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .image-label {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      padding: 15px;
+      border-radius: 12px;
+      background: rgba(8,13,24,.85);
+      border: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .image-label strong { display: block; font-size: 14px; }
+    .image-label span { color: var(--muted); font-size: 12px; }
+
+    .faq-section { padding: 80px 0 95px; }
+
+    .section-heading {
+      text-align: center;
+      max-width: 650px;
+      margin: 0 auto 40px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+      letter-spacing: -1px;
+      margin-bottom: 12px;
+    }
+
+    .section-heading p { color: var(--muted); font-size: 14px; }
+
+    .search-box {
+      max-width: 570px;
+      margin: 0 auto 40px;
+      position: relative;
+    }
+
+    .search-box i {
+      position: absolute;
+      top: 50%;
+      left: 18px;
+      transform: translateY(-50%);
+      color: var(--muted);
+    }
+
+    .search-box input {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 16px 18px 16px 48px;
+      color: white;
+      outline: none;
+      font-size: 13px;
+    }
+
+    .search-box input:focus { border-color: var(--blue); }
+    .search-box input::placeholder { color: #718097; }
+
+    .faq-layout {
+      display: grid;
+      grid-template-columns: 245px 1fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .category-list {
+      position: sticky;
+      top: 105px;
+      display: grid;
+      gap: 8px;
+    }
+
+    .category-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px;
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      text-align: left;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .category-btn:hover, .category-btn.active {
+      color: white;
+      border-color: rgba(40,116,240,.5);
+      background: rgba(40,116,240,.13);
+    }
+
+    .category-btn i { width: 17px; text-align: center; }
+
+    .faq-group { margin-bottom: 35px; }
+
+    .faq-group h3 {
+      font-size: 17px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .faq-group h3 i { color: #80adff; font-size: 16px; }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      margin-bottom: 11px;
+      overflow: hidden;
+      transition: .2s;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 19px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      background: transparent;
+      color: white;
+      border: 0;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .faq-question i {
+      color: #80adff;
+      transition: transform .25s;
+      flex-shrink: 0;
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 20px 19px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .faq-item.open { border-color: rgba(40,116,240,.4); }
+    .faq-item.open .faq-answer { display: block; }
+    .faq-item.open .faq-question i { transform: rotate(180deg); }
+
+    .faq-item.hidden, .faq-group.hidden { display: none; }
+
+    .no-results {
+      display: none;
+      padding: 30px;
+      text-align: center;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .support-section {
+      padding: 75px 0;
+      background: #0b1423;
+      border-top: 1px solid var(--border);
+    }
+
+    .support-grid {
+      display: grid;
+      grid-template-columns: 1fr .8fr;
+      align-items: center;
+      gap: 45px;
+    }
+
+    .support-grid h2 {
+      font-size: clamp(27px, 4vw, 38px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .support-grid p { color: var(--muted); font-size: 13px; margin-bottom: 23px; }
+
+    .support-image {
+      height: 270px;
+      overflow: hidden;
+      border-radius: 17px;
+      border: 1px solid var(--border);
+    }
+
+    .support-image img { width: 100%; height: 100%; object-fit: cover; }
+
+    .footer { padding: 55px 0 25px; background: #060a12; }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 40px;
+    }
+
+    .footer-about p { color: var(--muted); font-size: 12px; max-width: 290px; margin-top: 15px; }
+    .footer h4 { font-size: 13px; margin-bottom: 16px; }
+    .footer-links { display: grid; gap: 10px; }
+    .footer-links a { color: var(--muted); font-size: 12px; }
+    .footer-links a:hover { color: white; }
+
+    .copyright {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: #7d899c;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 54px;
+      height: 54px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #25d366;
+      color: white;
+      font-size: 27px;
+      box-shadow: 0 8px 25px rgba(37,211,102,.3);
+      z-index: 999;
+    }
+
+    @media(max-width: 900px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: #0b1423;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 19px;
+      }
+
+      .nav-links.show { display: flex; }
+      .menu-btn { display: block; }
+      .nav-cta { display: none; }
+      .hero-grid { grid-template-columns: 1fr; }
+      .hero-image { max-width: 650px; }
+      .faq-layout { grid-template-columns: 1fr; }
+      .category-list {
+        position: static;
+        display: flex;
+        flex-wrap: wrap;
+      }
+      .category-btn { width: auto; }
+      .support-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media(max-width: 600px) {
+      .hero { padding: 60px 0; }
+      .hero-image, .hero-image img { min-height: 250px; height: 250px; }
+      .faq-section { padding: 55px 0; }
+      .category-btn { flex: 1 1 45%; }
+      .faq-question { padding: 16px; font-size: 12px; }
+      .faq-answer { padding: 0 16px 16px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 15px; }
+      .footer-about { grid-column: 1 / -1; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn nav-cta">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow"><i class="fa-regular fa-circle-question"></i> Help Centre</span>
+          <h1>Frequently Asked <span>Questions.</span></h1>
+          <p>
+            Have questions about our services, pricing or project process?
+            Find useful answers below. If you need more help, contact our team.
+          </p>
+          <a href="#faqs" class="btn">Explore FAQs <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Team discussing and planning a project">
+          <div class="image-label">
+            <strong>Answers Made Simple</strong>
+            <span>Helpful information for your digital projects.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faqs">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Customer Support</span>
+          <h2>How Can We Help You?</h2>
+          <p>Search for a question or choose a category to find the information you need.</p>
+        </div>
+
+        <div class="search-box">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="search" id="faqSearch" placeholder="Search your question..." aria-label="Search frequently asked questions">
+        </div>
+
+        <div class="faq-layout">
+          <aside class="category-list">
+            <button class="category-btn active" data-category="all">
+              <i class="fa-solid fa-layer-group"></i> All Questions
+            </button>
+            <button class="category-btn" data-category="services">
+              <i class="fa-solid fa-laptop-code"></i> Services
+            </button>
+            <button class="category-btn" data-category="orders">
+              <i class="fa-solid fa-clipboard-list"></i> Orders
+            </button>
+            <button class="category-btn" data-category="payments">
+              <i class="fa-solid fa-credit-card"></i> Payments
+            </button>
+            <button class="category-btn" data-category="delivery">
+              <i class="fa-solid fa-clock"></i> Delivery
+            </button>
+            <button class="category-btn" data-category="support">
+              <i class="fa-solid fa-headset"></i> Support
+            </button>
+          </aside>
+
+          <div class="faq-content">
+
+            <div class="faq-group" data-group="services">
+              <h3><i class="fa-solid fa-laptop-code"></i> Services</h3>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  What services does Digital Goods Hub provide?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  We offer digital services such as website development, website design,
+                  e-commerce solutions, graphic design, logo and branding, UI/UX design,
+                  SEO, digital marketing and website maintenance.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can I request a custom service?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Yes. Contact us with your requirements. We can review your idea and discuss
+                  whether we can provide a suitable custom solution.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can you create a website for my business?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Yes. You can enquire about business websites, portfolio websites,
+                  landing pages and e-commerce websites. The final scope depends on
+                  your requirements and agreed project plan.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-group" data-group="orders">
+              <h3><i class="fa-solid fa-clipboard-list"></i> Orders & Projects</h3>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  How can I place an order?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Visit our Services or Pricing page and contact us with the service you need.
+                  We will discuss your requirements, project scope and quotation before
+                  confirming an order.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can I discuss my project before ordering?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Yes. You can send an enquiry through our Contact page or WhatsApp.
+                  Share your goals and requirements so we can discuss the project before
+                  you make a decision.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can I track my order?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Order tracking will be available once the customer order and tracking
+                  system is implemented. Until then, contact us directly for an update.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-group" data-group="payments">
+              <h3><i class="fa-solid fa-credit-card"></i> Payments</h3>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  What payment methods do you accept?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Available payment methods will be confirmed during the quotation and
+                  order confirmation process. Online and manually verified payment options
+                  can be offered once the payment system is configured.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Do I need to pay before work starts?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Any advance payment or milestone arrangement will be explained and agreed
+                  upon before work begins. Please confirm the payment schedule in writing
+                  before making a payment.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Will I receive payment confirmation?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Payment confirmation should be shared after the payment has been verified.
+                  Keep your transaction reference or receipt for your records.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-group" data-group="delivery">
+              <h3><i class="fa-solid fa-clock"></i> Delivery & Revisions</h3>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  How long does a project take?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Delivery time depends on the type of service, project size, required
+                  features and how quickly content or feedback is provided. We will
+                  communicate the estimated timeline before confirming your order.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Can I request changes after delivery?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Revision availability depends on the agreed project package and scope.
+                  Additional changes or new features may require a separate quotation.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  What do I need to provide to start a project?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Depending on the service, you may need to provide your logo, text,
+                  images, brand details, website requirements, product information
+                  or other project materials.
+                </div>
+              </div>
+            </div>
+
+            <div class="faq-group" data-group="support">
+              <h3><i class="fa-solid fa-headset"></i> Support & Other Questions</h3>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  How can I contact customer support?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  You can use the Contact page or WhatsApp link to send your enquiry.
+                  Include your order reference if you are contacting us about an existing
+                  project.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Do you provide website maintenance?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Website maintenance can be requested as a separate service.
+                  The included tasks, frequency and charges will be confirmed
+                  in the service quotation.
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                  Where is Digital Goods Hub based?
+                  <i class="fa-solid fa-chevron-down"></i>
+                </button>
+                <div class="faq-answer">
+                  Digital Goods Hub operates from India. Contact us to discuss
+                  your digital project requirements.
+                </div>
+              </div>
+            </div>
+
+            <div class="no-results" id="noResults">
+              <i class="fa-solid fa-magnifying-glass" style="font-size:25px;margin-bottom:12px;"></i>
+              <p>No matching questions found. Try another search or contact us directly.</p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="support-section">
+      <div class="container support-grid">
+        <div>
+          <span class="eyebrow">Still Need Help?</span>
+          <h2>Couldn't Find Your Answer?</h2>
+          <p>
+            Every project is different. Send us your question and tell us what
+            you need. We'll discuss your requirements with you.
+          </p>
+          <a href="contact.html" class="btn">Contact Our Team <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="support-image">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Customer support and digital work">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+          <p>Digital services to help businesses build, improve and grow their online presence.</p>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Our Services</a>
+            <a href="portfolio.html">Portfolio</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Our Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Web Development</a>
+            <a href="services.html">Graphic Design</a>
+            <a href="services.html">E-commerce</a>
+            <a href="services.html">Digital Marketing</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Information</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Us</a>
+            <a href="faq.html">FAQs</a>
+            <a href="terms.html">Terms & Conditions</a>
+            <a href="privacy-policy.html">Privacy Policy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+        <span>Built for your digital growth.</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="floating-whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    menuBtn.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      menuBtn.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // FAQ accordion
+    document.querySelectorAll(".faq-question").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.closest(".faq-item");
+        const willOpen = !item.classList.contains("open");
+
+        item.classList.toggle("open", willOpen);
+        button.setAttribute("aria-expanded", String(willOpen));
+      });
+    });
+
+    // Category filtering
+    const categoryButtons = document.querySelectorAll(".category-btn");
+    const faqGroups = document.querySelectorAll(".faq-group");
+    const searchInput = document.getElementById("faqSearch");
+    const noResults = document.getElementById("noResults");
+
+    let activeCategory = "all";
+
+    function filterFAQs() {
+      const searchTerm = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+
+      faqGroups.forEach(group => {
+        const categoryMatch =
+          activeCategory === "all" || group.dataset.group === activeCategory;
+
+        let groupHasVisible = false;
+
+        group.querySelectorAll(".faq-item").forEach(item => {
+          const matchesSearch = item.textContent.toLowerCase().includes(searchTerm);
+          const show = categoryMatch && matchesSearch;
+
+          item.classList.toggle("hidden", !show);
+
+          if (show) {
+            groupHasVisible = true;
+            visibleCount++;
+          } else {
+            item.classList.remove("open");
+            item.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+          }
+        });
+
+        group.classList.toggle("hidden", !groupHasVisible);
+      });
+
+      noResults.style.display = visibleCount === 0 ? "block" : "none";
+    }
+
+    categoryButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        categoryButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+        activeCategory = button.dataset.category;
+        filterFAQs();
+      });
+    });
+
+    searchInput.addEventListener("input", filterFAQs);
+  </script>
+
+</body>
+</html>

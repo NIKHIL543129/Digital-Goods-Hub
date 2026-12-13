@@ -1,0 +1,18 @@
+# Digital Goods Hub
+
+## Structure
+- `public/`: public website pages
+- `public/customer/`: customer account pages
+- `public/admin/`: admin pages
+- `public/assets/`: future shared CSS, JavaScript, images, and icons
+- `src/`: future Node.js/Express backend
+- `database/`: future MariaDB schema and migrations
+- `storage/`: private file storage area
+- `tests/`: future automated tests
+
+## Current status
+This archive contains the organized frontend only. The supplied ZIP contained 39 HTML pages and no backend, database schema, API implementation, or local asset files.
+
+Admin/customer pages are not secured simply by being in separate folders. Implement server-side authentication and role authorization before deployment. Keep private uploads outside `public/`. Razorpay secret keys and payment verification must remain server-side.
+
+No business, customer, payment, portfolio, pricing, tax, or legal details have been invented or added.

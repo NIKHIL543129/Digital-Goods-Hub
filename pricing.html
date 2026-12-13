@@ -1,0 +1,1605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Digital Goods Hub service pricing for website development, graphic design, SEO, UI/UX and digital business services.">
+  <meta name="theme-color" content="#080d18">
+  <title>Pricing & Packages | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --bg-soft: #0d1525;
+      --card: #101b2e;
+      --card-light: #14213a;
+      --primary: #2874f0;
+      --secondary: #8b5cf6;
+      --text: #f7f9ff;
+      --muted: #9ba9bf;
+      --border: rgba(255,255,255,.09);
+      --gradient: linear-gradient(120deg, #2874f0, #8b5cf6);
+      --radius: 20px;
+      --max-width: 1180px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+
+    .container {
+      width: min(92%, var(--max-width));
+      margin: auto;
+    }
+
+    .section {
+      padding: 90px 0;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #8eb5ff;
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background: var(--primary);
+    }
+
+    .section-heading {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -1.4px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .section-description {
+      color: var(--muted);
+      max-width: 660px;
+      font-size: .94rem;
+    }
+
+    .section-center {
+      text-align: center;
+      margin: 0 auto 45px;
+    }
+
+    .section-center .section-description {
+      margin: auto;
+    }
+
+    /* Navbar */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(8,13,24,.9);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: -.5px;
+      white-space: nowrap;
+    }
+
+    .logo-icon {
+      width: 39px;
+      height: 39px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--gradient);
+      box-shadow: 0 7px 25px rgba(40,116,240,.3);
+    }
+
+    .logo-icon i {
+      color: white;
+    }
+
+    .logo span {
+      color: #72a4ff;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+    }
+
+    .nav-links a {
+      color: #c2ccdc;
+      font-size: .86rem;
+      font-weight: 600;
+      transition: .25s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: white;
+    }
+
+    .nav-links a.active {
+      position: relative;
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 100%;
+      height: 2px;
+      background: var(--primary);
+    }
+
+    .nav-cta,
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border: 0;
+      border-radius: 10px;
+      padding: 12px 19px;
+      font-size: .86rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: .25s;
+    }
+
+    .nav-cta,
+    .btn-primary {
+      color: white;
+      background: var(--gradient);
+      box-shadow: 0 8px 25px rgba(40,116,240,.22);
+    }
+
+    .nav-cta:hover,
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(40,116,240,.35);
+    }
+
+    .btn-outline {
+      color: white;
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.2);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      background: rgba(40,116,240,.1);
+      transform: translateY(-3px);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      color: white;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    /* Hero */
+
+    .hero {
+      padding: 90px 0 80px;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at 15% 15%, rgba(40,116,240,.18), transparent 42%),
+        radial-gradient(ellipse at 85% 80%, rgba(139,92,246,.14), transparent 40%);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 14px;
+      border: 1px solid rgba(77,145,255,.3);
+      border-radius: 50px;
+      background: rgba(40,116,240,.1);
+      color: #a8c9ff;
+      font-size: .77rem;
+      font-weight: 800;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      max-width: 850px;
+      margin: auto auto 20px;
+      font-size: clamp(2.7rem, 5.5vw, 4.4rem);
+      line-height: 1.1;
+      letter-spacing: -2.5px;
+    }
+
+    .hero p {
+      max-width: 670px;
+      margin: auto;
+      color: var(--muted);
+      font-size: .98rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 13px;
+      margin-top: 28px;
+    }
+
+    .price-note {
+      color: #8798b1;
+      font-size: .77rem;
+      margin-top: 20px;
+    }
+
+    /* Price cards */
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+
+    .price-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 21px;
+      transition: .3s;
+    }
+
+    .price-card:hover {
+      transform: translateY(-7px);
+      border-color: rgba(40,116,240,.5);
+    }
+
+    .price-card.featured {
+      background:
+        linear-gradient(160deg, rgba(40,116,240,.16), transparent 45%),
+        var(--card);
+      border-color: rgba(92,145,255,.55);
+      box-shadow: 0 18px 50px rgba(40,116,240,.1);
+    }
+
+    .popular-tag {
+      position: absolute;
+      top: -13px;
+      left: 50%;
+      transform: translateX(-50%);
+      padding: 6px 15px;
+      border-radius: 30px;
+      background: var(--gradient);
+      color: white;
+      font-size: .7rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .plan-name {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 7px;
+    }
+
+    .plan-description {
+      min-height: 45px;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .price {
+      display: flex;
+      align-items: baseline;
+      gap: 4px;
+      margin: 24px 0 6px;
+    }
+
+    .price-currency {
+      color: #a7c6ff;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .price-amount {
+      font-size: 2.7rem;
+      line-height: 1;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+    }
+
+    .price-period {
+      color: var(--muted);
+      font-size: .78rem;
+    }
+
+    .plan-note {
+      color: #8393aa;
+      font-size: .73rem;
+      margin-bottom: 23px;
+    }
+
+    .plan-divider {
+      height: 1px;
+      background: var(--border);
+      margin-bottom: 22px;
+    }
+
+    .feature-title {
+      font-size: .8rem;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+      margin-bottom: 28px;
+      flex: 1;
+    }
+
+    .feature-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      color: #c4d0e1;
+      font-size: .8rem;
+    }
+
+    .feature-list i {
+      color: #6fa4ff;
+      margin-top: 4px;
+      font-size: .72rem;
+    }
+
+    .feature-list .not-included {
+      color: #748197;
+    }
+
+    .feature-list .not-included i {
+      color: #66738a;
+    }
+
+    .price-card .btn {
+      width: 100%;
+    }
+
+    /* Categories */
+
+    .category-section {
+      background: var(--bg-soft);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .category-card {
+      padding: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      transition: .3s;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+      border-color: rgba(40,116,240,.45);
+    }
+
+    .category-top {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 18px;
+    }
+
+    .category-icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      background: rgba(40,116,240,.15);
+      color: #91baff;
+      font-size: 1.15rem;
+    }
+
+    .category-card h3 {
+      font-size: .98rem;
+    }
+
+    .category-card p {
+      color: var(--muted);
+      font-size: .79rem;
+      margin-bottom: 15px;
+    }
+
+    .category-price {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 15px;
+      border-top: 1px solid var(--border);
+      font-size: .8rem;
+    }
+
+    .category-price strong {
+      color: #9bc0ff;
+      font-size: .96rem;
+    }
+
+    .category-price a {
+      color: #9bc0ff;
+      font-weight: 800;
+    }
+
+    /* Comparison */
+
+    .comparison-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 17px;
+      background: var(--card);
+    }
+
+    .comparison-table {
+      width: 100%;
+      min-width: 690px;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .comparison-table th,
+    .comparison-table td {
+      padding: 17px 20px;
+      border-bottom: 1px solid var(--border);
+      font-size: .82rem;
+    }
+
+    .comparison-table th {
+      background: rgba(40,116,240,.09);
+      color: #dce8ff;
+      font-weight: 800;
+    }
+
+    .comparison-table td {
+      color: #bdc9da;
+    }
+
+    .comparison-table tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .comparison-table .yes {
+      color: #71d7a2;
+    }
+
+    .comparison-table .no {
+      color: #77869b;
+    }
+
+    /* Monthly plans */
+
+    .monthly-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .monthly-card {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+      padding: 28px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+
+    .monthly-icon {
+      flex: 0 0 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: rgba(40,116,240,.15);
+      color: #91baff;
+      font-size: 1.25rem;
+    }
+
+    .monthly-content {
+      flex: 1;
+    }
+
+    .monthly-content h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .monthly-content p {
+      color: var(--muted);
+      font-size: .81rem;
+      margin-bottom: 12px;
+    }
+
+    .monthly-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .monthly-bottom strong {
+      color: #9bc0ff;
+      font-size: 1.05rem;
+    }
+
+    .monthly-bottom a {
+      color: #9bc0ff;
+      font-size: .8rem;
+      font-weight: 800;
+    }
+
+    /* Custom quote */
+
+    .custom-box {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 35px;
+      padding: 40px;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(40,116,240,.22), transparent 45%),
+        var(--card);
+      border: 1px solid rgba(100,153,255,.25);
+      border-radius: 22px;
+    }
+
+    .custom-box h2 {
+      font-size: clamp(1.6rem, 3vw, 2.3rem);
+      margin-bottom: 10px;
+    }
+
+    .custom-box p {
+      color: var(--muted);
+      max-width: 650px;
+      font-size: .88rem;
+    }
+
+    /* FAQ */
+
+    .faq-list {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      gap: 13px;
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      background: transparent;
+      border: 0;
+      color: white;
+      text-align: left;
+      cursor: pointer;
+      font-size: .9rem;
+      font-weight: 700;
+    }
+
+    .faq-question i {
+      color: #8eb8ff;
+      transition: transform .25s;
+    }
+
+    .faq-item.open .faq-question i {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 22px 20px;
+      color: var(--muted);
+      font-size: .84rem;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    /* Footer */
+
+    .footer {
+      background: #060a12;
+      border-top: 1px solid var(--border);
+      padding: 65px 0 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 45px;
+    }
+
+    .footer-about p {
+      color: var(--muted);
+      font-size: .84rem;
+      max-width: 310px;
+      margin: 18px 0;
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+    }
+
+    .social-links a {
+      width: 37px;
+      height: 37px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      color: #cbd6e8;
+      transition: .25s;
+    }
+
+    .social-links a:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    .footer-column h3 {
+      font-size: .95rem;
+      margin-bottom: 19px;
+    }
+
+    .footer-column a {
+      display: block;
+      color: var(--muted);
+      font-size: .82rem;
+      margin-bottom: 12px;
+      transition: .2s;
+    }
+
+    .footer-column a:hover {
+      color: #8eb8ff;
+      transform: translateX(3px);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      color: #8391a8;
+      font-size: .77rem;
+    }
+
+    .footer-bottom a {
+      color: #a9b8ce;
+      margin-left: 15px;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 55px;
+      height: 55px;
+      display: grid;
+      place-items: center;
+      background: #20c66b;
+      color: white;
+      border-radius: 50%;
+      font-size: 1.6rem;
+      box-shadow: 0 8px 25px rgba(32,198,107,.3);
+      z-index: 900;
+      transition: .25s;
+    }
+
+    .whatsapp-float:hover {
+      transform: translateY(-5px) scale(1.04);
+    }
+
+    /* Responsive */
+
+    @media (max-width: 1000px) {
+      .nav-links {
+        gap: 16px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+
+      .footer-about {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .section {
+        padding: 70px 0;
+      }
+
+      .nav-inner {
+        min-height: 68px;
+      }
+
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 4%;
+        background: #0b1322;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .nav-links a {
+        padding: 13px 8px;
+        border-bottom: 1px solid rgba(255,255,255,.05);
+      }
+
+      .nav-links a.active::after {
+        display: none;
+      }
+
+      .hero {
+        padding: 70px 0;
+      }
+
+      .hero h1 {
+        letter-spacing: -1.7px;
+      }
+
+      .pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: auto;
+        gap: 27px;
+      }
+
+      .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .custom-box {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .hero h1 {
+        font-size: 2.55rem;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .category-grid,
+      .monthly-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .monthly-card {
+        padding: 22px;
+      }
+
+      .custom-box {
+        padding: 28px 22px;
+      }
+
+      .custom-box .btn {
+        width: 100%;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .footer-about {
+        grid-column: 1 / -1;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+      }
+
+      .footer-bottom a {
+        margin: 0 12px 0 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-layer-group"></i></span>
+        Digital <span>Goods Hub</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="pricing.html" class="active">Pricing</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="custom-quote.html" class="nav-cta">
+        Get a Quote <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <i class="fa-solid fa-tags"></i>
+          SIMPLE & TRANSPARENT PRICING
+        </div>
+
+        <h1>
+          The Right Solution at the
+          <span class="gradient-text">Right Price.</span>
+        </h1>
+
+        <p>
+          Explore our starting prices for digital services. Choose a service
+          that matches your requirements or request a custom quote for a
+          project built around your needs.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#packages" class="btn btn-primary">
+            View Packages <i class="fa-solid fa-arrow-down"></i>
+          </a>
+          <a href="custom-quote.html" class="btn btn-outline">
+            Get Custom Quote
+          </a>
+        </div>
+
+        <div class="price-note">
+          <i class="fa-solid fa-circle-info"></i>
+          Prices are indicative starting rates. Final pricing depends on project scope.
+        </div>
+      </div>
+    </section>
+
+    <!-- WEBSITE PACKAGES -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-center">
+          <span class="section-label">WEBSITE PACKAGES</span>
+          <h2 class="section-heading">
+            Build Your Website <span class="gradient-text">Your Way</span>
+          </h2>
+          <p class="section-description">
+            Select a starting package for your website. Additional features,
+            pages and integrations can be discussed separately.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+
+          <!-- BASIC -->
+          <article class="price-card">
+            <div class="plan-name">Starter Website</div>
+            <p class="plan-description">
+              A simple online presence for individuals and small businesses.
+            </p>
+
+            <div class="price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">4,999</span>
+            </div>
+            <div class="price-period">Starting price</div>
+            <p class="plan-note">One-time project price</p>
+
+            <div class="plan-divider"></div>
+            <div class="feature-title">Package includes</div>
+
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check"></i> Up to 3 website pages</li>
+              <li><i class="fa-solid fa-check"></i> Responsive design</li>
+              <li><i class="fa-solid fa-check"></i> Basic contact section</li>
+              <li><i class="fa-solid fa-check"></i> Basic on-page SEO setup</li>
+              <li><i class="fa-solid fa-check"></i> Social media links</li>
+              <li><i class="fa-solid fa-check"></i> Basic launch assistance</li>
+              <li class="not-included"><i class="fa-solid fa-minus"></i> Advanced functionality</li>
+              <li class="not-included"><i class="fa-solid fa-minus"></i> E-commerce features</li>
+            </ul>
+
+            <a href="customer/place-order.html?service=starter-website" class="btn btn-outline">
+              Choose Starter
+            </a>
+          </article>
+
+          <!-- BUSINESS -->
+          <article class="price-card featured">
+            <div class="popular-tag">POPULAR CHOICE</div>
+            <div class="plan-name">Business Website</div>
+            <p class="plan-description">
+              A professional website for growing businesses and service providers.
+            </p>
+
+            <div class="price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">9,999</span>
+            </div>
+            <div class="price-period">Starting price</div>
+            <p class="plan-note">One-time project price</p>
+
+            <div class="plan-divider"></div>
+            <div class="feature-title">Package includes</div>
+
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check"></i> Up to 5 website pages</li>
+              <li><i class="fa-solid fa-check"></i> Custom responsive design</li>
+              <li><i class="fa-solid fa-check"></i> Contact form integration</li>
+              <li><i class="fa-solid fa-check"></i> Basic on-page SEO setup</li>
+              <li><i class="fa-solid fa-check"></i> WhatsApp contact button</li>
+              <li><i class="fa-solid fa-check"></i> Social media integration</li>
+              <li><i class="fa-solid fa-check"></i> Speed and mobile optimization</li>
+              <li><i class="fa-solid fa-check"></i> Launch assistance</li>
+            </ul>
+
+            <a href="customer/place-order.html?service=business-website" class="btn btn-primary">
+              Choose Business
+            </a>
+          </article>
+
+          <!-- PREMIUM -->
+          <article class="price-card">
+            <div class="plan-name">Advanced Website</div>
+            <p class="plan-description">
+              A larger website with additional pages and custom functionality.
+            </p>
+
+            <div class="price">
+              <span class="price-currency">₹</span>
+              <span class="price-amount">14,999</span>
+            </div>
+            <div class="price-period">Starting price</div>
+            <p class="plan-note">One-time project price</p>
+
+            <div class="plan-divider"></div>
+            <div class="feature-title">Package includes</div>
+
+            <ul class="feature-list">
+              <li><i class="fa-solid fa-check"></i> Up to 8 website pages</li>
+              <li><i class="fa-solid fa-check"></i> Custom UI design</li>
+              <li><i class="fa-solid fa-check"></i> Advanced contact forms</li>
+              <li><i class="fa-solid fa-check"></i> SEO-friendly structure</li>
+              <li><i class="fa-solid fa-check"></i> Custom sections and layouts</li>
+              <li><i class="fa-solid fa-check"></i> Third-party integrations</li>
+              <li><i class="fa-solid fa-check"></i> Performance optimization</li>
+              <li><i class="fa-solid fa-check"></i> Launch assistance</li>
+            </ul>
+
+            <a href="customer/place-order.html?service=advanced-website" class="btn btn-outline">
+              Choose Advanced
+            </a>
+          </article>
+
+        </div>
+
+        <p class="price-note" style="text-align:center;margin-top:25px;">
+          Domain, hosting, premium themes, paid plugins and third-party charges are separate unless explicitly included in your written quotation.
+        </p>
+      </div>
+    </section>
+
+    <!-- SERVICE PRICING -->
+    <section class="section category-section" id="service-prices">
+      <div class="container">
+        <div class="section-center">
+          <span class="section-label">INDIVIDUAL SERVICES</span>
+          <h2 class="section-heading">
+            Pricing for <span class="gradient-text">Every Requirement</span>
+          </h2>
+          <p class="section-description">
+            Starting prices for individual tasks. The final price will depend
+            on complexity, quantity and delivery requirements.
+          </p>
+        </div>
+
+        <div class="category-grid">
+
+          <article class="category-card">
+            <div class="category-top">
+              <div class="category-icon"><i class="fa-solid fa-code"></i></div>
+              <h3>Web Development</h3>
+            </div>
+            <p>Business websites, landing pages, e-commerce websites and website updates.</p>
+            <div class="category-price">
+              <strong>From ₹1,999</strong>
+              <a href="services.html">View Services</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="category-top">
+              <div class="category-icon"><i class="fa-solid fa-pen-nib"></i></div>
+              <h3>Graphic Design</h3>
+            </div>
+            <p>Logos, posters, thumbnails, banners and social media creatives.</p>
+            <div class="category-price">
+              <strong>From ₹149</strong>
+              <a href="services.html">View Services</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="category-top">
+              <div class="category-icon"><i class="fa-solid fa-file-excel"></i></div>
+              <h3>Data Entry</h3>
+            </div>
+            <p>Excel work, data organization, PDF conversion and online research.</p>
+            <div class="category-price">
+              <strong>From ₹199</strong>
+              <a href="services.html">View Services</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="category-top">
+              <div class="category-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <h3>Marketing & SEO</h3>
+            </div>
+            <p>SEO setup, content support and social media management services.</p>
+            <div class="category-price">
+              <strong>From ₹499</strong>
+              <a href="services.html">View Services</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="category-top">
+              <div class="category-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+              <h3>UI/UX Design</h3>
+            </div>
+            <p>Website interfaces, app screens, wireframes and dashboard layouts.</p>
+            <div class="category-price">
+              <strong>From ₹1,499</strong>
+              <a href="services.html">View Services</a>
+            </div>
+          </article>
+
+          <article class="category-card">
+            <div class="category-top">
+              <div class="category-icon"><i class="fa-solid fa-headset"></i></div>
+              <h3>Other Digital Services</h3>
+            </div>
+            <p>Website maintenance, document formatting and virtual assistance.</p>
+            <div class="category-price">
+              <strong>From ₹299</strong>
+              <a href="services.html">View Services</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKAGE COMPARISON -->
+    <section class="section">
+      <div class="container">
+        <div class="section-center">
+          <span class="section-label">COMPARE PACKAGES</span>
+          <h2 class="section-heading">
+            Find Your <span class="gradient-text">Best Fit</span>
+          </h2>
+          <p class="section-description">
+            Compare the main features of our website packages before placing an order.
+          </p>
+        </div>
+
+        <div class="comparison-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th>Features</th>
+                <th>Starter</th>
+                <th>Business</th>
+                <th>Advanced</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Starting price</td>
+                <td>₹4,999</td>
+                <td>₹9,999</td>
+                <td>₹14,999</td>
+              </tr>
+              <tr>
+                <td>Website pages</td>
+                <td>Up to 3</td>
+                <td>Up to 5</td>
+                <td>Up to 8</td>
+              </tr>
+              <tr>
+                <td>Responsive layout</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+              </tr>
+              <tr>
+                <td>Custom design</td>
+                <td>Basic</td>
+                <td>Custom</td>
+                <td>Advanced</td>
+              </tr>
+              <tr>
+                <td>Contact form</td>
+                <td class="no">Basic section</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+              </tr>
+              <tr>
+                <td>Basic SEO setup</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+                <td class="yes"><i class="fa-solid fa-check"></i> Included</td>
+              </tr>
+              <tr>
+                <td>Third-party integrations</td>
+                <td class="no">Extra</td>
+                <td>Selected</td>
+                <td>As agreed</td>
+              </tr>
+              <tr>
+                <td>Custom functionality</td>
+                <td class="no">Extra</td>
+                <td>Limited</td>
+                <td>As agreed</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- MONTHLY SERVICES -->
+    <section class="section category-section">
+      <div class="container">
+        <div class="section-center">
+          <span class="section-label">ONGOING SUPPORT</span>
+          <h2 class="section-heading">
+            Monthly <span class="gradient-text">Digital Services</span>
+          </h2>
+          <p class="section-description">
+            Ongoing services for businesses that need regular website or
+            digital support.
+          </p>
+        </div>
+
+        <div class="monthly-grid">
+
+          <article class="monthly-card">
+            <div class="monthly-icon">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <div class="monthly-content">
+              <h3>Website Maintenance</h3>
+              <p>Basic website updates, content changes and routine maintenance within an agreed monthly scope.</p>
+              <div class="monthly-bottom">
+                <strong>From ₹499/month</strong>
+                <a href="custom-quote.html">Request Details <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="monthly-card">
+            <div class="monthly-icon">
+              <i class="fa-solid fa-hashtag"></i>
+            </div>
+            <div class="monthly-content">
+              <h3>Social Media Management</h3>
+              <p>Content planning and social media posting based on the agreed number of posts and platforms.</p>
+              <div class="monthly-bottom">
+                <strong>From ₹1,499/month</strong>
+                <a href="custom-quote.html">Request Details <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="monthly-card">
+            <div class="monthly-icon">
+              <i class="fa-solid fa-magnifying-glass-chart"></i>
+            </div>
+            <div class="monthly-content">
+              <h3>SEO Support</h3>
+              <p>Ongoing SEO tasks based on website condition, target keywords and agreed deliverables.</p>
+              <div class="monthly-bottom">
+                <strong>Custom pricing</strong>
+                <a href="custom-quote.html">Request Details <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="monthly-card">
+            <div class="monthly-icon">
+              <i class="fa-solid fa-laptop-file"></i>
+            </div>
+            <div class="monthly-content">
+              <h3>Virtual Assistance</h3>
+              <p>Regular online research, data organization and administrative digital tasks.</p>
+              <div class="monthly-bottom">
+                <strong>Custom pricing</strong>
+                <a href="custom-quote.html">Request Details <i class="fa-solid fa-arrow-right"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CUSTOM QUOTE -->
+    <section class="section">
+      <div class="container">
+        <div class="custom-box">
+          <div>
+            <span class="section-label">NEED SOMETHING DIFFERENT?</span>
+            <h2>Get a <span class="gradient-text">Custom Quote</span></h2>
+            <p>
+              Have a unique requirement or a larger project? Share your
+              details with us. We will review the scope and provide a
+              quotation based on the work involved.
+            </p>
+          </div>
+
+          <a href="custom-quote.html" class="btn btn-primary">
+            Request Custom Quote <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section category-section" id="pricing-faq">
+      <div class="container">
+        <div class="section-center">
+          <span class="section-label">PRICING FAQS</span>
+          <h2 class="section-heading">
+            Questions About <span class="gradient-text">Our Pricing</span>
+          </h2>
+          <p class="section-description">
+            A few things to know before placing your order.
+          </p>
+        </div>
+
+        <div class="faq-list">
+
+          <div class="faq-item open">
+            <button class="faq-question" aria-expanded="true">
+              Are these the final prices?
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              These are starting prices. The final quotation depends on
+              project complexity, required features, quantity, content and
+              delivery requirements. We will confirm the price before work begins.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Do I need to pay separately for domain and hosting?
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Domain registration and hosting are separate unless they are
+              specifically included in your written package quotation.
+              Any third-party charges will be discussed before purchase.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can I request changes to a package?
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Yes. You can discuss additional pages, design changes,
+              integrations and other requirements. We will share an updated
+              quotation based on the requested scope.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              How do I place an order?
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Select a service or package and submit your requirements
+              through the order page. The project scope, price, timeline and
+              payment instructions should be confirmed before work starts.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Are monthly services automatically renewed?
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Monthly services should be renewed only according to the
+              agreed service period and payment terms. Any renewal or
+              cancellation conditions will be shared before subscription.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Can I pay online or manually?
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              Available payment methods will be shown during checkout or
+              confirmed through the official order process. Do not send
+              payments to an unverified personal account.
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-about">
+          <a href="index.html" class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-layer-group"></i></span>
+            Digital <span>Goods Hub</span>
+          </a>
+
+          <p>
+            Creative digital services for businesses and individuals.
+            We help turn ideas into practical online solutions.
+          </p>
+
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="pricing.html">Pricing</a>
+          <a href="portfolio.html">Portfolio</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Our Services</h3>
+          <a href="services.html">Web Development</a>
+          <a href="services.html">Graphic Design</a>
+          <a href="services.html">UI/UX Design</a>
+          <a href="services.html">Digital Marketing</a>
+          <a href="services.html">SEO Services</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Help & Support</h3>
+          <a href="faq.html">FAQs</a>
+          <a href="track-order.html">Track Your Order</a>
+          <a href="contact.html">Contact Support</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> Digital Goods Hub. All rights reserved.</p>
+        <div>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms.html">Terms</a>
+          <a href="refund-policy.html">Refund Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP BUTTON -->
+  <a class="whatsapp-float" href="https://wa.me/919354513537" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const isOpen = navLinks.classList.toggle("show");
+
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+      menuToggle.innerHTML = isOpen
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    // Close mobile menu after navigation
+    navLinks.querySelectorAll("a").forEach(link => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll(".faq-question").forEach(button => {
+      button.addEventListener("click", () => {
+        const item = button.closest(".faq-item");
+        const isOpen = item.classList.toggle("open");
+
+        button.setAttribute("aria-expanded", String(isOpen));
+      });
+    });
+
+    // Current year
+    document.getElementById("currentYear").textContent =
+      new Date().getFullYear();
+  </script>
+
+</body>
+</html>

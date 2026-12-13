@@ -1,0 +1,194 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore professional website development, graphic design, branding, e-commerce, SEO and digital marketing services at Digital Goods Hub.">
+    <meta name="theme-color" content="#0b1220">
+    <title>Our Services | Digital Goods Hub</title>
+
+    <link rel="stylesheet" href="/assets/css/services-catalogue.css">
+    <script src="/js/services-catalogue.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="/">
+                <span class="brand-mark">DG</span>
+                <span>Digital Goods Hub</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="/">Home</a>
+                <a href="/services.html" class="active">Services</a>
+                <a href="/pricing.html">Pricing</a>
+                <a href="/portfolio.html">Portfolio</a>
+                <a href="/about.html">About</a>
+                <a href="/contact.html">Contact</a>
+            </nav>
+
+            <a class="nav-cta" href="/custom-quote.html">Get a Quote</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="eyebrow">OUR DIGITAL SERVICES</span>
+                <h1>Everything You Need to <span>Grow Digitally.</span></h1>
+                <p>
+                    Explore professional digital solutions for your business.
+                    Find the right service, compare available packages and get started.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#catalogue" class="primary-btn">Explore Services</a>
+                    <a href="/custom-quote.html" class="secondary-btn">Request Custom Quote</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong id="heroServiceCount">--</strong>
+                        <span>Available Services</span>
+                    </div>
+                    <div>
+                        <strong>10+</strong>
+                        <span>Service Categories</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Online Assistance</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalogue-section" id="catalogue">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">FIND YOUR SOLUTION</span>
+                    <h2>Explore Our Services</h2>
+                    <p>Search, filter and explore the services available in our catalogue.</p>
+                </div>
+
+                <div class="catalogue-toolbar">
+                    <label class="search-box">
+                        <span aria-hidden="true">⌕</span>
+                        <input
+                            type="search"
+                            id="serviceSearch"
+                            placeholder="Search services, e.g. website, logo, SEO..."
+                            autocomplete="off"
+                            aria-label="Search services">
+                    </label>
+
+                    <label class="sort-box">
+                        <span>Sort by</span>
+                        <select id="serviceSort" aria-label="Sort services">
+                            <option value="default">Recommended</option>
+                            <option value="name-asc">Name: A to Z</option>
+                            <option value="name-desc">Name: Z to A</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                        </select>
+                    </label>
+                </div>
+
+                <div class="filter-heading">
+                    <span>Browse by category</span>
+                    <button type="button" id="clearFilters" class="clear-btn">Clear filters</button>
+                </div>
+
+                <div class="category-filters" id="categoryFilters" aria-label="Service categories">
+                    <button type="button" class="filter-chip active" data-category="all" aria-pressed="true">
+                        All Services
+                    </button>
+                </div>
+
+                <div class="results-line">
+                    <p id="resultsCount" aria-live="polite">Loading services...</p>
+                </div>
+
+                <div class="service-grid" id="serviceGrid" aria-live="polite" aria-busy="true">
+                    <div class="state-card">
+                        <span class="loader"></span>
+                        <h3>Loading services</h3>
+                        <p>Please wait while we load our latest catalogue.</p>
+                    </div>
+                </div>
+
+                <div class="empty-state" id="emptyState" hidden>
+                    <div class="empty-icon">⌕</div>
+                    <h3>No matching services found</h3>
+                    <p>Try another search term or clear your category filters.</p>
+                    <button type="button" class="primary-btn" id="resetSearch">Show all services</button>
+                </div>
+
+                <div class="error-state" id="errorState" hidden>
+                    <div class="empty-icon">!</div>
+                    <h3>Unable to load services</h3>
+                    <p>There was a problem connecting to our service catalogue.</p>
+                    <button type="button" class="primary-btn" id="retryServices">Try Again</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="process-section">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">SIMPLE PROCESS</span>
+                    <h2>How It Works</h2>
+                    <p>Getting started with your digital project is simple.</p>
+                </div>
+
+                <div class="process-grid">
+                    <article class="process-card">
+                        <span>01</span>
+                        <h3>Choose a Service</h3>
+                        <p>Explore the catalogue and select the service you need.</p>
+                    </article>
+                    <article class="process-card">
+                        <span>02</span>
+                        <h3>Review Details</h3>
+                        <p>Check available packages or request a custom quotation.</p>
+                    </article>
+                    <article class="process-card">
+                        <span>03</span>
+                        <h3>Submit Your Request</h3>
+                        <p>Share your requirements so our team can review your project.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <div class="container cta-content">
+                <div>
+                    <span class="eyebrow">NEED SOMETHING DIFFERENT?</span>
+                    <h2>Have a Custom Project in Mind?</h2>
+                    <p>Tell us what you need. We can review your requirements and prepare a quotation.</p>
+                </div>
+                <a href="/custom-quote.html" class="primary-btn">Request a Custom Quote</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <a class="brand" href="/">
+                <span class="brand-mark">DG</span>
+                <span>Digital Goods Hub</span>
+            </a>
+            <p>Digital solutions for your next idea.</p>
+            <div class="footer-links">
+                <a href="/privacy-policy.html">Privacy</a>
+                <a href="/refund-policy.html">Refund Policy</a>
+                <a href="/terms.html">Terms</a>
+                <a href="/contact.html">Contact</a>
+            </div>
+            <small>© <span id="currentYear"></span> Digital Goods Hub. All rights reserved.</small>
+        </div>
+    </footer>
+</body>
+</html>

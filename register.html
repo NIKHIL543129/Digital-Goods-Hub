@@ -1,0 +1,715 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your Digital Goods Hub customer account to manage digital service orders, projects, payments and files.">
+  <meta name="theme-color" content="#080d18">
+  <title>Create Account | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --white: #ffffff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+      --gradient: linear-gradient(135deg,#2874f0,#8b5cf6);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input {
+      font: inherit;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER */
+    .header {
+      padding: 20px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      border-bottom: 1px solid var(--border);
+      background: rgba(8,13,24,.9);
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .header-right {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .header-right a {
+      color: #8db7ff;
+      font-weight: 800;
+      margin-left: 5px;
+    }
+
+    /* MAIN */
+    .main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    /* IMAGE PANEL */
+    .visual-panel {
+      min-height: 800px;
+      padding: 65px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg,rgba(8,13,24,.15),rgba(8,13,24,.94)),
+        url("https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=90") center/cover no-repeat;
+    }
+
+    .visual-panel::before {
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: rgba(40,116,240,.2);
+      filter: blur(100px);
+      top: 10%;
+      left: -150px;
+    }
+
+    .visual-content,
+    .visual-bottom {
+      position: relative;
+      z-index: 1;
+    }
+
+    .visual-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 30px;
+      background: rgba(255,255,255,.08);
+      color: #dbe8ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .visual-label i {
+      color: #65a0ff;
+    }
+
+    .visual-content h1 {
+      font-size: clamp(35px,4.3vw,57px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+      max-width: 540px;
+      margin-bottom: 20px;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .visual-content p {
+      max-width: 450px;
+      color: #c1ccdd;
+      font-size: 14px;
+    }
+
+    .visual-bottom h3 {
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .benefit {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 13px 0;
+      color: #d5dfed;
+      font-size: 12px;
+    }
+
+    .benefit i {
+      color: #60a5fa;
+      width: 18px;
+    }
+
+    /* FORM PANEL */
+    .form-panel {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 55px 8%;
+      background:
+        radial-gradient(circle at 90% 10%,rgba(40,116,240,.08),transparent 30%),
+        var(--bg);
+    }
+
+    .register-box {
+      width: 100%;
+      max-width: 470px;
+    }
+
+    .mobile-logo {
+      display: none;
+      margin-bottom: 30px;
+    }
+
+    .form-heading {
+      margin-bottom: 25px;
+    }
+
+    .small-label {
+      color: #8db7ff;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+      margin-bottom: 11px;
+      display: block;
+    }
+
+    .form-heading h2 {
+      font-size: 31px;
+      letter-spacing: -1px;
+      margin-bottom: 8px;
+    }
+
+    .form-heading p {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* FORM */
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      color: #e2e9f3;
+      font-size: 11px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .input-wrap {
+      position: relative;
+    }
+
+    .input-wrap > i {
+      position: absolute;
+      top: 50%;
+      left: 14px;
+      transform: translateY(-50%);
+      color: #78869b;
+      font-size: 13px;
+      pointer-events: none;
+    }
+
+    .input-wrap input {
+      width: 100%;
+      height: 48px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      outline: none;
+      padding: 0 43px;
+      color: white;
+      font-size: 11px;
+      transition: .2s;
+    }
+
+    .input-wrap input::placeholder {
+      color: #68778c;
+    }
+
+    .input-wrap input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(40,116,240,.12);
+    }
+
+    .password-toggle {
+      position: absolute;
+      right: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: 0;
+      color: #8c9ab0;
+      cursor: pointer;
+      padding: 5px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 13px;
+    }
+
+    /* PASSWORD STRENGTH */
+    .strength-area {
+      margin-top: 9px;
+    }
+
+    .strength-bars {
+      display: flex;
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+
+    .strength-bars span {
+      height: 4px;
+      flex: 1;
+      border-radius: 10px;
+      background: #29364a;
+      transition: .2s;
+    }
+
+    .strength-text {
+      color: #7f8da3;
+      font-size: 9px;
+    }
+
+    /* TERMS */
+    .terms-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      margin: 18px 0 21px;
+      color: var(--muted);
+      font-size: 10px;
+      cursor: pointer;
+    }
+
+    .terms-check input {
+      accent-color: var(--blue);
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    .terms-check a {
+      color: #8db7ff;
+      font-weight: 700;
+    }
+
+    /* BUTTON */
+    .register-btn {
+      width: 100%;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--gradient);
+      color: white;
+      border: 0;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 25px rgba(40,116,240,.2);
+      transition: .25s;
+    }
+
+    .register-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(40,116,240,.3);
+    }
+
+    .register-btn:disabled {
+      opacity: .65;
+      cursor: wait;
+      transform: none;
+    }
+
+    .message {
+      display: none;
+      margin-top: 14px;
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 10px;
+      line-height: 1.6;
+    }
+
+    .message.error {
+      display: block;
+      color: #ffb4b4;
+      background: rgba(239,68,68,.1);
+      border: 1px solid rgba(239,68,68,.2);
+    }
+
+    .message.info {
+      display: block;
+      color: #b9d4ff;
+      background: rgba(40,116,240,.1);
+      border: 1px solid rgba(40,116,240,.2);
+    }
+
+    .login-text {
+      text-align: center;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .login-text a {
+      color: #8db7ff;
+      font-weight: 800;
+    }
+
+    .security-note {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      color: #73839a;
+      font-size: 9px;
+      margin-top: 24px;
+    }
+
+    .security-note i {
+      color: #4ade80;
+    }
+
+    /* FOOTER */
+    .footer {
+      padding: 17px 6%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: #77859a;
+      font-size: 10px;
+      border-top: 1px solid var(--border);
+      background: #070b13;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 17px;
+    }
+
+    .footer a:hover {
+      color: white;
+    }
+
+    @media(max-width:950px) {
+      .main {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-panel {
+        min-height: 430px;
+        padding: 45px 7%;
+      }
+
+      .visual-bottom {
+        margin-top: 35px;
+      }
+
+      .form-panel {
+        padding: 60px 7%;
+      }
+
+      .register-box {
+        max-width: 500px;
+      }
+
+      .mobile-logo {
+        display: block;
+      }
+    }
+
+    @media(max-width:550px) {
+      .header {
+        padding: 17px 5%;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+
+      .header-right {
+        font-size: 10px;
+      }
+
+      .visual-panel {
+        min-height: 390px;
+        padding: 38px 6%;
+      }
+
+      .visual-content h1 {
+        font-size: 36px;
+      }
+
+      .visual-content p {
+        font-size: 12px;
+      }
+
+      .form-panel {
+        padding: 45px 6%;
+      }
+
+      .form-heading h2 {
+        font-size: 27px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .footer {
+        padding: 18px 6%;
+        flex-direction: column;
+      }
+
+      .footer-links {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<div class="page-wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+    <div class="header-right">
+      Already registered?
+      <a href="login.html">Sign In</a>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- IMAGE PANEL -->
+    <section class="visual-panel">
+      <div class="visual-content">
+        <div class="visual-label">
+          <i class="fa-solid fa-sparkles"></i>
+          Join Digital Goods Hub
+        </div>
+
+        <h1>Your Digital Journey <span class="gradient-text">Starts Here.</span></h1>
+
+        <p>
+          Create your customer account and bring your digital projects,
+          service orders and important updates together in one convenient place.
+        </p>
+      </div>
+
+      <div class="visual-bottom">
+        <h3>What you can do with your account</h3>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          Request and manage digital services
+        </div>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          View order status and project updates
+        </div>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          Access invoices and delivered files
+        </div>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          Keep your account information organised
+        </div>
+      </div>
+    </section>
+
+    <!-- REGISTRATION FORM -->
+    <section class="form-panel">
+      <div class="register-box">
+
+        <div class="mobile-logo">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+        </div>
+
+        <div class="form-heading">
+          <span class="small-label">Create Customer Account</span>
+          <h2>Get started today</h2>
+          <p>Enter your details below to create your account.</p>
+        </div>
+
+        <form id="registerForm" novalidate>
+
+          <!-- NAME -->
+          <div class="form-group">
+            <label for="fullName">Full Name</label>
+            <div class="input-wrap">
+              <i class="fa-regular fa-user"></i>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" autocomplete="name" minlength="2" maxlength="80" required>
+            </div>
+          </div>
+
+          <!-- EMAIL -->
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <div class="input-wrap">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+            </div>
+          </div>
+
+          <!-- MOBILE -->
+          <div class="form-group">
+            <label for="phone">Mobile Number</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your 10-digit mobile number" autocomplete="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required>
+            </div>
+          </div>
+
+          <!-- PASSWORD ROW -->
+          <div class="form-row">
+            <div class="form-group">
+              <label for="password">Create Password</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="password" name="password" placeholder="Minimum 8 characters" autocomplete="new-password" minlength="8" required>
+                <button type="button" class="password-toggle" data-target="password" aria-label="Show password">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="confirmPassword">Confirm Password</label>
+              <div class="input-wrap">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repeat password" autocomplete="new-password" minlength="8" required>
+                <button type="button" class="password-toggle" data-target="confirmPassword" aria-label="Show password">
+                  <i class="fa-regular fa-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- PASSWORD STRENGTH -->
+          <div class="strength-area">
+            <div class="strength-bars">
+              <span id="bar1"></span>
+              <span id="bar2"></span>
+              <span id="bar3"></span>
+              <span id="bar4"></span>
+            </div>
+            <div class="strength-text" id="strengthText">Password strength: Not entered</div>
+          </div>
+
+          <!-- TERMS -->
+          <label class="terms-check">
+            <input type="checkbox" id="terms" required>
+            <span>
+              I agree to the
+              <a href="terms.html" target="_blank" rel="noopener">Terms & Conditions</a>
+              and
+              <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>.
+            </span>
+          </label>
+
+          <!-- SUBMIT -->
+          <button type="submit" class="register-btn" id="registerButton">
+            Create My Account <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+          <div class="message" id="formMessage" role="alert"></div>
+
+        </form>
+
+        <div class="login-text">
+          Already have an account?
+          <a href="login.html">Sign In</a>
+        </div>
+
+        <div class="security-note">
+          <i class="fa-solid fa-shield-halved"></i>
+          Your account will be activated after you verify your email address.
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Support</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </footer>
+
+</div>
+
+<script src="/assets/js/register.js" defer></script>
+
+</body>
+</html>

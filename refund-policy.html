@@ -1,0 +1,579 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Understand Digital Goods Hub's refund, cancellation, revision and service delivery policy before placing your order.">
+  <title>Refund & Cancellation Policy | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg:#080d18;
+      --surface:#101a2b;
+      --surface2:#0b1423;
+      --blue:#2874f0;
+      --purple:#8b5cf6;
+      --white:#f7f9ff;
+      --muted:#a3afc2;
+      --border:rgba(255,255,255,.09);
+      --gradient:linear-gradient(120deg,#2874f0,#8b5cf6);
+      --green:#39d69b;
+      --orange:#ffb65e;
+      --red:#ff747f;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:100px}
+    body{font-family:'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--white);line-height:1.7;overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+    button{font:inherit}
+    .container{width:min(1160px,90%);margin:auto}
+
+    /* Navigation */
+    .navbar{position:sticky;top:0;z-index:1000;background:rgba(8,13,24,.9);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+    .nav-inner{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-size:22px;font-weight:800;letter-spacing:-.8px}
+    .logo span{color:#4388ff}
+    .nav-links{display:flex;align-items:center;gap:25px}
+    .nav-links a{color:var(--muted);font-size:12px;font-weight:600;transition:.2s}
+    .nav-links a:hover,.nav-links a.active{color:white}
+    .nav-cta{padding:11px 18px;border-radius:9px;background:var(--gradient);color:white!important}
+    .menu-toggle{display:none;background:var(--surface);color:white;border:1px solid var(--border);padding:9px 12px;border-radius:8px;cursor:pointer}
+
+    /* Hero */
+    .hero{position:relative;padding:85px 0 90px;overflow:hidden;background:radial-gradient(ellipse at 10% 20%,rgba(40,116,240,.2),transparent 43%),radial-gradient(ellipse at 90% 70%,rgba(139,92,246,.16),transparent 40%)}
+    .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(40,116,240,.12);border:1px solid rgba(40,116,240,.25);color:#a9c9ff;padding:8px 14px;border-radius:50px;font-size:11px;font-weight:700;margin-bottom:21px}
+    .hero h1{font-size:clamp(38px,5vw,58px);line-height:1.14;letter-spacing:-2px;margin-bottom:20px}
+    .gradient-text{background:linear-gradient(90deg,#58a0ff,#ad82ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero p{font-size:14px;color:var(--muted);max-width:530px}
+    .hero-actions{display:flex;align-items:center;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:9px;font-size:12px;font-weight:700;transition:.25s}
+    .btn-primary{background:var(--gradient);color:white}
+    .btn-outline{border:1px solid var(--border);color:#d7e2f5;background:rgba(255,255,255,.03)}
+    .btn:hover{transform:translateY(-3px)}
+    .hero-image{position:relative}
+    .hero-image img{width:100%;height:365px;object-fit:cover;border-radius:23px;border:1px solid var(--border);box-shadow:0 25px 70px rgba(0,0,0,.35)}
+    .floating-card{position:absolute;bottom:-22px;left:-22px;display:flex;align-items:center;gap:12px;padding:15px 18px;background:#121e32;border:1px solid var(--border);border-radius:14px;box-shadow:0 15px 35px rgba(0,0,0,.3)}
+    .floating-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:rgba(57,214,155,.13);color:var(--green);font-size:18px}
+    .floating-card strong{display:block;font-size:12px}
+    .floating-card small{display:block;color:var(--muted);font-size:10px}
+
+    /* Quick trust row */
+    .trust-row{padding:30px 0 55px}
+    .trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .trust-item{display:flex;align-items:center;gap:13px;padding:18px;background:var(--surface);border:1px solid var(--border);border-radius:13px}
+    .trust-item i{font-size:19px;color:#76aaff}
+    .trust-item strong{display:block;font-size:12px}
+    .trust-item small{display:block;color:var(--muted);font-size:10px}
+
+    /* Section common */
+    .section{padding:55px 0}
+    .section-heading{text-align:center;max-width:660px;margin:0 auto 38px}
+    .section-heading span{color:#80adff;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+    .section-heading h2{font-size:clamp(27px,4vw,37px);line-height:1.25;margin:10px 0}
+    .section-heading p{font-size:13px;color:var(--muted)}
+
+    /* Policy cards */
+    .policy-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:19px}
+    .policy-card{padding:26px;background:var(--surface);border:1px solid var(--border);border-radius:17px;transition:.3s}
+    .policy-card:hover{transform:translateY(-4px);border-color:rgba(40,116,240,.4)}
+    .policy-card-top{display:flex;align-items:center;gap:13px;margin-bottom:14px}
+    .policy-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:12px;font-size:18px}
+    .policy-icon.green{background:rgba(57,214,155,.12);color:var(--green)}
+    .policy-icon.orange{background:rgba(255,182,94,.12);color:var(--orange)}
+    .policy-icon.red{background:rgba(255,116,127,.12);color:var(--red)}
+    .policy-icon.blue{background:rgba(40,116,240,.14);color:#7eafff}
+    .policy-card h3{font-size:15px}
+    .policy-card p{font-size:12px;color:var(--muted);margin-top:6px}
+    .policy-card ul{padding-left:18px;margin-top:12px}
+    .policy-card li{font-size:11px;color:var(--muted);margin-bottom:7px}
+
+    /* Process */
+    .process-section{background:linear-gradient(180deg,transparent,rgba(40,116,240,.055),transparent)}
+    .process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .process-card{position:relative;padding:25px;background:var(--surface);border:1px solid var(--border);border-radius:16px}
+    .process-number{font-size:12px;font-weight:800;color:#82b2ff;margin-bottom:17px;display:inline-flex;background:rgba(40,116,240,.13);padding:7px 11px;border-radius:7px}
+    .process-card h3{font-size:15px;margin-bottom:9px}
+    .process-card p{font-size:11px;color:var(--muted)}
+    .process-card i.big{font-size:24px;color:#7eafff;margin-bottom:16px;display:block}
+
+    /* Important notes */
+    .notice{padding:25px 28px;border-radius:16px;border:1px solid rgba(255,182,94,.2);background:rgba(255,182,94,.06);margin-top:35px}
+    .notice h3{font-size:14px;margin-bottom:9px;color:#ffd39b}
+    .notice p,.notice li{font-size:11px;color:#c0b6a8}
+    .notice ul{padding-left:18px;margin-top:10px}
+
+    /* FAQ */
+    .faq-list{max-width:820px;margin:auto;display:grid;gap:12px}
+    .faq-item{background:var(--surface);border:1px solid var(--border);border-radius:13px;overflow:hidden}
+    .faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;gap:15px;text-align:left;background:none;border:0;color:white;padding:19px 20px;font-size:12px;font-weight:700;cursor:pointer}
+    .faq-question i{color:#83afff;transition:.25s}
+    .faq-answer{display:none;padding:0 20px 18px;color:var(--muted);font-size:11px}
+    .faq-item.open .faq-answer{display:block}
+    .faq-item.open .faq-question i{transform:rotate(180deg)}
+
+    /* Contact */
+    .contact-banner{display:flex;justify-content:space-between;align-items:center;gap:25px;padding:40px;border:1px solid rgba(111,145,255,.2);border-radius:20px;background:linear-gradient(110deg,rgba(40,116,240,.2),rgba(139,92,246,.16)),#111b2d;margin-top:45px}
+    .contact-banner h2{font-size:23px;margin-bottom:8px}
+    .contact-banner p{font-size:12px;color:var(--muted);max-width:560px}
+
+    /* Footer */
+    footer{background:#060a12;border-top:1px solid var(--border);padding:60px 0 22px}
+    .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px;padding-bottom:38px}
+    .footer-about p{color:var(--muted);font-size:11px;max-width:270px;margin:14px 0}
+    .footer-col h4{font-size:12px;margin-bottom:16px}
+    .footer-col a{display:block;color:var(--muted);font-size:10px;margin-bottom:11px;transition:.2s}
+    .footer-col a:hover{color:white}
+    .socials{display:flex;gap:9px}
+    .socials a{width:33px;height:33px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--border);border-radius:8px;color:#b6c6e0}
+    .footer-bottom{border-top:1px solid var(--border);padding-top:19px;display:flex;justify-content:space-between;gap:15px;color:#7f8ca2;font-size:10px}
+    .footer-bottom a{margin-left:13px}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:999;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#20c66b;color:white;font-size:25px;box-shadow:0 8px 25px rgba(0,0,0,.35)}
+
+    @media(max-width:900px){
+      .nav-links{display:none;position:absolute;top:76px;left:0;width:100%;padding:22px 5%;background:#0b1423;border-bottom:1px solid var(--border);flex-direction:column;align-items:stretch;gap:17px}
+      .nav-links.open{display:flex}
+      .menu-toggle{display:block}
+      .hero-grid{gap:30px}
+      .footer-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:650px){
+      .hero{padding:60px 0}
+      .hero-grid{grid-template-columns:1fr}
+      .hero h1{font-size:40px}
+      .hero-image img{height:270px}
+      .floating-card{left:8px}
+      .trust-grid,.policy-grid,.process-grid{grid-template-columns:1fr}
+      .section{padding:40px 0}
+      .contact-banner{padding:27px;align-items:flex-start;flex-direction:column}
+      .footer-grid{gap:25px 14px}
+      .footer-bottom{flex-direction:column}
+      .footer-bottom a{margin:0 12px 0 0}
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="about.html">About</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+        <a href="services.html" class="nav-cta">Explore Services <i class="fas fa-arrow-right"></i></a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i class="fas fa-heart"></i> CUSTOMER-FIRST POLICY</span>
+        <h1>Clear Refunds. <span class="gradient-text">Fair Solutions.</span></h1>
+        <p>
+          We want you to feel confident when ordering from Digital Goods Hub.
+          Here is a simple guide to cancellations, refunds, revisions and
+          what to do if something does not go as expected.
+        </p>
+        <div class="hero-actions">
+          <a href="#policy" class="btn btn-primary">Read Refund Policy <i class="fas fa-arrow-down"></i></a>
+          <a href="contact.html" class="btn btn-outline"><i class="fas fa-headset"></i> Get Help</a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Customer making an online purchase" loading="eager">
+        <div class="floating-card">
+          <div class="floating-icon"><i class="fas fa-handshake"></i></div>
+          <div>
+            <strong>Fair and clear communication</strong>
+            <small>Help when you need it</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST POINTS -->
+  <section class="trust-row">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <i class="fas fa-file-circle-check"></i>
+        <div><strong>Clear Order Terms</strong><small>Know the conditions before paying</small></div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-comments"></i>
+        <div><strong>Direct Support</strong><small>Contact us about your order</small></div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-clipboard-check"></i>
+        <div><strong>Case-by-Case Review</strong><small>We review reported issues</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN REFUND POLICY -->
+  <section class="section" id="policy">
+    <div class="container">
+      <div class="section-heading">
+        <span>Simple and transparent</span>
+        <h2>Understand Our Refund Policy</h2>
+        <p>Different services involve different amounts of work. Please check the conditions below before confirming your order.</p>
+      </div>
+
+      <div class="policy-grid">
+
+        <article class="policy-card">
+          <div class="policy-card-top">
+            <div class="policy-icon green"><i class="fas fa-check-circle"></i></div>
+            <h3>When a Refund May Be Considered</h3>
+          </div>
+          <p>We may review a refund request in situations such as:</p>
+          <ul>
+            <li>We are unable to start or provide the agreed service.</li>
+            <li>You were charged more than the agreed amount.</li>
+            <li>The same payment was received more than once.</li>
+            <li>A significant issue on our side prevents delivery of the agreed work.</li>
+            <li>Another refund situation is agreed with you in writing.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="policy-card-top">
+            <div class="policy-icon orange"><i class="fas fa-clock"></i></div>
+            <h3>When You Want to Cancel</h3>
+          </div>
+          <p>If you change your mind after placing an order:</p>
+          <ul>
+            <li>Contact us as soon as possible.</li>
+            <li>We will check whether work has already started.</li>
+            <li>Any completed work or committed costs may affect the amount refundable.</li>
+            <li>Cancellation requests are reviewed individually.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="policy-card-top">
+            <div class="policy-icon blue"><i class="fas fa-pen-ruler"></i></div>
+            <h3>Revisions and Changes</h3>
+          </div>
+          <p>Need a small change? Let us know before requesting a refund.</p>
+          <ul>
+            <li>Revisions must follow the scope agreed for your order.</li>
+            <li>Additional features or major changes may cost extra.</li>
+            <li>We will discuss any additional cost before proceeding.</li>
+            <li>Report an issue with a clear explanation and supporting details.</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="policy-card-top">
+            <div class="policy-icon red"><i class="fas fa-ban"></i></div>
+            <h3>When a Full Refund May Not Apply</h3>
+          </div>
+          <p>A full refund may not be available where:</p>
+          <ul>
+            <li>Work has already been completed and delivered as agreed.</li>
+            <li>You request changes outside the original project scope.</li>
+            <li>Delays are caused by missing content, access or approvals from you.</li>
+            <li>You approve a design or milestone and later change your preference.</li>
+          </ul>
+          <p>Each case will still be reviewed fairly, subject to applicable law and your legal rights.</p>
+        </article>
+
+      </div>
+
+      <div class="notice">
+        <h3><i class="fas fa-circle-info"></i> Important information for customers</h3>
+        <p>Digital services are often customised for each customer. Before work begins, please confirm the service, price, delivery estimate, included revisions and cancellation conditions in writing.</p>
+        <ul>
+          <li>Any applicable refund decision will depend on the work completed and the circumstances of the request.</li>
+          <li>Nothing in this policy removes any consumer right that cannot legally be excluded.</li>
+          <li>Any refund amount and processing method will be communicated to you before a refund is issued.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANCELLATION PROCESS -->
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-heading">
+        <span>Need a refund?</span>
+        <h2>Request It in 3 Simple Steps</h2>
+        <p>Tell us what happened. We will review your request and communicate the next steps.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-card">
+          <i class="fas fa-envelope-open-text big"></i>
+          <span class="process-number">STEP 01</span>
+          <h3>Contact Our Team</h3>
+          <p>Send your order number, registered contact details and a short explanation of the issue.</p>
+        </div>
+        <div class="process-card">
+          <i class="fas fa-magnifying-glass big"></i>
+          <span class="process-number">STEP 02</span>
+          <h3>We Review Your Request</h3>
+          <p>We check your order, agreed scope, payment details and work completed so far.</p>
+        </div>
+        <div class="process-card">
+          <i class="fas fa-circle-check big"></i>
+          <span class="process-number">STEP 03</span>
+          <h3>Receive an Update</h3>
+          <p>We explain the decision and, if approved, confirm the refund amount and payment process.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY AND CUSTOMER RESPONSIBILITY -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span>Before placing your order</span>
+        <h2>Let's Avoid Confusion</h2>
+        <p>A few simple checks can make your project smoother from the beginning.</p>
+      </div>
+
+      <div class="policy-grid">
+        <article class="policy-card">
+          <div class="policy-card-top">
+            <div class="policy-icon blue"><i class="fas fa-list-check"></i></div>
+            <h3>Check Your Order Details</h3>
+          </div>
+          <p>Before payment, confirm these details with our team:</p>
+          <ul>
+            <li>What exactly is included in the service?</li>
+            <li>What is the total price?</li>
+            <li>What is the expected delivery timeline?</li>
+            <li>How many revisions are included?</li>
+            <li>Are domain, hosting or third-party charges separate?</li>
+          </ul>
+        </article>
+
+        <article class="policy-card">
+          <div class="policy-card-top">
+            <div class="policy-icon green"><i class="fas fa-user-check"></i></div>
+            <h3>Help Us Complete Your Project</h3>
+          </div>
+          <p>To avoid unnecessary delays, please:</p>
+          <ul>
+            <li>Provide correct text, images and project details.</li>
+            <li>Share required access securely when needed.</li>
+            <li>Review drafts and send feedback on time.</li>
+            <li>Tell us about changes as early as possible.</li>
+            <li>Keep your order confirmation and payment reference.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span>Quick answers</span>
+        <h2>Refund Questions, Answered</h2>
+        <p>Here are answers to common questions customers may have.</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question" aria-expanded="true">
+            Can I cancel my order after payment?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            You can contact us to request cancellation. Whether a refund is available depends on whether work has started, the work completed and any agreed costs.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What if I am not satisfied with the delivered work?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Contact us with your order details and explain what does not match the agreed requirements. We will review the issue and discuss revisions or another appropriate solution.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How do I request a refund?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Contact us through the Contact page or the official business email. Include your order number, payment reference and reason for requesting a refund.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Will I receive a full refund?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Not every situation qualifies for a full refund. The amount, if any, will be reviewed based on the agreed scope, work completed, applicable costs and applicable consumer law.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            How long does a refund take?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            If a refund is approved, we will communicate the expected processing timeline. The time for the amount to appear in your account may also depend on the bank or payment provider.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            What if I paid twice by mistake?
+            <i class="fas fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Contact us with both transaction references and your order details. We will check the payments and take appropriate action if a duplicate payment is confirmed.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-banner">
+        <div>
+          <h2>Need help with your order?</h2>
+          <p>We are here to understand your concern. Share your order details and our team can review the next steps with you.</p>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Contact Support <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+          <p>Creative digital solutions to help businesses build, grow and improve their online presence.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Our Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Our Services</h4>
+          <a href="services.html">Website Development</a>
+          <a href="services.html">Graphic Design</a>
+          <a href="services.html">Digital Marketing</a>
+          <a href="services.html">SEO Services</a>
+          <a href="services.html">E-commerce Solutions</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Information</h4>
+          <a href="faq.html">FAQs</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="refund-policy.html">Refund Policy</a>
+          <a href="contact.html">Help & Support</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+        <span>
+          <a href="terms.html">Terms</a>
+          <a href="privacy-policy.html">Privacy</a>
+          <a href="refund-policy.html">Refunds</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/919354513537" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    // Mobile navigation
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', isOpen);
+      menuToggle.innerHTML = isOpen
+        ? '<i class="fas fa-times"></i>'
+        : '<i class="fas fa-bars"></i>';
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(button => {
+      button.addEventListener('click', () => {
+        const item = button.closest('.faq-item');
+        const willOpen = !item.classList.contains('open');
+
+        document.querySelectorAll('.faq-item').forEach(faq => {
+          faq.classList.remove('open');
+          faq.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+        });
+
+        if (willOpen) {
+          item.classList.add('open');
+          button.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Current year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>

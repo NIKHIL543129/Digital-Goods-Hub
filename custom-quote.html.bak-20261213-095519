@@ -1,0 +1,866 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a custom project quote from Digital Goods Hub. Tell us about your digital project, budget and timeline.">
+  <title>Request a Custom Quote | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --surface2: #0b1423;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --text: #f5f7fb;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+      --success: #22c58b;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    button { cursor: pointer; }
+
+    .container { width: min(1160px, 92%); margin: auto; }
+
+    /* Navigation */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(8,13,24,.88);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo { font-size: 22px; font-weight: 800; letter-spacing: -.8px; }
+    .logo span { color: var(--blue); }
+    .nav-links { display: flex; gap: 27px; align-items: center; }
+    .nav-links a {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      transition: .2s;
+    }
+    .nav-links a:hover, .nav-links a.active { color: white; }
+    .nav-cta {
+      background: linear-gradient(110deg,var(--blue),var(--purple));
+      padding: 11px 19px;
+      border-radius: 9px;
+      color: white !important;
+    }
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      color: white;
+      font-size: 23px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 82px 0 65px;
+      background:
+        radial-gradient(ellipse at 12% 10%,rgba(40,116,240,.18),transparent 42%),
+        radial-gradient(ellipse at 90% 80%,rgba(139,92,246,.15),transparent 40%);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 55px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #8db7ff;
+      background: rgba(40,116,240,.12);
+      border: 1px solid rgba(40,116,240,.25);
+      padding: 7px 13px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(37px,5vw,59px);
+      line-height: 1.13;
+      letter-spacing: -2.2px;
+      margin-bottom: 20px;
+    }
+    h1 span {
+      background: linear-gradient(100deg,#58a0ff,#ad80ff);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+    .hero-copy p { color: var(--muted); max-width: 550px; font-size: 15px; }
+    .hero-points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 17px;
+      margin-top: 27px;
+    }
+    .hero-points span { color: #d3dbea; font-size: 12px; }
+    .hero-points i { color: var(--success); margin-right: 6px; }
+    .hero-image {
+      position: relative;
+      min-height: 345px;
+      border-radius: 23px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .hero-image img { width: 100%; height: 345px; object-fit: cover; display: block; }
+    .image-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg,rgba(5,10,20,.75),transparent 65%);
+    }
+    .image-caption {
+      position: absolute;
+      bottom: 23px;
+      left: 24px;
+      right: 24px;
+    }
+    .image-caption strong { font-size: 17px; display: block; }
+    .image-caption small { color: #c1ccdc; }
+
+    /* Main form layout */
+    .quote-section { padding: 35px 0 100px; }
+    .quote-layout {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) 320px;
+      gap: 25px;
+      align-items: start;
+    }
+    .form-card, .side-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+    .form-card { padding: 34px; }
+    .form-heading { margin-bottom: 28px; }
+    .form-heading h2 { font-size: 23px; margin-bottom: 7px; }
+    .form-heading p { color: var(--muted); font-size: 13px; }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 30px 0 19px;
+      padding-bottom: 13px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-heading:first-of-type { margin-top: 0; }
+    .section-number {
+      width: 30px; height: 30px;
+      border-radius: 9px;
+      background: rgba(40,116,240,.15);
+      color: #78aaff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 12px;
+    }
+    .section-heading h3 { font-size: 15px; }
+
+    .field-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 19px;
+    }
+    .field { display: flex; flex-direction: column; gap: 8px; }
+    .field.full { grid-column: 1/-1; }
+    .field label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #dce4f1;
+    }
+    .required { color: #ff8181; }
+    .field input, .field select, .field textarea {
+      width: 100%;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 13px 14px;
+      color: white;
+      outline: none;
+      font-size: 13px;
+      transition: .2s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(40,116,240,.12);
+    }
+    .field input::placeholder, .field textarea::placeholder { color: #68778e; }
+    .field select { color: #dce4f1; }
+    .field select option { background: #101a2b; }
+    .field textarea { resize: vertical; min-height: 125px; }
+    .hint { color: #8290a5; font-size: 11px; }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 11px;
+    }
+    .service-option { position: relative; }
+    .service-option input {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .service-option label {
+      min-height: 91px;
+      padding: 15px 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      text-align: center;
+      cursor: pointer;
+      transition: .2s;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .service-option label i { font-size: 20px; color: #78aaff; }
+    .service-option input:checked + label {
+      border-color: var(--blue);
+      background: rgba(40,116,240,.13);
+      color: white;
+      box-shadow: 0 0 0 2px rgba(40,116,240,.08);
+    }
+
+    .upload-box {
+      border: 1px dashed rgba(125,158,210,.35);
+      background: var(--surface2);
+      border-radius: 11px;
+      padding: 23px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .upload-box i { color: #78aaff; font-size: 25px; margin-bottom: 8px; }
+    .upload-box strong { display: block; font-size: 12px; }
+    .upload-box span { color: var(--muted); font-size: 11px; }
+    .upload-box input { display: none; }
+    #fileNames { margin-top: 9px; color: #9bbcff; font-size: 11px; }
+
+    .checkbox-line {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      color: var(--muted);
+      font-size: 11px;
+      margin: 23px 0;
+    }
+    .checkbox-line input { accent-color: var(--blue); margin-top: 4px; }
+
+    .submit-btn {
+      border: 0;
+      color: white;
+      padding: 15px 24px;
+      width: 100%;
+      border-radius: 10px;
+      background: linear-gradient(105deg,var(--blue),var(--purple));
+      font-weight: 800;
+      font-size: 13px;
+      box-shadow: 0 9px 24px rgba(40,116,240,.2);
+      transition: .2s;
+    }
+    .submit-btn:hover { transform: translateY(-2px); filter: brightness(1.1); }
+    .form-note { color: #8290a5; font-size: 10px; text-align: center; margin-top: 12px; }
+
+    /* Sidebar */
+    .quote-sidebar { display: grid; gap: 17px; }
+    .side-card { padding: 23px; }
+    .side-card h3 { font-size: 15px; margin-bottom: 15px; }
+    .benefit {
+      display: flex;
+      gap: 12px;
+      margin: 16px 0;
+      align-items: flex-start;
+    }
+    .benefit-icon {
+      flex-shrink: 0;
+      width: 34px; height: 34px;
+      border-radius: 9px;
+      display: grid;
+      place-items: center;
+      color: #85b4ff;
+      background: rgba(40,116,240,.14);
+    }
+    .benefit strong { display: block; font-size: 12px; }
+    .benefit p { color: var(--muted); font-size: 11px; margin-top: 3px; }
+    .side-image {
+      width: 100%; height: 145px;
+      object-fit: cover; border-radius: 11px; margin-bottom: 14px;
+    }
+    .help-card {
+      background: linear-gradient(140deg,rgba(40,116,240,.2),rgba(139,92,246,.16));
+    }
+    .help-card p { color: var(--muted); font-size: 12px; margin-bottom: 15px; }
+    .help-link {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      color: #9fc2ff;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    /* Success preview */
+    .success-panel {
+      display: none;
+      margin-top: 22px;
+      padding: 22px;
+      border: 1px solid rgba(34,197,139,.35);
+      border-radius: 12px;
+      background: rgba(34,197,139,.08);
+    }
+    .success-panel.show { display: block; }
+    .success-panel h3 { color: #5ce0ad; font-size: 16px; margin-bottom: 7px; }
+    .success-panel p { color: #c2d6d1; font-size: 12px; }
+    .success-panel pre {
+      white-space: pre-wrap;
+      word-break: break-word;
+      color: #dce8e4;
+      font: 11px/1.7 'Plus Jakarta Sans',sans-serif;
+      margin-top: 13px;
+    }
+
+    /* Footer */
+    footer {
+      background: #060a12;
+      border-top: 1px solid var(--border);
+      padding: 55px 0 22px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1fr;
+      gap: 35px;
+      padding-bottom: 35px;
+    }
+    .footer-about p {
+      color: var(--muted);
+      font-size: 12px;
+      max-width: 280px;
+      margin-top: 14px;
+    }
+    .footer-col h4 { font-size: 13px; margin-bottom: 16px; }
+    .footer-col a {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      margin: 10px 0;
+    }
+    .footer-col a:hover { color: white; }
+    .footer-bottom {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: #7f8da2;
+      font-size: 11px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    @media(max-width:900px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 30px; }
+      .hero-image { max-width: 650px; }
+      .quote-layout { grid-template-columns: 1fr; }
+      .quote-sidebar { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media(max-width:650px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px; left: 0; right: 0;
+        background: #0c1525;
+        padding: 20px 5%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+      }
+      .nav-links.open { display: flex; }
+      .menu-btn { display: block; }
+      .hero { padding: 58px 0 40px; }
+      h1 { letter-spacing: -1.4px; }
+      .hero-image, .hero-image img { min-height: 250px; height: 250px; }
+      .form-card { padding: 21px 17px; }
+      .field-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .service-grid { grid-template-columns: 1fr 1fr; }
+      .quote-sidebar { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 15px; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="custom-quote.html" class="nav-cta active">Get a Quote</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><i class="fa-solid fa-wand-magic-sparkles"></i> LET'S BUILD SOMETHING GREAT</div>
+      <h1>Tell Us Your Idea.<br><span>Get a Custom Quote.</span></h1>
+      <p>
+        Every project is different. Share your requirements, preferred budget
+        and timeline. We'll use the details to understand your project and
+        prepare a suitable proposal.
+      </p>
+      <div class="hero-points">
+        <span><i class="fa-solid fa-circle-check"></i> Your project requirements</span>
+        <span><i class="fa-solid fa-circle-check"></i> Flexible project scope</span>
+        <span><i class="fa-solid fa-circle-check"></i> Clear pricing discussion</span>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Creative team discussing a digital project">
+      <div class="image-overlay"></div>
+      <div class="image-caption">
+        <strong>Your vision, our digital expertise.</strong>
+        <small>Let's discuss what you want to create.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main class="quote-section">
+  <div class="container quote-layout">
+
+    <section class="form-card">
+      <div class="form-heading">
+        <h2>Request Your Project Quote</h2>
+        <p>Complete the form below. Fields marked with * are required.</p>
+      </div>
+
+      <form id="quoteForm">
+
+        <div class="section-heading">
+          <span class="section-number">01</span>
+          <h3>What service do you need?</h3>
+        </div>
+
+        <div class="service-grid">
+          <div class="service-option">
+            <input type="radio" name="service" id="website" value="Website Development" required>
+            <label for="website"><i class="fa-solid fa-code"></i>Website Development</label>
+          </div>
+          <div class="service-option">
+            <input type="radio" name="service" id="graphic" value="Graphic Design">
+            <label for="graphic"><i class="fa-solid fa-pen-nib"></i>Graphic Design</label>
+          </div>
+          <div class="service-option">
+            <input type="radio" name="service" id="ecommerce" value="E-commerce">
+            <label for="ecommerce"><i class="fa-solid fa-cart-shopping"></i>E-commerce</label>
+          </div>
+          <div class="service-option">
+            <input type="radio" name="service" id="uiux" value="UI/UX Design">
+            <label for="uiux"><i class="fa-solid fa-object-group"></i>UI/UX Design</label>
+          </div>
+          <div class="service-option">
+            <input type="radio" name="service" id="marketing" value="Digital Marketing &amp; SEO">
+            <label for="marketing"><i class="fa-solid fa-chart-line"></i>Marketing & SEO</label>
+          </div>
+          <div class="service-option">
+            <input type="radio" name="service" id="other" value="Other / Multiple Services">
+            <label for="other"><i class="fa-solid fa-layer-group"></i>Other Services</label>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <span class="section-number">02</span>
+          <h3>Project information</h3>
+        </div>
+
+        <div class="field-grid">
+          <div class="field full">
+            <label for="projectTitle">Project title <span class="required">*</span></label>
+            <input type="text" id="projectTitle" name="projectTitle" placeholder="e.g. Business website for my company" required>
+          </div>
+
+          <div class="field">
+            <label for="projectType">Project type</label>
+            <select id="projectType" name="projectType">
+              <option value="">Select project type</option>
+              <option>New project</option>
+              <option>Redesign existing project</option>
+              <option>Improvement / Update</option>
+              <option>Ongoing support</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="pages">Approximate pages / items</label>
+            <select id="pages" name="pages">
+              <option value="">Select if applicable</option>
+              <option>1 page</option>
+              <option>2–5 pages</option>
+              <option>6–10 pages</option>
+              <option>11–20 pages</option>
+              <option>More than 20</option>
+              <option>Not applicable / Not sure</option>
+            </select>
+          </div>
+
+          <div class="field full">
+            <label for="description">Describe your project <span class="required">*</span></label>
+            <textarea id="description" name="description" minlength="20" placeholder="Explain what you want, important features, design preferences and any other requirements..." required></textarea>
+            <span class="hint">Please provide at least 20 characters so we can understand your requirements.</span>
+          </div>
+
+          <div class="field">
+            <label for="budget">Your estimated budget <span class="required">*</span></label>
+            <select id="budget" name="budget" required>
+              <option value="">Select your budget</option>
+              <option>Below ₹2,000</option>
+              <option>₹2,000 – ₹5,000</option>
+              <option>₹5,000 – ₹10,000</option>
+              <option>₹10,000 – ₹25,000</option>
+              <option>₹25,000 – ₹50,000</option>
+              <option>₹50,000 – ₹1,00,000</option>
+              <option>Above ₹1,00,000</option>
+              <option>Need your recommendation</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="timeline">Preferred timeline <span class="required">*</span></label>
+            <select id="timeline" name="timeline" required>
+              <option value="">Select timeline</option>
+              <option>Within 3 days</option>
+              <option>Within 1 week</option>
+              <option>Within 2 weeks</option>
+              <option>Within 1 month</option>
+              <option>Flexible / No fixed deadline</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <span class="section-number">03</span>
+          <h3>Reference files (optional)</h3>
+        </div>
+
+        <label class="upload-box" for="referenceFiles">
+          <i class="fa-solid fa-cloud-arrow-up"></i>
+          <strong>Choose reference files</strong>
+          <span>upload images</span>
+          <input type="file" id="referenceFiles" multiple accept=".jpg,.jpeg,.png,.pdf,.doc,.docx,.zip">
+          <div id="fileNames"></div>
+        </label>
+        <p class="hint" style="margin-top:9px">Demo only: selected files are not uploaded or stored. File upload needs backend integration.</p>
+
+        <div class="section-heading">
+          <span class="section-number">04</span>
+          <h3>Your contact details</h3>
+        </div>
+
+        <div class="field-grid">
+          <div class="field">
+            <label for="fullName">Full name <span class="required">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="Enter your name" required>
+          </div>
+          <div class="field">
+            <label for="email">Email address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="phone">Phone / WhatsApp number <span class="required">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="Enter your contact number" minlength="7" maxlength="18" required>
+          </div>
+          <div class="field">
+            <label for="contactMethod">Preferred contact method</label>
+            <select id="contactMethod" name="contactMethod">
+              <option>Email</option>
+              <option>WhatsApp</option>
+              <option>Phone call</option>
+            </select>
+          </div>
+        </div>
+
+        <label class="checkbox-line">
+          <input type="checkbox" id="consent" required>
+          <span>I confirm that the information provided is accurate and agree to be contacted about this project enquiry. <span class="required">*</span></span>
+        </label>
+
+        <button type="submit" class="submit-btn">
+          <i class="fa-solid fa-paper-plane"></i> Prepare My Quote Request
+        </button>
+        <p class="form-note">This demo form prepares an enquiry summary in your browser. It does not submit data to a server.</p>
+
+        <div class="success-panel" id="successPanel" aria-live="polite">
+          <h3><i class="fa-solid fa-circle-check"></i> Your enquiry summary is ready!</h3>
+          <p>Review the details below. Copy the summary to share it with Digital Goods Hub.</p>
+          <pre id="summaryText"></pre>
+          <button type="button" class="submit-btn" id="copySummary" style="margin-top:15px">
+            <i class="fa-regular fa-copy"></i> Copy Enquiry Summary
+          </button>
+          <p id="copyMessage" class="hint" style="margin-top:9px"></p>
+        </div>
+      </form>
+    </section>
+
+    <aside class="quote-sidebar">
+      <div class="side-card">
+        <img class="side-image" src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Team collaborating on a project">
+        <h3>Why request a custom quote?</h3>
+
+        <div class="benefit">
+          <div class="benefit-icon"><i class="fa-solid fa-bullseye"></i></div>
+          <div><strong>Project-focused proposal</strong><p>Share your exact requirements instead of choosing a package that may not fit.</p></div>
+        </div>
+
+        <div class="benefit">
+          <div class="benefit-icon"><i class="fa-solid fa-wallet"></i></div>
+          <div><strong>Budget discussion</strong><p>Tell us your estimated budget so the project scope can be discussed accordingly.</p></div>
+        </div>
+
+        <div class="benefit">
+          <div class="benefit-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <div><strong>Timeline planning</strong><p>Share your preferred deadline for a realistic project discussion.</p></div>
+        </div>
+      </div>
+
+      <div class="side-card help-card">
+        <h3>Need help before submitting?</h3>
+        <p>Visit our services page to understand what we offer, or contact us with your questions.</p>
+        <a href="services.html" class="help-link">Explore Services <i class="fa-solid fa-arrow-right"></i></a>
+        <br><br>
+        <a href="contact.html" class="help-link">Contact Us <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="side-card">
+        <h3>What happens next?</h3>
+        <div class="benefit">
+          <div class="benefit-icon">1</div>
+          <div><strong>Share your requirements</strong><p>Complete the project enquiry details.</p></div>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">2</div>
+          <div><strong>Discuss the scope</strong><p>Clarify deliverables, budget and timeline.</p></div>
+        </div>
+        <div class="benefit">
+          <div class="benefit-icon">3</div>
+          <div><strong>Review the proposal</strong><p>Confirm the final scope and pricing before starting.</p></div>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+        <p>Digital solutions for businesses, creators and growing brands. Let's turn your ideas into practical digital experiences.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Our Services</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="pricing.html">Pricing</a>
+        <a href="custom-quote.html">Request a Quote</a>
+        <a href="track-order.html">Track Order</a>
+        <a href="faq.html">FAQs</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Information</h4>
+        <a href="contact.html">Contact</a>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="refund-policy.html">Refund Policy</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+      <span>Designed for ideas that move businesses forward.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Mobile navigation
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+
+  menuBtn.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+    const icon = menuBtn.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-xmark');
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Pre-fill project title from portfolio links such as:
+  // custom-quote.html?project=Business%20Website
+  const params = new URLSearchParams(window.location.search);
+  const projectParam = params.get('project');
+  if (projectParam) {
+    document.getElementById('projectTitle').value = projectParam.slice(0, 120);
+  }
+
+  // Display selected filenames. Files are not uploaded in this frontend demo.
+  const fileInput = document.getElementById('referenceFiles');
+  const fileNames = document.getElementById('fileNames');
+
+  fileInput.addEventListener('change', () => {
+    const files = Array.from(fileInput.files);
+    const maxSize = 10 * 1024 * 1024;
+    const tooLarge = files.find(file => file.size > maxSize);
+
+    if (tooLarge) {
+      alert('Each file must be 10 MB or smaller.');
+      fileInput.value = '';
+      fileNames.textContent = '';
+      return;
+    }
+
+    if (files.length > 5) {
+      alert('Please select a maximum of 5 files.');
+      fileInput.value = '';
+      fileNames.textContent = '';
+      return;
+    }
+
+    fileNames.textContent = files.length
+      ? files.map(file => file.name).join(', ')
+      : '';
+  });
+
+  // Build an enquiry summary in the browser.
+  const quoteForm = document.getElementById('quoteForm');
+  const successPanel = document.getElementById('successPanel');
+  const summaryText = document.getElementById('summaryText');
+  const copyMessage = document.getElementById('copyMessage');
+
+  quoteForm.addEventListener('submit', event => {
+    event.preventDefault();
+
+    if (!quoteForm.reportValidity()) return;
+
+    const data = new FormData(quoteForm);
+    const selectedService = document.querySelector('input[name="service"]:checked');
+
+    const summary = [
+      'DIGITAL GOODS HUB - PROJECT QUOTE ENQUIRY',
+      '-----------------------------------------',
+      'Service: ' + (selectedService ? selectedService.value : ''),
+      'Project Title: ' + data.get('projectTitle'),
+      'Project Type: ' + (data.get('projectType') || 'Not specified'),
+      'Pages / Items: ' + (data.get('pages') || 'Not specified'),
+      '',
+      'PROJECT DESCRIPTION',
+      data.get('description'),
+      '',
+      'Budget: ' + data.get('budget'),
+      'Preferred Timeline: ' + data.get('timeline'),
+      '',
+      'CUSTOMER DETAILS',
+      'Name: ' + data.get('fullName'),
+      'Email: ' + data.get('email'),
+      'Phone: ' + data.get('phone'),
+      'Preferred Contact: ' + data.get('contactMethod'),
+      '',
+      'Reference files: ' +
+        (fileInput.files.length
+          ? Array.from(fileInput.files).map(file => file.name).join(', ')
+          : 'None attached'),
+      '',
+      'Note: This is an enquiry summary. Files must be shared separately.'
+    ].join('\n');
+
+    summaryText.textContent = summary;
+    successPanel.classList.add('show');
+    copyMessage.textContent = '';
+
+    successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+
+  document.getElementById('copySummary').addEventListener('click', async () => {
+    const text = summaryText.textContent;
+
+    try {
+      await navigator.clipboard.writeText(text);
+      copyMessage.textContent = 'Enquiry summary copied successfully.';
+    } catch (error) {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      temp.remove();
+      copyMessage.textContent = 'Enquiry summary copied.';
+    }
+  });
+</script>
+
+</body>
+</html>

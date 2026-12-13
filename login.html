@@ -1,0 +1,710 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login to your Digital Goods Hub customer account to manage orders, projects, payments and updates.">
+  <meta name="theme-color" content="#080d18">
+  <title>Customer Login | Digital Goods Hub</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    :root {
+      --bg: #080d18;
+      --surface: #101a2b;
+      --surface-2: #0b1423;
+      --blue: #2874f0;
+      --purple: #8b5cf6;
+      --white: #ffffff;
+      --muted: #a3afc2;
+      --border: rgba(255,255,255,.09);
+      --gradient: linear-gradient(135deg,#2874f0,#8b5cf6);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--bg);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button, input {
+      font: inherit;
+    }
+
+    .page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* HEADER */
+    .header {
+      width: 100%;
+      padding: 22px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+      background: rgba(8,13,24,.85);
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: var(--blue);
+    }
+
+    .header-right {
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .header-right a {
+      color: #8db7ff;
+      font-weight: 800;
+      margin-left: 5px;
+    }
+
+    /* MAIN */
+    .main {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: calc(100vh - 80px);
+    }
+
+    /* LEFT VISUAL PANEL */
+    .visual-panel {
+      position: relative;
+      min-height: 700px;
+      padding: 65px 8%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      background:
+        linear-gradient(180deg,rgba(8,13,24,.2),rgba(8,13,24,.94)),
+        url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=90") center/cover no-repeat;
+    }
+
+    .visual-panel::before {
+      content: "";
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      border-radius: 50%;
+      background: rgba(40,116,240,.2);
+      filter: blur(100px);
+      top: 10%;
+      left: -150px;
+    }
+
+    .visual-content,
+    .visual-bottom {
+      position: relative;
+      z-index: 1;
+    }
+
+    .visual-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 30px;
+      background: rgba(255,255,255,.08);
+      color: #dbe8ff;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+      margin-bottom: 25px;
+    }
+
+    .visual-label i {
+      color: #65a0ff;
+    }
+
+    .visual-content h1 {
+      font-size: clamp(35px,4.3vw,58px);
+      line-height: 1.15;
+      letter-spacing: -2px;
+      max-width: 540px;
+      margin-bottom: 20px;
+    }
+
+    .gradient-text {
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .visual-content p {
+      max-width: 450px;
+      color: #c1ccdd;
+      font-size: 14px;
+    }
+
+    .visual-bottom {
+      max-width: 490px;
+    }
+
+    .visual-bottom h3 {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .benefit {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 13px 0;
+      color: #d5dfed;
+      font-size: 12px;
+    }
+
+    .benefit i {
+      color: #60a5fa;
+      font-size: 14px;
+      width: 18px;
+    }
+
+    .image-credit {
+      color: rgba(255,255,255,.55);
+      font-size: 10px;
+      margin-top: 25px;
+    }
+
+    /* RIGHT LOGIN PANEL */
+    .form-panel {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 55px 8%;
+      background:
+        radial-gradient(circle at 90% 10%,rgba(40,116,240,.08),transparent 30%),
+        var(--bg);
+    }
+
+    .login-box {
+      width: 100%;
+      max-width: 430px;
+    }
+
+    .mobile-logo {
+      display: none;
+      margin-bottom: 35px;
+    }
+
+    .form-heading {
+      margin-bottom: 30px;
+    }
+
+    .form-heading .small-label {
+      color: #8db7ff;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.3px;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    .form-heading h2 {
+      font-size: 32px;
+      letter-spacing: -1.1px;
+      margin-bottom: 9px;
+    }
+
+    .form-heading p {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* GOOGLE BUTTON */
+    .google-btn {
+      width: 100%;
+      height: 49px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: rgba(255,255,255,.035);
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: .2s;
+    }
+
+    .google-btn:hover {
+      border-color: rgba(40,116,240,.6);
+      background: rgba(40,116,240,.08);
+    }
+
+    .google-btn img {
+      width: 17px;
+      height: 17px;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      color: #78869b;
+      font-size: 11px;
+      margin: 23px 0;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: "";
+      height: 1px;
+      flex: 1;
+      background: var(--border);
+    }
+
+    /* FORM */
+    .form-group {
+      margin-bottom: 19px;
+    }
+
+    .form-group label {
+      display: block;
+      color: #e2e9f3;
+      font-size: 12px;
+      font-weight: 700;
+      margin-bottom: 9px;
+    }
+
+    .input-wrap {
+      position: relative;
+    }
+
+    .input-wrap > i {
+      position: absolute;
+      top: 50%;
+      left: 15px;
+      transform: translateY(-50%);
+      color: #78869b;
+      font-size: 14px;
+      pointer-events: none;
+    }
+
+    .input-wrap input {
+      width: 100%;
+      height: 51px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      outline: none;
+      padding: 0 45px;
+      color: white;
+      font-size: 12px;
+      transition: .2s;
+    }
+
+    .input-wrap input::placeholder {
+      color: #68778c;
+    }
+
+    .input-wrap input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(40,116,240,.12);
+    }
+
+    .password-toggle {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: transparent;
+      border: 0;
+      color: #8c9ab0;
+      cursor: pointer;
+      padding: 5px;
+    }
+
+    .form-options {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 5px 0 23px;
+    }
+
+    .remember {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 11px;
+      cursor: pointer;
+    }
+
+    .remember input {
+      accent-color: var(--blue);
+      width: 14px;
+      height: 14px;
+    }
+
+    .forgot-link {
+      color: #8db7ff;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .forgot-link:hover {
+      color: white;
+    }
+
+    .login-btn {
+      width: 100%;
+      height: 51px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--gradient);
+      color: white;
+      border: 0;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 800;
+      cursor: pointer;
+      box-shadow: 0 8px 25px rgba(40,116,240,.2);
+      transition: .25s;
+    }
+
+    .login-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(40,116,240,.3);
+    }
+
+    .login-btn:disabled {
+      opacity: .65;
+      cursor: wait;
+      transform: none;
+    }
+
+    .message {
+      display: none;
+      margin-top: 15px;
+      border-radius: 8px;
+      padding: 11px 13px;
+      font-size: 11px;
+      line-height: 1.5;
+    }
+
+    .message.error {
+      display: block;
+      color: #ffb4b4;
+      background: rgba(239,68,68,.1);
+      border: 1px solid rgba(239,68,68,.2);
+    }
+
+    .message.info {
+      display: block;
+      color: #b9d4ff;
+      background: rgba(40,116,240,.1);
+      border: 1px solid rgba(40,116,240,.2);
+    }
+
+    .register-text {
+      text-align: center;
+      margin-top: 25px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .register-text a {
+      color: #8db7ff;
+      font-weight: 800;
+    }
+
+    .security-note {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: #73839a;
+      font-size: 10px;
+      margin-top: 30px;
+    }
+
+    .security-note i {
+      color: #4ade80;
+    }
+
+    /* FOOTER */
+    .footer {
+      padding: 17px 6%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      color: #77859a;
+      font-size: 10px;
+      border-top: 1px solid var(--border);
+      background: #070b13;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 17px;
+    }
+
+    .footer a:hover {
+      color: white;
+    }
+
+    @media(max-width:900px) {
+      .main {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-panel {
+        min-height: 430px;
+        padding: 45px 7%;
+      }
+
+      .visual-content h1 {
+        max-width: 600px;
+      }
+
+      .visual-bottom {
+        margin-top: 35px;
+      }
+
+      .form-panel {
+        padding: 65px 7%;
+      }
+
+      .login-box {
+        max-width: 480px;
+      }
+
+      .mobile-logo {
+        display: block;
+      }
+    }
+
+    @media(max-width:550px) {
+      .header {
+        padding: 18px 5%;
+      }
+
+      .logo {
+        font-size: 20px;
+      }
+
+      .header-right {
+        font-size: 10px;
+      }
+
+      .visual-panel {
+        min-height: 410px;
+        padding: 40px 6%;
+      }
+
+      .visual-content h1 {
+        font-size: 37px;
+      }
+
+      .visual-content p {
+        font-size: 12px;
+      }
+
+      .form-panel {
+        padding: 50px 6%;
+      }
+
+      .form-heading h2 {
+        font-size: 28px;
+      }
+
+      .footer {
+        padding: 18px 6%;
+        flex-direction: column;
+      }
+
+      .footer-links {
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<div class="page-wrapper">
+
+  <!-- HEADER -->
+  <header class="header">
+    <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+
+    <div class="header-right">
+      New here?
+      <a href="register.html">Create Account</a>
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- LEFT IMAGE PANEL -->
+    <section class="visual-panel">
+      <div class="visual-content">
+        <div class="visual-label">
+          <i class="fa-solid fa-sparkles"></i>
+          Your Digital Workspace
+        </div>
+
+        <h1>Welcome Back to Your <span class="gradient-text">Digital Hub.</span></h1>
+
+        <p>
+          Your projects, orders and digital services in one place.
+          Sign in to continue your journey with Digital Goods Hub.
+        </p>
+      </div>
+
+      <div class="visual-bottom">
+        <h3>Everything organised in one place</h3>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          Manage your service orders and projects
+        </div>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          Follow project progress and updates
+        </div>
+
+        <div class="benefit">
+          <i class="fa-solid fa-circle-check"></i>
+          Access invoices and project files
+        </div>
+
+        <div class="image-credit">
+          Digital Goods Hub Customer Portal
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGIN FORM -->
+    <section class="form-panel">
+      <div class="login-box">
+
+        <div class="mobile-logo">
+          <a href="index.html" class="logo">Digital Goods <span>Hub.</span></a>
+        </div>
+
+        <div class="form-heading">
+          <span class="small-label">Customer Portal</span>
+          <h2>Sign in to your account</h2>
+          <p>Enter your account details to access your dashboard.</p>
+        </div>
+
+        <!-- Google login UI: requires OAuth configuration -->
+        <button type="button" class="google-btn" id="googleLogin">
+          <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="">
+          Continue with Google
+        </button>
+
+        <div class="divider">OR CONTINUE WITH EMAIL</div>
+
+        <form id="loginForm" novalidate>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <div class="input-wrap">
+              <i class="fa-regular fa-envelope"></i>
+              <input type="email" id="email" name="email" placeholder="Enter your email address" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <div class="input-wrap">
+              <i class="fa-solid fa-lock"></i>
+              <input type="password" id="password" name="password" placeholder="Enter your password" autocomplete="current-password" minlength="8" required>
+              <button type="button" class="password-toggle" id="togglePassword" aria-label="Show password">
+                <i class="fa-regular fa-eye"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-options">
+            <label class="remember">
+              <input type="checkbox" id="rememberMe" name="remember">
+              Remember me
+            </label>
+
+            <a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="login-btn" id="loginButton">
+            Sign In <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+          <div class="message" id="formMessage" role="alert"></div>
+
+        </form>
+
+        <div class="register-text">
+          Don't have an account?
+          <a href="register.html">Create an account</a>
+        </div>
+
+        <div class="security-note">
+          <i class="fa-solid fa-shield-halved"></i>
+          Your account access should be protected by secure authentication.
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>© <span id="year"></span> Digital Goods Hub. All rights reserved.</span>
+
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Support</a>
+      <a href="privacy-policy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </footer>
+
+</div>
+<script src="/assets/js/login.js" defer></script>
+
+</body>
+</html>
